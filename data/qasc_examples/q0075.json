@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3LS2AMNW5FPNJK3C3PZLZCPX6OQQOF",
+ "question": "What do eyes require?",
+ "gold": "Light shining into it",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a form of oxygen"
+  },
+  {
+   "label": "B",
+   "text": "Light shining into it"
+  },
+  {
+   "label": "C",
+   "text": "Exposure to oxygen and water"
+  },
+  {
+   "label": "D",
+   "text": "A dark environment"
+  },
+  {
+   "label": "E",
+   "text": "Contact lenses"
+  },
+  {
+   "label": "F",
+   "text": "melanin amount"
+  },
+  {
+   "label": "G",
+   "text": "tissue made of chondrocytes"
+  },
+  {
+   "label": "H",
+   "text": "Glasses"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "seeing requires light",
+  "Sight is the mere ability to see, and the eye's responses to light shining into it."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(seeing, light)"
+  ],
+  [
+   "HasProperty(sight, mere_ability_see)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sight is the mere ability to see, and the eye's responses to light shining into it.",
+   "atoms": [
+    "HasProperty(sight, mere_ability_see)"
+   ]
+  },
+  {
+   "text": "Therefore eyes require light.",
+   "atoms": [
+    "HasPrerequisite(eyes, light)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore eyes require light.",
+ "answer_atom": "HasPrerequisite(eyes, light)",
+ "raw_generation": "Sight is the mere ability to see, and the eye's responses to light shining into it.\nTherefore eyes require light.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3180JW2OT4BKPNTH3KJDT5DKGY95JJ",
+ "question": "what is a compass used to navigate?",
+ "gold": "the Atlantic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "density"
+  },
+  {
+   "label": "B",
+   "text": "lamphreys"
+  },
+  {
+   "label": "C",
+   "text": "marine"
+  },
+  {
+   "label": "D",
+   "text": "outer space"
+  },
+  {
+   "label": "E",
+   "text": "their speed"
+  },
+  {
+   "label": "F",
+   "text": "Antarctica"
+  },
+  {
+   "label": "G",
+   "text": "non-magnetic planets"
+  },
+  {
+   "label": "H",
+   "text": "the Atlantic"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a compass is used to navigate oceans",
+  "And to the east is the Atlantic Ocean."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, navigate_oceans)"
+  ],
+  [
+   "HasProperty(and_east, atlantic_ocean)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a compass is used to navigate oceans",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  },
+  {
+   "text": "And to the east is the Atlantic Ocean.",
+   "atoms": [
+    "HasProperty(and_east, atlantic_ocean)"
+   ]
+  },
+  {
+   "text": "Therefore a compass is used to navigate to the east.",
+   "atoms": [
+    "UsedFor(compass, navigate_east)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a compass is used to navigate to the east.",
+ "answer_atom": "UsedFor(compass, navigate_east)",
+ "raw_generation": "a compass is used to navigate oceans\nAnd to the east is the Atlantic Ocean.\nTherefore a compass is used to navigate to the east.\n"
+}

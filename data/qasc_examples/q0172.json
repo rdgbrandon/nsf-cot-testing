@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "31Q0U3WYDPESHARW1OS4NPVUBEQ71Y",
+ "question": "What would be important to know for medical reasons",
+ "gold": "You are type O",
+ "choices": [
+  {
+   "label": "A",
+   "text": "You are under 6' tall"
+  },
+  {
+   "label": "B",
+   "text": "measure of motion"
+  },
+  {
+   "label": "C",
+   "text": "You have brown eyes"
+  },
+  {
+   "label": "D",
+   "text": "You are type O"
+  },
+  {
+   "label": "E",
+   "text": "tooth enamel"
+  },
+  {
+   "label": "F",
+   "text": "coliform"
+  },
+  {
+   "label": "G",
+   "text": "You have blond hair"
+  },
+  {
+   "label": "H",
+   "text": "a barometer"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Blood type is important for medical reasons.",
+  "Each of the four blood types, O, A, B and AB play an important role in patient care."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(blood_type, important_for_medical)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Blood type is important for medical reasons.",
+   "atoms": [
+    "HasProperty(blood_type, important_for_medical)"
+   ]
+  },
+  {
+   "text": "Therefore blood type is important for medical reasons.",
+   "atoms": [
+    "HasProperty(blood_type, important_for_medical)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood type is important for medical reasons.",
+ "answer_atom": "HasProperty(blood_type, important_for_medical)",
+ "raw_generation": "Each of the four blood types, O, A, B and AB play an important role in patient care.\nBlood type is important for medical reasons.\nTherefore blood type is important for medical reasons.\n"
+}

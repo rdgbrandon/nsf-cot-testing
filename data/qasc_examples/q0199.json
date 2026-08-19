@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3IFS6Q0HJIIP0E7MXYBLAF8CRLYIS2",
+ "question": "ntense ultraviolet radiation in the upper stratosphere has created an ozone hole over where?",
+ "gold": "Antarctica",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cloud cover"
+  },
+  {
+   "label": "B",
+   "text": "mountains"
+  },
+  {
+   "label": "C",
+   "text": "high mountains"
+  },
+  {
+   "label": "D",
+   "text": "atmosphere"
+  },
+  {
+   "label": "E",
+   "text": "snow"
+  },
+  {
+   "label": "F",
+   "text": "Earth"
+  },
+  {
+   "label": "G",
+   "text": "the environment"
+  },
+  {
+   "label": "H",
+   "text": "Antarctica"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone Loss Ozone is produced by intense ultraviolet radiation in the upper stratosphere."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "Causes(intense_ultraviolet_radiation, ozone_loss_ozone)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ozone loss ozone is produced by intense ultraviolet radiation in the upper stratosphere.",
+   "atoms": [
+    "Causes(intense_ultraviolet_radiation, ozone_loss_ozone)"
+   ]
+  },
+  {
+   "text": "Therefore intense ultraviolet radiation in the upper stratosphere has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(intense_ultraviolet_radiation, created_ozone_hole)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore intense ultraviolet radiation in the upper stratosphere has created an ozone hole over Antarctica.",
+ "answer_atom": "HasA(intense_ultraviolet_radiation, created_ozone_hole)",
+ "raw_generation": "Ozone loss ozone is produced by intense ultraviolet radiation in the upper stratosphere.\nTherefore intense ultraviolet radiation in the upper stratosphere has created an ozone hole over Antarctica.\n"
+}

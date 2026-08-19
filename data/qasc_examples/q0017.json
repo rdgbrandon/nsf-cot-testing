@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3I0BTBYZAXKBP52FSEE4MXWHASO0YY",
+ "question": "what have a period of parental care of their offspring?",
+ "gold": "humans",
+ "choices": [
+  {
+   "label": "A",
+   "text": "weater"
+  },
+  {
+   "label": "B",
+   "text": "fungus"
+  },
+  {
+   "label": "C",
+   "text": "babies"
+  },
+  {
+   "label": "D",
+   "text": "Porifera"
+  },
+  {
+   "label": "E",
+   "text": "bacteria"
+  },
+  {
+   "label": "F",
+   "text": "jellyfish"
+  },
+  {
+   "label": "G",
+   "text": "molecules"
+  },
+  {
+   "label": "H",
+   "text": "humans"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Birth may be followed by a period of parental care of the offspring.",
+  "Human birth is the rarest of all births."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(human_birth, rarest_all_births)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Human birth is the rarest of all births.",
+   "atoms": [
+    "HasProperty(human_birth, rarest_all_births)"
+   ]
+  },
+  {
+   "text": "Therefore a period of parental care of their offspring is the rarest of all periods of parental care of their offspring.",
+   "atoms": [
+    "HasProperty(period_parental_care, rarest_all_periods)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a period of parental care of their offspring is the rarest of all periods of parental care of their offspring.",
+ "answer_atom": "HasProperty(period_parental_care, rarest_all_periods)",
+ "raw_generation": "Human birth is the rarest of all births.\nTherefore a period of parental care of their offspring is the rarest of all periods of parental care of their offspring.\n"
+}

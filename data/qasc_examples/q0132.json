@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "39ZSFO5CA8V1A2JW4LRL1H50COSUJV",
+ "question": "When does a fertilized egg become an offspring?",
+ "gold": "When it's born",
+ "choices": [
+  {
+   "label": "A",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "B",
+   "text": "When it's born"
+  },
+  {
+   "label": "C",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "D",
+   "text": "after the snow melts"
+  },
+  {
+   "label": "E",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "F",
+   "text": "When it dies"
+  },
+  {
+   "label": "G",
+   "text": "angiosperm"
+  },
+  {
+   "label": "H",
+   "text": "Synchronous"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+  "Pregnancy begins with a fertilized egg."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(pregnancy, carrying_one)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+   "atoms": [
+    "HasProperty(pregnancy, carrying_one)"
+   ]
+  },
+  {
+   "text": "Therefore a fertilized egg becomes an offspring when it is carried to term.",
+   "atoms": [
+    "HasProperty(fertilized_egg_becomes, carried_term)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a fertilized egg becomes an offspring when it is carried to term.",
+ "answer_atom": "HasProperty(fertilized_egg_becomes, carried_term)",
+ "raw_generation": "Pregnancy begins with a fertilized egg.\nPregnancy is the carrying of one or more offspring from fertilization until birth.\nTherefore a fertilized egg becomes an offspring when it is carried to term.\n"
+}

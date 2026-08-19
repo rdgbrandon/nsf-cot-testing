@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3AWETUDC92RM1QT0SQ5T685F4GKIZF",
+ "question": "What do abrasive materials do?",
+ "gold": "smooth wooden objects",
+ "choices": [
+  {
+   "label": "A",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "B",
+   "text": "permeable walls"
+  },
+  {
+   "label": "C",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "D",
+   "text": "smooth wooden objects"
+  },
+  {
+   "label": "E",
+   "text": "jeans"
+  },
+  {
+   "label": "F",
+   "text": "destroyed crops"
+  },
+  {
+   "label": "G",
+   "text": "decrease strength"
+  },
+  {
+   "label": "H",
+   "text": "change an ecosystem"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "Dirt is an abrasive like sandpaper."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  [
+   "IsA(dirt, abrasive_like_sandpaper)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Dirt is an abrasive like sandpaper.",
+   "atoms": [
+    "IsA(dirt, abrasive_like_sandpaper)"
+   ]
+  },
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper is used to smooth wooden objects.",
+ "answer_atom": "UsedFor(sandpaper, smooth_wooden_objects)",
+ "raw_generation": "Dirt is an abrasive like sandpaper.\nSandpaper is used to smooth wooden objects.\nTherefore sandpaper is used to smooth wooden objects.\n"
+}

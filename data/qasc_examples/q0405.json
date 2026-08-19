@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "31N2WW6R9RP166KH6B4ZZAN87Y23FT",
+ "question": "Protozoa can be identified by how they what?",
+ "gold": "move",
+ "choices": [
+  {
+   "label": "A",
+   "text": "frog"
+  },
+  {
+   "label": "B",
+   "text": "RNA"
+  },
+  {
+   "label": "C",
+   "text": "Type O"
+  },
+  {
+   "label": "D",
+   "text": "grow"
+  },
+  {
+   "label": "E",
+   "text": "sing"
+  },
+  {
+   "label": "F",
+   "text": "size"
+  },
+  {
+   "label": "G",
+   "text": "move"
+  },
+  {
+   "label": "H",
+   "text": "algae"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Protozoa can be classified on the basis of how they move.",
+  "For ease of identification, cotton seedlings are classified into the following three categories."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(protozoa, classified_on_basis)"
+  ],
+  [
+   "HasProperty(for_ease_identification, classified_into_following)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Protozoa can be identified by how they move.",
+   "atoms": [
+    "CapableOf(protozoa, identified_by_how)"
+   ]
+  },
+  {
+   "text": "Protozoa can be classified on the basis of how they move.",
+   "atoms": [
+    "CapableOf(protozoa, classified_on_basis)"
+   ]
+  },
+  {
+   "text": "Protozoa can be classified on the",
+   "atoms": [
+    "CapableOf(protozoa, classified_on)"
+   ]
+  }
+ ],
+ "answer_text": "Protozoa can be classified on the",
+ "answer_atom": "CapableOf(protozoa, classified_on)",
+ "raw_generation": "Protozoa can be identified by how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the basis of how they move.\nProtozoa can be classified on the"
+}

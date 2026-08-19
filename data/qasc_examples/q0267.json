@@ -1,0 +1,71 @@
+{
+ "dataset": "QASC",
+ "qid": "3L70J4KAZGL4S756OKOJYIYTZEEDAO",
+ "question": "what can be heard when it reaches the ear?",
+ "gold": "music",
+ "choices": [
+  {
+   "label": "A",
+   "text": "h2o"
+  },
+  {
+   "label": "B",
+   "text": "music"
+  },
+  {
+   "label": "C",
+   "text": "fluid"
+  },
+  {
+   "label": "D",
+   "text": "hail"
+  },
+  {
+   "label": "E",
+   "text": "earlobes"
+  },
+  {
+   "label": "F",
+   "text": "nectar"
+  },
+  {
+   "label": "G",
+   "text": "fumes"
+  },
+  {
+   "label": "H",
+   "text": "gamma rays"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "when sound reaches the ear , that sound can be heard",
+  "Music is sound, sound is energy."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(when_sound_reaches, heard)"
+  ],
+  [
+   "HasProperty(music, sound)",
+   "HasProperty(sound, energy)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When sound reaches the ear, that sound can be heard.",
+   "atoms": [
+    "CapableOf(when_sound_reaches, heard)"
+   ]
+  },
+  {
+   "text": "Therefore sound can be heard when it reaches the ear.",
+   "atoms": [
+    "CapableOf(sound, heard_when_it)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sound can be heard when it reaches the ear.",
+ "answer_atom": "CapableOf(sound, heard_when_it)",
+ "raw_generation": "When sound reaches the ear, that sound can be heard.\nTherefore sound can be heard when it reaches the ear.\n"
+}

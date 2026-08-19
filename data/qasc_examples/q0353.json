@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "33LKR6A5KEJFF8O3ERV5SLNCC3IT1T",
+ "question": "what can block the sun?",
+ "gold": "volcanoes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "iron oxide"
+  },
+  {
+   "label": "B",
+   "text": "volcanoes"
+  },
+  {
+   "label": "C",
+   "text": "spacecraft"
+  },
+  {
+   "label": "D",
+   "text": "lamphreys"
+  },
+  {
+   "label": "E",
+   "text": "a hosta"
+  },
+  {
+   "label": "F",
+   "text": "satellites"
+  },
+  {
+   "label": "G",
+   "text": "tetraceratops"
+  },
+  {
+   "label": "H",
+   "text": "black widows"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Or a veil of tiny particles from a volcanic eruption can block the sun."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "not Causes(or_veil_tiny, sun)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Or a veil of tiny particles from a volcanic eruption can block the sun.",
+   "atoms": [
+    "not Causes(or_veil_tiny, sun)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere can block the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, sun)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere can block the sun.",
+ "answer_atom": "not Causes(volcanic_ash_in, sun)",
+ "raw_generation": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.\nOr a veil of tiny particles from a volcanic eruption can block the sun.\nTherefore volcanic ash in the atmosphere can block the sun.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3TY7ZAOG5FJG50DYOZDDDPH6OGY0K4",
+ "question": "What does the hole over antarctica reduce?",
+ "gold": "Ultraviolet shielding",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the weight of the air"
+  },
+  {
+   "label": "B",
+   "text": "the environment"
+  },
+  {
+   "label": "C",
+   "text": "water vapor"
+  },
+  {
+   "label": "D",
+   "text": "Ultraviolet shielding"
+  },
+  {
+   "label": "E",
+   "text": "air pollution"
+  },
+  {
+   "label": "F",
+   "text": "Warm air"
+  },
+  {
+   "label": "G",
+   "text": "radiation"
+  },
+  {
+   "label": "H",
+   "text": "Warm water"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone is a key atmospheric chemical and protective ultraviolet shield."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "IsA(ozone, key_atmospheric_chemical)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Loss of ozone has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, created_ozone_hole)"
+   ]
+  },
+  {
+   "text": "Ozone is a key atmospheric chemical and protective ultraviolet shield.",
+   "atoms": [
+    "IsA(ozone, key_atmospheric_chemical)"
+   ]
+  }
+ ],
+ "answer_text": "Ozone is a key atmospheric chemical and protective ultraviolet shield.",
+ "answer_atom": "IsA(ozone, key_atmospheric_chemical)",
+ "raw_generation": "Loss of ozone has created an ozone hole over Antarctica.\nOzone is a key atmospheric chemical and protective ultraviolet shield.\nTherefore the hole over Antarctica reduces the amount of ozone.\n"
+}

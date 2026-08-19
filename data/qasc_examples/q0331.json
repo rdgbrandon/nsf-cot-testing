@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TPZPLC3M0BDXJ9BKE04B41C7FGP3T",
+ "question": "What is magnetism used for?",
+ "gold": "navigating oceans",
+ "choices": [
+  {
+   "label": "A",
+   "text": "navigating oceans"
+  },
+  {
+   "label": "B",
+   "text": "safe driving"
+  },
+  {
+   "label": "C",
+   "text": "capture prey"
+  },
+  {
+   "label": "D",
+   "text": "chemical messengers"
+  },
+  {
+   "label": "E",
+   "text": "Communication"
+  },
+  {
+   "label": "F",
+   "text": "safe operation"
+  },
+  {
+   "label": "G",
+   "text": "visibility"
+  },
+  {
+   "label": "H",
+   "text": "70-75 degrees Fahrenheit"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a compass is used to navigate oceans",
+  "Magnetism is that thing that happens with magnets and compasses and the earth."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, navigate_oceans)"
+  ],
+  [
+   "HasProperty(magnetism, thing_happens_with)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a compass is used to navigate oceans",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  },
+  {
+   "text": "Magnetism is that thing that happens with magnets and compasses and the earth.",
+   "atoms": [
+    "HasProperty(magnetism, thing_happens_with)"
+   ]
+  },
+  {
+   "text": "Therefore magnetism is used to navigate oceans.",
+   "atoms": [
+    "UsedFor(magnetism, navigate_oceans)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore magnetism is used to navigate oceans.",
+ "answer_atom": "UsedFor(magnetism, navigate_oceans)",
+ "raw_generation": "a compass is used to navigate oceans\nMagnetism is that thing that happens with magnets and compasses and the earth.\nTherefore magnetism is used to navigate oceans.\n"
+}

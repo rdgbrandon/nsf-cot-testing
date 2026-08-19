@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30LB5CDZNC9BUVCKO0GN045JTWAZ03",
+ "question": "What often calculates how far it is between one point to another?",
+ "gold": "meter stick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "inches"
+  },
+  {
+   "label": "B",
+   "text": "measuring cup"
+  },
+  {
+   "label": "C",
+   "text": "chronograph"
+  },
+  {
+   "label": "D",
+   "text": "Cladistics"
+  },
+  {
+   "label": "E",
+   "text": "meter stick"
+  },
+  {
+   "label": "F",
+   "text": "Therapsids"
+  },
+  {
+   "label": "G",
+   "text": "Plate tectonics"
+  },
+  {
+   "label": "H",
+   "text": "chronometer"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "How transaction measurements are calculated."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(how_transaction_measurements, calculated)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a meter stick is used to measure distance",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "How transaction measurements are calculated.",
+   "atoms": [
+    "HasProperty(how_transaction_measurements, calculated)"
+   ]
+  },
+  {
+   "text": "Therefore a meter stick is used to measure distance.",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a meter stick is used to measure distance.",
+ "answer_atom": "UsedFor(meter_stick, measure_distance)",
+ "raw_generation": "a meter stick is used to measure distance\nHow transaction measurements are calculated.\nTherefore a meter stick is used to measure distance.\n"
+}

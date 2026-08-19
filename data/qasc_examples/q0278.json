@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JW0YLFXRTF08Q806KP18VK5YEBWWH",
+ "question": "what is used for measuring time?",
+ "gold": "ticking hands",
+ "choices": [
+  {
+   "label": "A",
+   "text": "blinking orbs"
+  },
+  {
+   "label": "B",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "C",
+   "text": "glowing lights"
+  },
+  {
+   "label": "D",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "E",
+   "text": "tubular organ"
+  },
+  {
+   "label": "F",
+   "text": "lamphreys"
+  },
+  {
+   "label": "G",
+   "text": "ticking hands"
+  },
+  {
+   "label": "H",
+   "text": "moving walls"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a watch is used for measuring time",
+  "Probably the easiest way to see time is to watch the ticking hands of a clock."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(watch, measuring_time)"
+  ],
+  [
+   "HasProperty(probably_easiest_way, watch_ticking_hands)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a watch is used for measuring time",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  },
+  {
+   "text": "Probably the easiest way to see time is to watch the ticking hands of a clock.",
+   "atoms": [
+    "HasProperty(probably_easiest_way, watch_ticking_hands)"
+   ]
+  },
+  {
+   "text": "Therefore a watch is used for measuring time.",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a watch is used for measuring time.",
+ "answer_atom": "UsedFor(watch, measuring_time)",
+ "raw_generation": "a watch is used for measuring time\nProbably the easiest way to see time is to watch the ticking hands of a clock.\nTherefore a watch is used for measuring time.\n"
+}

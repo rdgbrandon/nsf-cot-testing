@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "32XVDSJFPZWIRYGFOYU7BQ2PY8UM2Y",
+ "question": "What trait is inherited?",
+ "gold": "intelligence",
+ "choices": [
+  {
+   "label": "A",
+   "text": "intelligence"
+  },
+  {
+   "label": "B",
+   "text": "weight"
+  },
+  {
+   "label": "C",
+   "text": "vision"
+  },
+  {
+   "label": "D",
+   "text": "keratin"
+  },
+  {
+   "label": "E",
+   "text": "humans"
+  },
+  {
+   "label": "F",
+   "text": "canis lupus"
+  },
+  {
+   "label": "G",
+   "text": "strength"
+  },
+  {
+   "label": "H",
+   "text": "tooth enamel"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Chapter 5 discusses polygenic inheritance and intelligence."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is inherited.",
+   "atoms": [
+    "HasProperty(skin_color, inherited)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is inherited.",
+ "answer_atom": "HasProperty(skin_color, inherited)",
+ "raw_generation": "Skin color is a polygenic trait.\nChapter 5 discusses polygenic inheritance and intelligence.\nTherefore skin color is inherited.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "336KAV9KYQRILF5T71II5LPWA532YC",
+ "question": "What changes forests?",
+ "gold": "wildfire",
+ "choices": [
+  {
+   "label": "A",
+   "text": "small breezes"
+  },
+  {
+   "label": "B",
+   "text": "movement"
+  },
+  {
+   "label": "C",
+   "text": "wildfire"
+  },
+  {
+   "label": "D",
+   "text": "it increases"
+  },
+  {
+   "label": "E",
+   "text": "feedback"
+  },
+  {
+   "label": "F",
+   "text": "light rain"
+  },
+  {
+   "label": "G",
+   "text": "homeostasis"
+  },
+  {
+   "label": "H",
+   "text": "road bends"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Fire is a natural part forest ecosystems."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "IsA(fire, natural_part_forest)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fire is a natural part of forest ecosystems.",
+   "atoms": [
+    "IsA(fire, natural_part_forest)"
+   ]
+  },
+  {
+   "text": "Fire changes an ecosystem drastically.",
+   "atoms": [
+    "Causes(fire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Therefore fire is a natural part of forest ecosystems.",
+   "atoms": [
+    "IsA(fire, natural_part_forest)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fire is a natural part of forest ecosystems.",
+ "answer_atom": "IsA(fire, natural_part_forest)",
+ "raw_generation": "Fire is a natural part of forest ecosystems.\nFire changes an ecosystem drastically.\nTherefore fire is a natural part of forest ecosystems.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WETL7AQWT7949RS0ZRQDYWVUR735F",
+ "question": "What is the method by which unspecialized cells become specialized?",
+ "gold": "Differentiation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Laboratory"
+  },
+  {
+   "label": "B",
+   "text": "Pasteurization"
+  },
+  {
+   "label": "C",
+   "text": "pigmentation"
+  },
+  {
+   "label": "D",
+   "text": "Differentiation"
+  },
+  {
+   "label": "E",
+   "text": "several genes"
+  },
+  {
+   "label": "F",
+   "text": "polygenic trait"
+  },
+  {
+   "label": "G",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "H",
+   "text": "chondrocytes"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Differentiation is the process by which unspecialized cells become specialized.",
+  "Methods and processes are activities."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(differentiation, unspecialized_cells_become)"
+  ],
+  [
+   "HasProperty(methods, activities)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Differentiation is the process by which unspecialized cells become specialized.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_cells_become)"
+   ]
+  },
+  {
+   "text": "Methods and processes are activities.",
+   "atoms": [
+    "HasProperty(methods, activities)"
+   ]
+  },
+  {
+   "text": "Therefore differentiation is the process by which unspecialized cells become specialized.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_cells_become)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore differentiation is the process by which unspecialized cells become specialized.",
+ "answer_atom": "HasProperty(differentiation, unspecialized_cells_become)",
+ "raw_generation": "Differentiation is the process by which unspecialized cells become specialized.\nMethods and processes are activities.\nTherefore differentiation is the process by which unspecialized cells become specialized.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3YWRV122CSYCQLNDDHUUCRWMTO78UH",
+ "question": "Bad weather causes what sort of driving condition?",
+ "gold": "Unsafe",
+ "choices": [
+  {
+   "label": "A",
+   "text": "whiplash"
+  },
+  {
+   "label": "B",
+   "text": "death"
+  },
+  {
+   "label": "C",
+   "text": "danger"
+  },
+  {
+   "label": "D",
+   "text": "Unsafe"
+  },
+  {
+   "label": "E",
+   "text": "damaging"
+  },
+  {
+   "label": "F",
+   "text": "it depends"
+  },
+  {
+   "label": "G",
+   "text": "safe"
+  },
+  {
+   "label": "H",
+   "text": "no effect"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "bad weather decreases visibility while driving",
+  "Good visibility is essential for safe driving."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bad_weather, visibility_while_driving)"
+  ],
+  [
+   "HasProperty(good_visibility, essential_for_safe)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bad weather decreases visibility while driving.",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  },
+  {
+   "text": "Therefore bad weather causes a driving condition that decreases visibility.",
+   "atoms": [
+    "Causes(bad_weather, driving_condition_decreases)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bad weather causes a driving condition that decreases visibility.",
+ "answer_atom": "Causes(bad_weather, driving_condition_decreases)",
+ "raw_generation": "Bad weather decreases visibility while driving.\nTherefore bad weather causes a driving condition that decreases visibility.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3EQHHY4HQSRAYL3GVEYAWSL4M9M5GD",
+ "question": "What are ears made of?",
+ "gold": "cartilage",
+ "choices": [
+  {
+   "label": "A",
+   "text": "One can hear"
+  },
+  {
+   "label": "B",
+   "text": "sound"
+  },
+  {
+   "label": "C",
+   "text": "weater"
+  },
+  {
+   "label": "D",
+   "text": "protection"
+  },
+  {
+   "label": "E",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "F",
+   "text": "coarse grit"
+  },
+  {
+   "label": "G",
+   "text": "keratin"
+  },
+  {
+   "label": "H",
+   "text": "cartilage"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "People's ears and bones are made of cartilage."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "MadeOf(people_s_ears, cartilage)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage but stronger.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Therefore people's ears are made of bone.",
+   "atoms": [
+    "MadeOf(people_s_ears, bone)"
+   ]
+  },
+  {
+   "text": "Ears are made of cartilage.",
+   "atoms": [
+    "MadeOf(ears, cartilage)"
+   ]
+  }
+ ],
+ "answer_text": "Ears are made of cartilage.",
+ "answer_atom": "MadeOf(ears, cartilage)",
+ "raw_generation": "Bone is less flexible than cartilage but stronger.\nTherefore people's ears are made of bone.\nEars are made of cartilage.\n"
+}

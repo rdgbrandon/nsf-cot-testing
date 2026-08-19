@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WYGZ5XF3WEG69XAX1WXNVNP43CSKP",
+ "question": "Plate tectonics can form high mountains with what?",
+ "gold": "well-rounded peaks",
+ "choices": [
+  {
+   "label": "A",
+   "text": "changes in size"
+  },
+  {
+   "label": "B",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "C",
+   "text": "well-rounded peaks"
+  },
+  {
+   "label": "D",
+   "text": "moving over land"
+  },
+  {
+   "label": "E",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "F",
+   "text": "permeable walls"
+  },
+  {
+   "label": "G",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "H",
+   "text": "plasma and formed elements"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "high mountains with well-rounded peaks can be formed by collision of crustal plates",
+  "Plate tectonics is the gradual movement of crustal plates on the surface of the earth."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(high_mountains_with, formed_by_collision)"
+  ],
+  [
+   "HasProperty(plate_tectonics, gradual_movement_crustal)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Plate tectonics is the gradual movement of crustal plates on the surface of the earth.",
+   "atoms": [
+    "HasProperty(plate_tectonics, gradual_movement_crustal)"
+   ]
+  },
+  {
+   "text": "High mountains with well-rounded peaks can be formed by collision of crustal plates.",
+   "atoms": [
+    "CapableOf(high_mountains_with, formed_by_collision)"
+   ]
+  },
+  {
+   "text": "Therefore plate tectonics can form high mountains with well-rounded peaks.",
+   "atoms": [
+    "CapableOf(plate_tectonics, form_high_mountains)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore plate tectonics can form high mountains with well-rounded peaks.",
+ "answer_atom": "CapableOf(plate_tectonics, form_high_mountains)",
+ "raw_generation": "Plate tectonics is the gradual movement of crustal plates on the surface of the earth.\nHigh mountains with well-rounded peaks can be formed by collision of crustal plates.\nTherefore plate tectonics can form high mountains with well-rounded peaks.\n"
+}

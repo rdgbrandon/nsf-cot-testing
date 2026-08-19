@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3IUZPWIU1O69DQEJH66YKKQACBBKWR",
+ "question": "Where do all cnidarians live?",
+ "gold": "water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "reefs"
+  },
+  {
+   "label": "B",
+   "text": "desert"
+  },
+  {
+   "label": "C",
+   "text": "water"
+  },
+  {
+   "label": "D",
+   "text": "surface"
+  },
+  {
+   "label": "E",
+   "text": "marine"
+  },
+  {
+   "label": "F",
+   "text": "Pacific"
+  },
+  {
+   "label": "G",
+   "text": "space"
+  },
+  {
+   "label": "H",
+   "text": "homes"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "All cnidarians are aquatic.",
+  "Aquatic creatures live in the water, for example."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, aquatic)"
+  ],
+  [
+   "AtLocation(aquatic_creatures, water_for_example)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All cnidarians are aquatic.",
+   "atoms": [
+    "HasProperty(cnidarians, aquatic)"
+   ]
+  },
+  {
+   "text": "Aquatic creatures live in the water, for example.",
+   "atoms": [
+    "AtLocation(aquatic_creatures, water_for_example)"
+   ]
+  },
+  {
+   "text": "Therefore all cnidarians live in the water.",
+   "atoms": [
+    "AtLocation(cnidarians, water)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore all cnidarians live in the water.",
+ "answer_atom": "AtLocation(cnidarians, water)",
+ "raw_generation": "All cnidarians are aquatic.\nAquatic creatures live in the water, for example.\nTherefore all cnidarians live in the water.\n"
+}

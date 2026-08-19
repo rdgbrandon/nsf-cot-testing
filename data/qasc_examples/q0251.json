@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3BV8HQ2ZZW057YQREXG5SCO1NC7A6I",
+ "question": "What is true of blood cancers?",
+ "gold": "They are rare.",
+ "choices": [
+  {
+   "label": "A",
+   "text": "They are rare."
+  },
+  {
+   "label": "B",
+   "text": "several"
+  },
+  {
+   "label": "C",
+   "text": "Pasteurization"
+  },
+  {
+   "label": "D",
+   "text": "melanin content"
+  },
+  {
+   "label": "E",
+   "text": "calibrated"
+  },
+  {
+   "label": "F",
+   "text": "percentages"
+  },
+  {
+   "label": "G",
+   "text": "polygenic"
+  },
+  {
+   "label": "H",
+   "text": "melanin amount"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Blood is a fluid connective tissue.",
+  "Connective tissue cancers are rare."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(blood, fluid_connective_tissue)"
+  ],
+  [
+   "HasProperty(connective_tissue_cancers, rare)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Blood is a fluid connective tissue.",
+   "atoms": [
+    "IsA(blood, fluid_connective_tissue)"
+   ]
+  },
+  {
+   "text": "Connective tissue cancers are rare.",
+   "atoms": [
+    "HasProperty(connective_tissue_cancers, rare)"
+   ]
+  },
+  {
+   "text": "Therefore blood cancers are rare.",
+   "atoms": [
+    "HasProperty(blood_cancers, rare)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood cancers are rare.",
+ "answer_atom": "HasProperty(blood_cancers, rare)",
+ "raw_generation": "Blood is a fluid connective tissue.\nConnective tissue cancers are rare.\nTherefore blood cancers are rare.\n"
+}

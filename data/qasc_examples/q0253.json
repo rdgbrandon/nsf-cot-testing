@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "36NEMU28XFC43EEM2IJEZXIE1FPMWF",
+ "question": "How many non metals are on the periodic table?",
+ "gold": "17",
+ "choices": [
+  {
+   "label": "A",
+   "text": "CPU"
+  },
+  {
+   "label": "B",
+   "text": "red"
+  },
+  {
+   "label": "C",
+   "text": "Yes"
+  },
+  {
+   "label": "D",
+   "text": "DNA"
+  },
+  {
+   "label": "E",
+   "text": "hue"
+  },
+  {
+   "label": "F",
+   "text": "gas"
+  },
+  {
+   "label": "G",
+   "text": "fat"
+  },
+  {
+   "label": "H",
+   "text": "17"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Nonmetals are the 17 elements in the upper right hand corner of the periodic table."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(nonmetals, 17_elements_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetals are the 17 elements in the upper right hand corner of the periodic table.",
+   "atoms": [
+    "HasProperty(nonmetals, 17_elements_in)"
+   ]
+  },
+  {
+   "text": "Nonmetals are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetals, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Therefore nonmetals are the 17 elements in the upper right hand corner of the periodic table.",
+   "atoms": [
+    "HasProperty(nonmetals, 17_elements_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore nonmetals are the 17 elements in the upper right hand corner of the periodic table.",
+ "answer_atom": "HasProperty(nonmetals, 17_elements_in)",
+ "raw_generation": "Nonmetals are the 17 elements in the upper right hand corner of the periodic table.\nNonmetals are far fewer in number.\nTherefore nonmetals are the 17 elements in the upper right hand corner of the periodic table.\n"
+}

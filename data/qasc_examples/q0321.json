@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3PJUZCGDJ6FE6TZAF6Z3GV98NRH98U",
+ "question": "what can occur in areas with high mountains with well-rounded peaks",
+ "gold": "earthquakes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "melanin amount"
+  },
+  {
+   "label": "B",
+   "text": "deserts"
+  },
+  {
+   "label": "C",
+   "text": "jungles"
+  },
+  {
+   "label": "D",
+   "text": "earthquakes"
+  },
+  {
+   "label": "E",
+   "text": "coral"
+  },
+  {
+   "label": "F",
+   "text": "permeable walls"
+  },
+  {
+   "label": "G",
+   "text": "air pollution"
+  },
+  {
+   "label": "H",
+   "text": "male gametes"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "high mountains with well-rounded peaks can be formed by collision of crustal plates",
+  "Many earthquakes occur when the earth's crustal plates grind and shift along one another."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(high_mountains_with, formed_by_collision)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Many earthquakes occur when the earth's crustal plates grind and shift along one another.",
+   "atoms": []
+  },
+  {
+   "text": "High mountains with well-rounded peaks can be formed by collision of crustal plates.",
+   "atoms": [
+    "CapableOf(high_mountains_with, formed_by_collision)"
+   ]
+  },
+  {
+   "text": "Therefore high mountains with well-rounded peaks can be formed by collision of crustal plates.",
+   "atoms": [
+    "CapableOf(high_mountains_with, formed_by_collision)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore high mountains with well-rounded peaks can be formed by collision of crustal plates.",
+ "answer_atom": "CapableOf(high_mountains_with, formed_by_collision)",
+ "raw_generation": "Many earthquakes occur when the earth's crustal plates grind and shift along one another.\nHigh mountains with well-rounded peaks can be formed by collision of crustal plates.\nTherefore high mountains with well-rounded peaks can be formed by collision of crustal plates.\n"
+}

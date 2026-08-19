@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PWWM24LHSX369EBUXKO681UASK28F",
+ "question": "A stopwatch is used to measure what?",
+ "gold": "seconds",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Pacific"
+  },
+  {
+   "label": "B",
+   "text": "percents"
+  },
+  {
+   "label": "C",
+   "text": "speed"
+  },
+  {
+   "label": "D",
+   "text": "distance"
+  },
+  {
+   "label": "E",
+   "text": "seconds"
+  },
+  {
+   "label": "F",
+   "text": "force"
+  },
+  {
+   "label": "G",
+   "text": "vibration"
+  },
+  {
+   "label": "H",
+   "text": "Fractions"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a stopwatch is used to measure time",
+  "All times are measured in seconds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(stopwatch, measure_time)"
+  ],
+  [
+   "HasProperty(times, measured_in_seconds)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A stopwatch is used to measure time.",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  },
+  {
+   "text": "All times are measured in seconds.",
+   "atoms": [
+    "HasProperty(times, measured_in_seconds)"
+   ]
+  },
+  {
+   "text": "Therefore a stopwatch is used to measure time.",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a stopwatch is used to measure time.",
+ "answer_atom": "UsedFor(stopwatch, measure_time)",
+ "raw_generation": "A stopwatch is used to measure time.\nAll times are measured in seconds.\nTherefore a stopwatch is used to measure time.\n"
+}

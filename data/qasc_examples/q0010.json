@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3W92K5RLWUGTGITBK9XWWTOE8VZ5V4",
+ "question": "Food is easier to chew because it is moistened by saliva from throughout where?",
+ "gold": "oral cavity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "intestinal"
+  },
+  {
+   "label": "B",
+   "text": "taste buds"
+  },
+  {
+   "label": "C",
+   "text": "the environment"
+  },
+  {
+   "label": "D",
+   "text": "ecosystems"
+  },
+  {
+   "label": "E",
+   "text": "tissue"
+  },
+  {
+   "label": "F",
+   "text": "humans"
+  },
+  {
+   "label": "G",
+   "text": "oral cavity"
+  },
+  {
+   "label": "H",
+   "text": "anal cavity"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+  "Salivary Gland Cancer Salivary glands are located throughout the oral cavity."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(food, easier_chew_because)"
+  ],
+  [
+   "HasProperty(salivary_gland_cancer, located_throughout_oral)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Food is easier to chew because it is moistened by saliva from throughout the oral cavity.",
+   "atoms": [
+    "HasProperty(food, easier_chew_because)"
+   ]
+  },
+  {
+   "text": "Salivary Gland Cancer Salivary glands are located throughout the oral cavity.",
+   "atoms": [
+    "HasProperty(salivary_gland_cancer, located_throughout_oral)"
+   ]
+  },
+  {
+   "text": "Therefore salivary glands are located throughout the oral cavity.",
+   "atoms": [
+    "HasProperty(salivary_glands, located_throughout_oral)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore salivary glands are located throughout the oral cavity.",
+ "answer_atom": "HasProperty(salivary_glands, located_throughout_oral)",
+ "raw_generation": "Food is easier to chew because it is moistened by saliva from throughout the oral cavity.\nSalivary Gland Cancer Salivary glands are located throughout the oral cavity.\nTherefore salivary glands are located throughout the oral cavity.\n"
+}

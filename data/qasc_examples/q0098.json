@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3SPJ0334212IRB31EMOA42BD9ZHJY7",
+ "question": "What's a way to travel that lets you see vast areas of land below you?",
+ "gold": "An airplane.",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Being over land"
+  },
+  {
+   "label": "B",
+   "text": "A yellow submarine"
+  },
+  {
+   "label": "C",
+   "text": "moving over land"
+  },
+  {
+   "label": "D",
+   "text": "A bicycle"
+  },
+  {
+   "label": "E",
+   "text": "weater"
+  },
+  {
+   "label": "F",
+   "text": "mountains"
+  },
+  {
+   "label": "G",
+   "text": "A tour bus"
+  },
+  {
+   "label": "H",
+   "text": "An airplane."
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a vehicle is used for travel",
+  "An airplane is a vehicle that is capable of leaving the ground and flying through the air."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, travel)"
+  ],
+  [
+   "IsA(airplane, vehicle_capable_leaving)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An airplane is a vehicle that is capable of leaving the ground and flying through the air.",
+   "atoms": [
+    "IsA(airplane, vehicle_capable_leaving)"
+   ]
+  },
+  {
+   "text": "Therefore an airplane is a vehicle that is capable of leaving the ground and flying through the air.",
+   "atoms": [
+    "IsA(airplane, vehicle_capable_leaving)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore an airplane is a vehicle that is capable of leaving the ground and flying through the air.",
+ "answer_atom": "IsA(airplane, vehicle_capable_leaving)",
+ "raw_generation": "An airplane is a vehicle that is capable of leaving the ground and flying through the air.\nTherefore an airplane is a vehicle that is capable of leaving the ground and flying through the air.\n"
+}

@@ -1,0 +1,78 @@
+{
+ "dataset": "QASC",
+ "qid": "3JZQSN0I3Q920IW51QBJI4CHBNIFGS",
+ "question": "What is the small molecule that can squeeze through the pores of the nuclear membrane?",
+ "gold": "ribonucleic acid",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens"
+  },
+  {
+   "label": "B",
+   "text": "permeable walls"
+  },
+  {
+   "label": "C",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "D",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "E",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "F",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "G",
+   "text": "saves lives"
+  },
+  {
+   "label": "H",
+   "text": "ribonucleic acid"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "RNA is a small molecule that can squeeze through pores in the nuclear membrane.",
+  "RNA is ribonucleic acid Like DNA, it is a nucleic acid."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(rna_small_molecule, squeeze_through_pores)"
+  ],
+  [
+   "HasProperty(rna, ribonucleic_acid_like)",
+   "IsA(it, nucleic_acid)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "RNA is a small molecule that can squeeze through the pores of the nuclear membrane.",
+   "atoms": [
+    "CapableOf(rna_small_molecule, squeeze_through_pores)"
+   ]
+  },
+  {
+   "text": "RNA is ribonucleic acid Like DNA, it is a nucleic acid.",
+   "atoms": [
+    "HasProperty(rna, ribonucleic_acid_like)",
+    "IsA(it, nucleic_acid)"
+   ]
+  },
+  {
+   "text": "Therefore RNA is a small molecule that can squeeze through the pores of the nuclear membrane.",
+   "atoms": [
+    "CapableOf(rna_small_molecule, squeeze_through_pores)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore RNA is a small molecule that can squeeze through the pores of the nuclear membrane.",
+ "answer_atom": "CapableOf(rna_small_molecule, squeeze_through_pores)",
+ "raw_generation": "RNA is a small molecule that can squeeze through the pores of the nuclear membrane.\nRNA is ribonucleic acid Like DNA, it is a nucleic acid.\nTherefore RNA is a small molecule that can squeeze through the pores of the nuclear membrane.\n"
+}

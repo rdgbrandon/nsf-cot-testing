@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3XLBSAQ9Z4BPC6C49Z1WFJF60J2Z76",
+ "question": "The a fluid that leaks out of capillaries into spaces between cells is rich in what?",
+ "gold": "White blood cells",
+ "choices": [
+  {
+   "label": "A",
+   "text": "White blood cells"
+  },
+  {
+   "label": "B",
+   "text": "melanin content"
+  },
+  {
+   "label": "C",
+   "text": "melanin amount"
+  },
+  {
+   "label": "D",
+   "text": "ribonucleic acid"
+  },
+  {
+   "label": "E",
+   "text": "gas spreads in the air"
+  },
+  {
+   "label": "F",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "G",
+   "text": "transportation"
+  },
+  {
+   "label": "H",
+   "text": "precipitation"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+  "Lymph, a fluid rich in white blood cells, flows through the lymphatic vessels."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(lymph, fluid_leaks_out)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Lymph, a fluid rich in white blood cells, is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph_fluid_rich, fluid_leaks_out)"
+   ]
+  },
+  {
+   "text": "Therefore, lymph is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph, fluid_leaks_out)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore, lymph is a fluid that leaks out of capillaries into spaces between cells.",
+ "answer_atom": "IsA(lymph, fluid_leaks_out)",
+ "raw_generation": "Lymph, a fluid rich in white blood cells, flows through the lymphatic vessels.\nLymph, a fluid rich in white blood cells, is a fluid that leaks out of capillaries into spaces between cells.\nTherefore, lymph is a fluid that leaks out of capillaries into spaces between cells.\n"
+}

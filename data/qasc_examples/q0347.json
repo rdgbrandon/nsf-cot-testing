@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QFUFYSY9YEMO23L6P9I9FFEK53F48",
+ "question": "What is a bolus?",
+ "gold": "moistened food",
+ "choices": [
+  {
+   "label": "A",
+   "text": "moistened food"
+  },
+  {
+   "label": "B",
+   "text": "SI units"
+  },
+  {
+   "label": "C",
+   "text": "a producer"
+  },
+  {
+   "label": "D",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "E",
+   "text": "precipitation"
+  },
+  {
+   "label": "F",
+   "text": "Fractions"
+  },
+  {
+   "label": "G",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "H",
+   "text": "measuring device"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+  "Feeds are mixed with saliva in the mouth to make a moist bolus that can be easily swallowed."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(food, easier_chew_because)"
+  ],
+  [
+   "CapableOf(feeds_mixed_with, easily_swallowed)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+   "atoms": [
+    "HasProperty(food, easier_chew_because)"
+   ]
+  },
+  {
+   "text": "Feeds are mixed with saliva in the mouth to make a moist bolus that can be easily swallowed.",
+   "atoms": [
+    "CapableOf(feeds_mixed_with, easily_swallowed)"
+   ]
+  },
+  {
+   "text": "Therefore a bolus is a moist bolus that can be easily swallowed.",
+   "atoms": [
+    "CapableOf(bolus_moist_bolus, easily_swallowed)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a bolus is a moist bolus that can be easily swallowed.",
+ "answer_atom": "CapableOf(bolus_moist_bolus, easily_swallowed)",
+ "raw_generation": "Food is easier to chew because it is moistened by saliva from the salivary glands.\nFeeds are mixed with saliva in the mouth to make a moist bolus that can be easily swallowed.\nTherefore a bolus is a moist bolus that can be easily swallowed.\n"
+}

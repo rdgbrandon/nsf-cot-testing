@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "34HJIJKLP5VBKZPB64EMR1I0LPQ4VD",
+ "question": "Ancestors of hagfish are thought to have been the earliest creatures with what?",
+ "gold": "bones",
+ "choices": [
+  {
+   "label": "A",
+   "text": "pigment"
+  },
+  {
+   "label": "B",
+   "text": "bones"
+  },
+  {
+   "label": "C",
+   "text": "keratin"
+  },
+  {
+   "label": "D",
+   "text": "life"
+  },
+  {
+   "label": "E",
+   "text": "shells"
+  },
+  {
+   "label": "F",
+   "text": "size"
+  },
+  {
+   "label": "G",
+   "text": "wings"
+  },
+  {
+   "label": "H",
+   "text": "arms"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Bone is found only in vertebrates ."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "HasProperty(bone, found_only_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest creatures with bone.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_creatures_with)"
+   ]
+  }
+ ],
+ "answer_text": "Ancestors of hagfish are thought to have been the earliest creatures with bone.",
+ "answer_atom": "HasA(ancestors_hagfish_thought, earliest_creatures_with)",
+ "raw_generation": "Ancestors of hagfish are thought to have been the earliest vertebrates.\nAncestors of hagfish are thought to have been the earliest creatures with bone.\n"
+}

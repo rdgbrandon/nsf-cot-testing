@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZAZR5XV01HVON700G97V57K12ECZD",
+ "question": "lightning can cause what to be destroyed",
+ "gold": "forests",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cartilage"
+  },
+  {
+   "label": "B",
+   "text": "neurones"
+  },
+  {
+   "label": "C",
+   "text": "forests"
+  },
+  {
+   "label": "D",
+   "text": "our planet"
+  },
+  {
+   "label": "E",
+   "text": "damaging"
+  },
+  {
+   "label": "F",
+   "text": "rocks"
+  },
+  {
+   "label": "G",
+   "text": "wildfire"
+  },
+  {
+   "label": "H",
+   "text": "reefs"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Forests are often at risk of being destroyed by forest fires."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "HasProperty(forests, at_risk_destroyed)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Forests are often at risk of being destroyed by forest fires.",
+   "atoms": [
+    "HasProperty(forests, at_risk_destroyed)"
+   ]
+  },
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Therefore forests are often at risk of being destroyed by forest fires.",
+   "atoms": [
+    "HasProperty(forests, at_risk_destroyed)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore forests are often at risk of being destroyed by forest fires.",
+ "answer_atom": "HasProperty(forests, at_risk_destroyed)",
+ "raw_generation": "Forests are often at risk of being destroyed by forest fires.\nLightning can cause a forest fire.\nTherefore forests are often at risk of being destroyed by forest fires.\n"
+}

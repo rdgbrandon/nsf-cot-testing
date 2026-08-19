@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3EG49X351UBH3BYKP78JCKZZNRTX69",
+ "question": "who can change ecosystems drastically?",
+ "gold": "humans",
+ "choices": [
+  {
+   "label": "A",
+   "text": "bears"
+  },
+  {
+   "label": "B",
+   "text": "roaches"
+  },
+  {
+   "label": "C",
+   "text": "lions"
+  },
+  {
+   "label": "D",
+   "text": "sponges"
+  },
+  {
+   "label": "E",
+   "text": "humans"
+  },
+  {
+   "label": "F",
+   "text": "lynx"
+  },
+  {
+   "label": "G",
+   "text": "jellyfish"
+  },
+  {
+   "label": "H",
+   "text": "animals"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Humans start most wildfires."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a wildfire changes an ecosystem drastically",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Therefore humans can change ecosystems drastically.",
+   "atoms": [
+    "Causes(humans_can, ecosystems_drastically)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore humans can change ecosystems drastically.",
+ "answer_atom": "Causes(humans_can, ecosystems_drastically)",
+ "raw_generation": "Humans start most wildfires.\na wildfire changes an ecosystem drastically\nTherefore humans can change ecosystems drastically.\n"
+}

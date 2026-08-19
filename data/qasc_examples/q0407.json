@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37W3JXSD6674XV30LL7PTS5L9KVWYW",
+ "question": "what needs to be scratched to measure hardness?",
+ "gold": "gems",
+ "choices": [
+  {
+   "label": "A",
+   "text": "nails"
+  },
+  {
+   "label": "B",
+   "text": "stoma"
+  },
+  {
+   "label": "C",
+   "text": "air"
+  },
+  {
+   "label": "D",
+   "text": "h2o"
+  },
+  {
+   "label": "E",
+   "text": "oaks"
+  },
+  {
+   "label": "F",
+   "text": "poles"
+  },
+  {
+   "label": "G",
+   "text": "weater"
+  },
+  {
+   "label": "H",
+   "text": "gems"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Most gem stones are hard minerals."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "HasProperty(gem_stones, hard_minerals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most gem stones are hard minerals.",
+   "atoms": [
+    "HasProperty(gem_stones, hard_minerals)"
+   ]
+  },
+  {
+   "text": "Measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Therefore gem stones are hard minerals.",
+   "atoms": [
+    "HasProperty(gem_stones, hard_minerals)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore gem stones are hard minerals.",
+ "answer_atom": "HasProperty(gem_stones, hard_minerals)",
+ "raw_generation": "Most gem stones are hard minerals.\nMeasuring the hardness of minerals requires scratching those materials.\nTherefore gem stones are hard minerals.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JZQSN0I3Q920IW51QBJI4CHO8RFGK",
+ "question": "What is the process by which neurons are created?",
+ "gold": "differentiation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "B",
+   "text": "communication"
+  },
+  {
+   "label": "C",
+   "text": "graduating"
+  },
+  {
+   "label": "D",
+   "text": "photosynthesis"
+  },
+  {
+   "label": "E",
+   "text": "Laboratory"
+  },
+  {
+   "label": "F",
+   "text": "Seconds and minutes"
+  },
+  {
+   "label": "G",
+   "text": "differentiation"
+  },
+  {
+   "label": "H",
+   "text": "melanin content"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Differentiation is the process by which unspecialized cells become specialized.",
+  "Neurones are highly specialized cells."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(differentiation, unspecialized_cells_become)"
+  ],
+  [
+   "HasProperty(neurones, highly_specialized_cells)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Neurones are highly specialized cells.",
+   "atoms": [
+    "HasProperty(neurones, highly_specialized_cells)"
+   ]
+  },
+  {
+   "text": "Differentiation is the process by which unspecialized cells become specialized.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_cells_become)"
+   ]
+  },
+  {
+   "text": "Therefore neurons are created by differentiation.",
+   "atoms": [
+    "HasProperty(neurons, created_by_differentiation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore neurons are created by differentiation.",
+ "answer_atom": "HasProperty(neurons, created_by_differentiation)",
+ "raw_generation": "Neurones are highly specialized cells.\nDifferentiation is the process by which unspecialized cells become specialized.\nTherefore neurons are created by differentiation.\n"
+}

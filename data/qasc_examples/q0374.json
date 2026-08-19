@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34YB12FSQYN86SOMNDFWDUWQBL6GM9",
+ "question": "a loss of what has created a hole over Antarctica?",
+ "gold": "natural atmosphere component",
+ "choices": [
+  {
+   "label": "A",
+   "text": "eruptive products"
+  },
+  {
+   "label": "B",
+   "text": "detritus and detrital organism"
+  },
+  {
+   "label": "C",
+   "text": "clouds"
+  },
+  {
+   "label": "D",
+   "text": "krill and plankton"
+  },
+  {
+   "label": "E",
+   "text": "h2o"
+  },
+  {
+   "label": "F",
+   "text": "single cell microorganisms"
+  },
+  {
+   "label": "G",
+   "text": "natural atmosphere component"
+  },
+  {
+   "label": "H",
+   "text": "gravity"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone Ozone is a natural component of the atmosphere."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "IsA(ozone_ozone, natural_component_atmosphere)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ozone is a natural component of the atmosphere.",
+   "atoms": [
+    "IsA(ozone, natural_component_atmosphere)"
+   ]
+  },
+  {
+   "text": "Ozone holes are holes in the ozone layer.",
+   "atoms": [
+    "HasProperty(ozone_holes, holes_in_ozone)"
+   ]
+  },
+  {
+   "text": "Therefore ozone holes are holes in the ozone layer.",
+   "atoms": [
+    "HasProperty(ozone_holes, holes_in_ozone)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore ozone holes are holes in the ozone layer.",
+ "answer_atom": "HasProperty(ozone_holes, holes_in_ozone)",
+ "raw_generation": "Ozone is a natural component of the atmosphere.\nOzone holes are holes in the ozone layer.\nTherefore ozone holes are holes in the ozone layer.\n"
+}

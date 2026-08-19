@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3S4AW7T80BH8OUDHS0CG4SKYLBKL42",
+ "question": "What increases moisture?",
+ "gold": "rain",
+ "choices": [
+  {
+   "label": "A",
+   "text": "desertification"
+  },
+  {
+   "label": "B",
+   "text": "Type O"
+  },
+  {
+   "label": "C",
+   "text": "rain"
+  },
+  {
+   "label": "D",
+   "text": "dehydration"
+  },
+  {
+   "label": "E",
+   "text": "wind"
+  },
+  {
+   "label": "F",
+   "text": "drought"
+  },
+  {
+   "label": "G",
+   "text": "17"
+  },
+  {
+   "label": "H",
+   "text": "Honey"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Precipitation increases moisture.",
+  "Rain is liquid precipitation."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(precipitation, moisture)"
+  ],
+  [
+   "HasProperty(rain, liquid_precipitation)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Rain is liquid precipitation.",
+   "atoms": [
+    "HasProperty(rain, liquid_precipitation)"
+   ]
+  },
+  {
+   "text": "Therefore precipitation increases moisture.",
+   "atoms": [
+    "Causes(precipitation, moisture)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore precipitation increases moisture.",
+ "answer_atom": "Causes(precipitation, moisture)",
+ "raw_generation": "Precipitation increases moisture.\nRain is liquid precipitation.\nTherefore precipitation increases moisture.\n"
+}

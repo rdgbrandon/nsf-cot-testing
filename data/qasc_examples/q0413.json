@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3IXQG4FA2TXX8RXHIIJD7XZ9QLJ9BH",
+ "question": "what does predicting weather require?",
+ "gold": "meteorologists",
+ "choices": [
+  {
+   "label": "A",
+   "text": "calibrated"
+  },
+  {
+   "label": "B",
+   "text": "melanin content"
+  },
+  {
+   "label": "C",
+   "text": "meteorologists"
+  },
+  {
+   "label": "D",
+   "text": "density"
+  },
+  {
+   "label": "E",
+   "text": "communication"
+  },
+  {
+   "label": "F",
+   "text": "feedback"
+  },
+  {
+   "label": "G",
+   "text": "gamma rays"
+  },
+  {
+   "label": "H",
+   "text": "feedback mechanisms"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "predicting weather requires studying weater",
+  "Meteorologists are scientists who study the weather."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(predicting_weather, studying_weater)"
+  ],
+  [
+   "HasProperty(meteorologists, scientists_who_study)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Meteorologists are scientists who study the weather.",
+   "atoms": [
+    "HasProperty(meteorologists, scientists_who_study)"
+   ]
+  },
+  {
+   "text": "Predicting weather requires studying weather.",
+   "atoms": [
+    "HasPrerequisite(predicting_weather, studying_weather)"
+   ]
+  },
+  {
+   "text": "Therefore meteorologists are scientists who study weather.",
+   "atoms": [
+    "HasProperty(meteorologists, scientists_who_study)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore meteorologists are scientists who study weather.",
+ "answer_atom": "HasProperty(meteorologists, scientists_who_study)",
+ "raw_generation": "Meteorologists are scientists who study the weather.\nPredicting weather requires studying weather.\nTherefore meteorologists are scientists who study weather.\n"
+}

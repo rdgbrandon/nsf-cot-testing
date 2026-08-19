@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30BXRYBRP4WIB0DBBL317SAIM9AHWJ",
+ "question": "What are pollens?",
+ "gold": "antigens that cause allergy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "eukaryotes"
+  },
+  {
+   "label": "B",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "C",
+   "text": "building blocks of organisms"
+  },
+  {
+   "label": "D",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "E",
+   "text": "bees"
+  },
+  {
+   "label": "F",
+   "text": "microscopic organisms"
+  },
+  {
+   "label": "G",
+   "text": "nucleotides composing polymers"
+  },
+  {
+   "label": "H",
+   "text": "diploid"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Any antigen that causes an allergy is called an allergen.",
+  "Many of the common allergens are pollens and dusts."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(antigen, allergy_called_allergen)"
+  ],
+  [
+   "HasProperty(common_allergens, pollens)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Any antigen that causes an allergy is called an allergen.",
+   "atoms": [
+    "Causes(antigen, allergy_called_allergen)"
+   ]
+  },
+  {
+   "text": "Many of the common allergens are pollens and dusts.",
+   "atoms": [
+    "HasProperty(common_allergens, pollens)"
+   ]
+  },
+  {
+   "text": "Therefore pollens are allergens.",
+   "atoms": [
+    "HasProperty(pollens, allergens)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore pollens are allergens.",
+ "answer_atom": "HasProperty(pollens, allergens)",
+ "raw_generation": "Any antigen that causes an allergy is called an allergen.\nMany of the common allergens are pollens and dusts.\nTherefore pollens are allergens.\n"
+}

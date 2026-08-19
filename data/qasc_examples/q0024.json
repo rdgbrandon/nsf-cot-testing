@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3MRNMEIQW55LOQWALBD97WE4YJPDL9",
+ "question": "What are safety goggles used for?",
+ "gold": "protect eyes in the lab",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Stopping a vehicle"
+  },
+  {
+   "label": "B",
+   "text": "Transporting humans"
+  },
+  {
+   "label": "C",
+   "text": "protect eyes in the lab"
+  },
+  {
+   "label": "D",
+   "text": "safe driving"
+  },
+  {
+   "label": "E",
+   "text": "protect feet in the lab"
+  },
+  {
+   "label": "F",
+   "text": "protect arms in the lab"
+  },
+  {
+   "label": "G",
+   "text": "protect hair in the lab"
+  },
+  {
+   "label": "H",
+   "text": "transportation"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "safety goggles are used for protecting the eyes during experiments",
+  "Lab experiments are group projects."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(safety_goggles, protecting_eyes_during)"
+  ],
+  [
+   "HasProperty(lab_experiments, group_projects)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  },
+  {
+   "text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+ "answer_atom": "UsedFor(safety_goggles, protecting_eyes_during)",
+ "raw_generation": "Safety goggles are used for protecting the eyes during experiments.\nSafety goggles are used for protecting the eyes during experiments.\nTherefore safety goggles are used for protecting the eyes during experiments.\n"
+}

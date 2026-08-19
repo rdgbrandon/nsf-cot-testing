@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3U84XHCDICCSTJUL713PC7VWVEJ4ZE",
+ "question": "What are most crags formed by?",
+ "gold": "melting glaciers",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hurricanes"
+  },
+  {
+   "label": "B",
+   "text": "permeable walls"
+  },
+  {
+   "label": "C",
+   "text": "melting glaciers"
+  },
+  {
+   "label": "D",
+   "text": "lamphreys"
+  },
+  {
+   "label": "E",
+   "text": "tornadoes"
+  },
+  {
+   "label": "F",
+   "text": "coarse grit"
+  },
+  {
+   "label": "G",
+   "text": "dogs"
+  },
+  {
+   "label": "H",
+   "text": "unicellular organisms"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "boulders are formed by glaciers melting sometimes",
+  "Most of the crags are boulders."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(boulders, formed_by_glaciers)"
+  ],
+  [
+   "HasProperty(crags, boulders)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most of the crags are boulders.",
+   "atoms": [
+    "HasProperty(crags, boulders)"
+   ]
+  },
+  {
+   "text": "Boulders are formed by glaciers melting sometimes.",
+   "atoms": [
+    "HasProperty(boulders, formed_by_glaciers)"
+   ]
+  },
+  {
+   "text": "Therefore most crags are formed by glaciers melting sometimes.",
+   "atoms": [
+    "HasProperty(crags, formed_by_glaciers)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore most crags are formed by glaciers melting sometimes.",
+ "answer_atom": "HasProperty(crags, formed_by_glaciers)",
+ "raw_generation": "Most of the crags are boulders.\nBoulders are formed by glaciers melting sometimes.\nTherefore most crags are formed by glaciers melting sometimes.\n"
+}

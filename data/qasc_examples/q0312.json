@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3JCG6DTRV3PQ4WGSI2RPOHKXNGIQQH",
+ "question": "What does a hole over Antarctica cause?",
+ "gold": "Global warming",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Global warming"
+  },
+  {
+   "label": "B",
+   "text": "air pollution"
+  },
+  {
+   "label": "C",
+   "text": "Cold weather"
+  },
+  {
+   "label": "D",
+   "text": "religion"
+  },
+  {
+   "label": "E",
+   "text": "erosion"
+  },
+  {
+   "label": "F",
+   "text": "change an ecosystem"
+  },
+  {
+   "label": "G",
+   "text": "destroyed crops"
+  },
+  {
+   "label": "H",
+   "text": "patch"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone depletion causes global warming."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "Causes(ozone_depletion, global_warming)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ozone depletion causes global warming.",
+   "atoms": [
+    "Causes(ozone_depletion, global_warming)"
+   ]
+  },
+  {
+   "text": "Therefore a hole over Antarctica causes global warming.",
+   "atoms": [
+    "Causes(hole_over_antarctica, global_warming)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a hole over Antarctica causes global warming.",
+ "answer_atom": "Causes(hole_over_antarctica, global_warming)",
+ "raw_generation": "Ozone depletion causes global warming.\nOzone depletion causes global warming.\nTherefore a hole over Antarctica causes global warming.\n"
+}

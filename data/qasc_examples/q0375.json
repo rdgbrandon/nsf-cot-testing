@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3RU7GD8VPOSHH0UQAT15JC9O3K6SPX",
+ "question": "What is a less flexible than a semi-translucent tissue?",
+ "gold": "bone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "adult"
+  },
+  {
+   "label": "B",
+   "text": "silk"
+  },
+  {
+   "label": "C",
+   "text": "bone"
+  },
+  {
+   "label": "D",
+   "text": "stoma"
+  },
+  {
+   "label": "E",
+   "text": "bar"
+  },
+  {
+   "label": "F",
+   "text": "Mohs"
+  },
+  {
+   "label": "G",
+   "text": "weater"
+  },
+  {
+   "label": "H",
+   "text": "nodes"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Grossly, cartilage is a semi-translucent tissue, firm, but more flexible than bone."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "IsA(cartilage, semi-translucent_tissue_firm)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Grossly, cartilage is a semi-translucent tissue, firm, but more flexible than bone.",
+   "atoms": [
+    "IsA(cartilage, semi-translucent_tissue_firm)"
+   ]
+  },
+  {
+   "text": "Therefore bone is less flexible than cartilage.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bone is less flexible than cartilage.",
+ "answer_atom": "HasProperty(bone, less_flexible_than)",
+ "raw_generation": "Bone is less flexible than cartilage.\nGrossly, cartilage is a semi-translucent tissue, firm, but more flexible than bone.\nTherefore bone is less flexible than cartilage.\n"
+}

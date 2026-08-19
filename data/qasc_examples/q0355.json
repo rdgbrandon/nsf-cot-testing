@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "336KAV9KYQRILF5T71II5LPWJQ62YU",
+ "question": "What regulates chemical messengers in the body?",
+ "gold": "feedback mechanisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "several genes"
+  },
+  {
+   "label": "B",
+   "text": "wooden mechanisms"
+  },
+  {
+   "label": "C",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "D",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "E",
+   "text": "Lymphocytes"
+  },
+  {
+   "label": "F",
+   "text": "mechanical mechanisms"
+  },
+  {
+   "label": "G",
+   "text": "electronic mechanisms"
+  },
+  {
+   "label": "H",
+   "text": "Two or more sets of alleles"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Most hormones are regulated by feedback mechanisms.",
+  "Hormones are chemical messengers in the body."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hormones, regulated_by_feedback)"
+  ],
+  [
+   "HasProperty(hormones, chemical_messengers_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hormones are chemical messengers in the body.",
+   "atoms": [
+    "HasProperty(hormones, chemical_messengers_in)"
+   ]
+  },
+  {
+   "text": "Hormones are regulated by feedback mechanisms.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_feedback)"
+   ]
+  },
+  {
+   "text": "Therefore hormones are regulated by feedback mechanisms.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_feedback)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hormones are regulated by feedback mechanisms.",
+ "answer_atom": "HasProperty(hormones, regulated_by_feedback)",
+ "raw_generation": "Hormones are chemical messengers in the body.\nHormones are regulated by feedback mechanisms.\nTherefore hormones are regulated by feedback mechanisms.\n"
+}

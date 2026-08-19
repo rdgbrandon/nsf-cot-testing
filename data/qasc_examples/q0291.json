@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30OG32W0SUAG4WDVTJ48Q60EZ24NEC",
+ "question": "Which aspect of a sponge's cells allow it to collect food?",
+ "gold": "flagellum",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the cervix"
+  },
+  {
+   "label": "B",
+   "text": "teeth"
+  },
+  {
+   "label": "C",
+   "text": "flagellum"
+  },
+  {
+   "label": "D",
+   "text": "cartilage"
+  },
+  {
+   "label": "E",
+   "text": "plasma"
+  },
+  {
+   "label": "F",
+   "text": "osculum"
+  },
+  {
+   "label": "G",
+   "text": "tissue"
+  },
+  {
+   "label": "H",
+   "text": "potassium"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Sponges have specialized cells called collar cells.",
+  "Flagellum of collar cell cause current to pass over collar and food is collected."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(sponges, specialized_cells_called)"
+  ],
+  [
+   "Causes(flagellum_collar_cell, current_pass_over)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges have specialized cells called collar cells.",
+   "atoms": [
+    "HasA(sponges, specialized_cells_called)"
+   ]
+  },
+  {
+   "text": "Flagellum of collar cell cause current to pass over collar and food is collected.",
+   "atoms": [
+    "Causes(flagellum_collar_cell, current_pass_over)"
+   ]
+  },
+  {
+   "text": "Therefore the collar cells allow the sponge to collect food.",
+   "atoms": [
+    "Causes(collar_cells, sponge_collect_food)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the collar cells allow the sponge to collect food.",
+ "answer_atom": "Causes(collar_cells, sponge_collect_food)",
+ "raw_generation": "Sponges have specialized cells called collar cells.\nFlagellum of collar cell cause current to pass over collar and food is collected.\nTherefore the collar cells allow the sponge to collect food.\n"
+}

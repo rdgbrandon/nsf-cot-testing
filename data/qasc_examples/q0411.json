@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3SNVL38CI4R0ZS8E0F6X8QJ7N3UKC2",
+ "question": "what is a polygenic trait?",
+ "gold": "melanin amount",
+ "choices": [
+  {
+   "label": "A",
+   "text": "weight"
+  },
+  {
+   "label": "B",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "C",
+   "text": "density"
+  },
+  {
+   "label": "D",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "E",
+   "text": "Flowers"
+  },
+  {
+   "label": "F",
+   "text": "h2o"
+  },
+  {
+   "label": "G",
+   "text": "black widows"
+  },
+  {
+   "label": "H",
+   "text": "melanin amount"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Skin color is another polygenic trait.",
+  "Melanin is the skin pigment that gives the skin a tan color."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(skin_color, another_polygenic_trait)"
+  ],
+  [
+   "HasA(melanin_skin_pigment, skin_tan_color)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Melanin is the skin pigment that gives the skin a tan color.",
+   "atoms": [
+    "HasA(melanin_skin_pigment, skin_tan_color)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is another polygenic trait.",
+ "answer_atom": "HasProperty(skin_color, another_polygenic_trait)",
+ "raw_generation": "Skin color is another polygenic trait.\nMelanin is the skin pigment that gives the skin a tan color.\nTherefore skin color is another polygenic trait.\n"
+}

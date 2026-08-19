@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30JNVC0OR9JDR3HPZC4VF3SWWC2QH3",
+ "question": "What is a pivotal later stage of human development?",
+ "gold": "last stage before adulthood",
+ "choices": [
+  {
+   "label": "A",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "B",
+   "text": "Extensive bone growth"
+  },
+  {
+   "label": "C",
+   "text": "period after birth"
+  },
+  {
+   "label": "D",
+   "text": "during puberty"
+  },
+  {
+   "label": "E",
+   "text": "specialized cells"
+  },
+  {
+   "label": "F",
+   "text": "fetal development"
+  },
+  {
+   "label": "G",
+   "text": "where insulin is secreted"
+  },
+  {
+   "label": "H",
+   "text": "last stage before adulthood"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Adolescence is the last stage of life before adulthood.",
+  "Adolescence is a pivotal stage of human development."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(adolescence, last_stage_life)"
+  ],
+  [
+   "IsA(adolescence, pivotal_stage_human)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Adolescence is a pivotal stage of human development.",
+   "atoms": [
+    "IsA(adolescence, pivotal_stage_human)"
+   ]
+  },
+  {
+   "text": "Adolescence is the last stage of life before adulthood.",
+   "atoms": [
+    "HasProperty(adolescence, last_stage_life)"
+   ]
+  },
+  {
+   "text": "Therefore adolescence is a pivotal stage of human development.",
+   "atoms": [
+    "IsA(adolescence, pivotal_stage_human)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore adolescence is a pivotal stage of human development.",
+ "answer_atom": "IsA(adolescence, pivotal_stage_human)",
+ "raw_generation": "Adolescence is a pivotal stage of human development.\nAdolescence is the last stage of life before adulthood.\nTherefore adolescence is a pivotal stage of human development.\n"
+}

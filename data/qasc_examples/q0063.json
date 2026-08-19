@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3XM0HYN6NKYG7HP89YH0UV59WCFPE7",
+ "question": "What makes a hurricane weaker?",
+ "gold": "Being over land",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Stronger winds"
+  },
+  {
+   "label": "B",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "C",
+   "text": "Tornadoes"
+  },
+  {
+   "label": "D",
+   "text": "Differences in speed"
+  },
+  {
+   "label": "E",
+   "text": "amount of heat"
+  },
+  {
+   "label": "F",
+   "text": "Being over land"
+  },
+  {
+   "label": "G",
+   "text": "chemical messengers"
+  },
+  {
+   "label": "H",
+   "text": "Warm water"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "when a hurricane moves over land , that hurricane will decrease in strength",
+  "Hurricanes grow strength from warm waters."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(when_hurricane_moves, in_strength)"
+  ],
+  [
+   "Causes(hurricanes_grow_strength, waters)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When a hurricane moves over land , that hurricane will decrease in strength.",
+   "atoms": [
+    "not Causes(when_hurricane_moves, in_strength)"
+   ]
+  },
+  {
+   "text": "Hurricanes grow strength from warm waters.",
+   "atoms": [
+    "Causes(hurricanes_grow_strength, waters)"
+   ]
+  }
+ ],
+ "answer_text": "Hurricanes grow strength from warm waters.",
+ "answer_atom": "Causes(hurricanes_grow_strength, waters)",
+ "raw_generation": "When a hurricane moves over land , that hurricane will decrease in strength.\nHurricanes grow strength from warm waters.\nTherefore hurricanes weaken from warm waters.\n"
+}

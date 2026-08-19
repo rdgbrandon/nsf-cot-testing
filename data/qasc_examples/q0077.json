@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WYGZ5XF3WEG69XAX1WXNVNP7Z2KS2",
+ "question": "What molecule can fit through thickend, rounded slightly irregular pores?",
+ "gold": "RNA",
+ "choices": [
+  {
+   "label": "A",
+   "text": "life"
+  },
+  {
+   "label": "B",
+   "text": "food"
+  },
+  {
+   "label": "C",
+   "text": "RNA"
+  },
+  {
+   "label": "D",
+   "text": "silk"
+  },
+  {
+   "label": "E",
+   "text": "CPU"
+  },
+  {
+   "label": "F",
+   "text": "bone"
+  },
+  {
+   "label": "G",
+   "text": "CIO"
+  },
+  {
+   "label": "H",
+   "text": "lynx"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "RNA is a small molecule that can squeeze through pores in the nuclear membrane.",
+  "Nuclear membranes are thickened, rounded and slightly irregular."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(rna_small_molecule, squeeze_through_pores)"
+  ],
+  [
+   "HasProperty(nuclear_membranes, thickened_rounded)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nuclear membranes are thickened, rounded and slightly irregular.",
+   "atoms": [
+    "HasProperty(nuclear_membranes, thickened_rounded)"
+   ]
+  },
+  {
+   "text": "RNA is a small molecule that can squeeze through pores in the nuclear membrane.",
+   "atoms": [
+    "CapableOf(rna_small_molecule, squeeze_through_pores)"
+   ]
+  },
+  {
+   "text": "Therefore RNA can fit through thickened, rounded and slightly irregular pores.",
+   "atoms": [
+    "CapableOf(rna, fit_through_thickened)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore RNA can fit through thickened, rounded and slightly irregular pores.",
+ "answer_atom": "CapableOf(rna, fit_through_thickened)",
+ "raw_generation": "Nuclear membranes are thickened, rounded and slightly irregular.\nRNA is a small molecule that can squeeze through pores in the nuclear membrane.\nTherefore RNA can fit through thickened, rounded and slightly irregular pores.\n"
+}

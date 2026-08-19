@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3LEP4MGT3GZ9BHAYUYOFTTIZIO5BD8",
+ "question": "what are found in the small intestine?",
+ "gold": "enzymes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens"
+  },
+  {
+   "label": "B",
+   "text": "stomach"
+  },
+  {
+   "label": "C",
+   "text": "coliform"
+  },
+  {
+   "label": "D",
+   "text": "respiration"
+  },
+  {
+   "label": "E",
+   "text": "fats"
+  },
+  {
+   "label": "F",
+   "text": "food"
+  },
+  {
+   "label": "G",
+   "text": "enzymes"
+  },
+  {
+   "label": "H",
+   "text": "urine"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Chemical digestion occurs mainly in the small intestine.",
+  "Enzymes are chemicals involved in digestion."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(enzymes, chemicals_involved_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Enzymes are chemicals involved in digestion.",
+   "atoms": [
+    "HasProperty(enzymes, chemicals_involved_in)"
+   ]
+  },
+  {
+   "text": "Chemical digestion occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore enzymes are found in the small intestine.",
+   "atoms": [
+    "AtLocation(enzymes, small_intestine)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore enzymes are found in the small intestine.",
+ "answer_atom": "AtLocation(enzymes, small_intestine)",
+ "raw_generation": "Enzymes are chemicals involved in digestion.\nChemical digestion occurs mainly in the small intestine.\nTherefore enzymes are found in the small intestine.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3634BBTX0OTGW920REBM3GPXTX7FIE",
+ "question": "Crocodilian mothers provide care to what?",
+ "gold": "their young",
+ "choices": [
+  {
+   "label": "A",
+   "text": "their tails"
+  },
+  {
+   "label": "B",
+   "text": "their young"
+  },
+  {
+   "label": "C",
+   "text": "their skin"
+  },
+  {
+   "label": "D",
+   "text": "their prey"
+  },
+  {
+   "label": "E",
+   "text": "other members"
+  },
+  {
+   "label": "F",
+   "text": "a hosta"
+  },
+  {
+   "label": "G",
+   "text": "humans"
+  },
+  {
+   "label": "H",
+   "text": "Ages 0 to 3"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Reptile parents provide little if any care to their young.",
+  "Crocodilian mothers provide the most parental care compared to any other reptiles."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(reptile_parents, little_if_care)"
+  ],
+  [
+   "HasA(crocodilian_mothers, most_parental_care)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Crocodilian mothers provide the most parental care compared to any other reptiles.",
+   "atoms": [
+    "HasA(crocodilian_mothers, most_parental_care)"
+   ]
+  },
+  {
+   "text": "Crocodiles provide little if any care to their young.",
+   "atoms": [
+    "HasA(crocodiles, little_if_care)"
+   ]
+  },
+  {
+   "text": "Therefore crocodilian mothers provide the most parental care compared to any other reptiles.",
+   "atoms": [
+    "HasA(crocodilian_mothers, most_parental_care)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore crocodilian mothers provide the most parental care compared to any other reptiles.",
+ "answer_atom": "HasA(crocodilian_mothers, most_parental_care)",
+ "raw_generation": "Crocodilian mothers provide the most parental care compared to any other reptiles.\nCrocodiles provide little if any care to their young.\nTherefore crocodilian mothers provide the most parental care compared to any other reptiles.\n"
+}

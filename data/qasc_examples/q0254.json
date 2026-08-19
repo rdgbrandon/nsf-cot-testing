@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3IJXV6UZ1XIDZZ79I9BGK53GSP9RIG",
+ "question": "what kind of fat is solid at room temperature?",
+ "gold": "saturated",
+ "choices": [
+  {
+   "label": "A",
+   "text": "animals"
+  },
+  {
+   "label": "B",
+   "text": "Type O"
+  },
+  {
+   "label": "C",
+   "text": "saturated"
+  },
+  {
+   "label": "D",
+   "text": "Unsafe"
+  },
+  {
+   "label": "E",
+   "text": "Therapsids"
+  },
+  {
+   "label": "F",
+   "text": "grams"
+  },
+  {
+   "label": "G",
+   "text": "mammals"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "For example, butter is solid at room temperature, therefore it is mainly saturated."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  [
+   "HasProperty(butter, solid_at_room)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Therefore butter is mainly saturated.",
+   "atoms": [
+    "HasProperty(butter, saturated)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter is mainly saturated.",
+ "answer_atom": "HasProperty(butter, saturated)",
+ "raw_generation": "Butter is a fat that is a solid at room temperature.\nTherefore butter is mainly saturated.\n"
+}

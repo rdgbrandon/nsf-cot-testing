@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WT783CTPBGZ6P4KU2T49N0HWVUCBN",
+ "question": "What is caused by moving plates?",
+ "gold": "mountains",
+ "choices": [
+  {
+   "label": "A",
+   "text": "dust clouds"
+  },
+  {
+   "label": "B",
+   "text": "danger"
+  },
+  {
+   "label": "C",
+   "text": "friction"
+  },
+  {
+   "label": "D",
+   "text": "wind storms"
+  },
+  {
+   "label": "E",
+   "text": "precipitation"
+  },
+  {
+   "label": "F",
+   "text": "air pollution"
+  },
+  {
+   "label": "G",
+   "text": "mountains"
+  },
+  {
+   "label": "H",
+   "text": "hurricanes"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "Earthquakes Earthquakes are the results of moving plates."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  [
+   "HasProperty(earthquakes_earthquakes, results_moving_plates)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Earthquakes are the results of moving plates.",
+   "atoms": [
+    "HasProperty(earthquakes, results_moving_plates)"
+   ]
+  },
+  {
+   "text": "Moving plates cause mountains to form.",
+   "atoms": [
+    "Causes(moving_plates, mountains_form)"
+   ]
+  },
+  {
+   "text": "Therefore moving plates cause earthquakes.",
+   "atoms": [
+    "Causes(moving_plates, earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore moving plates cause earthquakes.",
+ "answer_atom": "Causes(moving_plates, earthquakes)",
+ "raw_generation": "Earthquakes are the results of moving plates.\nMoving plates cause mountains to form.\nTherefore moving plates cause earthquakes.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3P529IW9KYKIMAA6CH8ZVWHP532FLS",
+ "question": "When vibrations reach the ear, what can be heard?",
+ "gold": "music",
+ "choices": [
+  {
+   "label": "A",
+   "text": "insects"
+  },
+  {
+   "label": "B",
+   "text": "silence"
+  },
+  {
+   "label": "C",
+   "text": "shaking"
+  },
+  {
+   "label": "D",
+   "text": "danger"
+  },
+  {
+   "label": "E",
+   "text": "loneliness"
+  },
+  {
+   "label": "F",
+   "text": "Yes"
+  },
+  {
+   "label": "G",
+   "text": "quiet"
+  },
+  {
+   "label": "H",
+   "text": "music"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "when sound reaches the ear , that sound can be heard",
+  "Music is basically sound produced by vibrations."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(when_sound_reaches, heard)"
+  ],
+  [
+   "Causes(vibrations, music_basically_sound)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When vibrations reach the ear, that sound can be heard.",
+   "atoms": [
+    "CapableOf(when_vibrations_reach, heard)"
+   ]
+  },
+  {
+   "text": "Music is basically sound produced by vibrations.",
+   "atoms": [
+    "Causes(vibrations, music_basically_sound)"
+   ]
+  },
+  {
+   "text": "Therefore music can be heard when vibrations reach the ear.",
+   "atoms": [
+    "CapableOf(music, heard_when_vibrations)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore music can be heard when vibrations reach the ear.",
+ "answer_atom": "CapableOf(music, heard_when_vibrations)",
+ "raw_generation": "When vibrations reach the ear, that sound can be heard.\nMusic is basically sound produced by vibrations.\nTherefore music can be heard when vibrations reach the ear.\n"
+}

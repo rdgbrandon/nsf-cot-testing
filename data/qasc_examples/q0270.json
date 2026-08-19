@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "33JKGHPFYCTEGK58AHSR3E5N6EKNM8",
+ "question": "what can be used to show data",
+ "gold": "percentages",
+ "choices": [
+  {
+   "label": "A",
+   "text": "earthquakes"
+  },
+  {
+   "label": "B",
+   "text": "differentiation"
+  },
+  {
+   "label": "C",
+   "text": "seasonal"
+  },
+  {
+   "label": "D",
+   "text": "artwork"
+  },
+  {
+   "label": "E",
+   "text": "percentages"
+  },
+  {
+   "label": "F",
+   "text": "windows"
+  },
+  {
+   "label": "G",
+   "text": "Cladistics"
+  },
+  {
+   "label": "H",
+   "text": "statues"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Circle Graphs A circle graph or pie graph uses a circle divided into sections to show data."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Circle graphs A circle graph or pie graph uses a circle divided into sections to show data.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display percents",
+ "answer_atom": "CapableOf(circle_graph, used_display_percents)",
+ "raw_generation": "a circle graph can be used to display percents\nCircle graphs A circle graph or pie graph uses a circle divided into sections to show data.\nTherefore a circle graph can be used to display percents\n"
+}

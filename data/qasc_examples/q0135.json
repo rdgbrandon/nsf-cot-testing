@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LS2AMNW5FPNJK3C3PZLZCPX7BDOQB",
+ "question": "What does a dog use the stiff hairs on his face for?",
+ "gold": "For feeling.",
+ "choices": [
+  {
+   "label": "A",
+   "text": "movement"
+  },
+  {
+   "label": "B",
+   "text": "how they move"
+  },
+  {
+   "label": "C",
+   "text": "expression"
+  },
+  {
+   "label": "D",
+   "text": "visibility"
+  },
+  {
+   "label": "E",
+   "text": "For emotion."
+  },
+  {
+   "label": "F",
+   "text": "For feeling."
+  },
+  {
+   "label": "G",
+   "text": "For styling."
+  },
+  {
+   "label": "H",
+   "text": "For hearing."
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "whiskers are used for feeling by animals",
+  "Whiskers Whiskers are the stiff hairs on the dog's face."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(whiskers, feeling_by_animals)"
+  ],
+  [
+   "HasProperty(whiskers_whiskers, stiff_hairs_on)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Whiskers are used for feeling by animals.",
+   "atoms": [
+    "UsedFor(whiskers, feeling_by_animals)"
+   ]
+  },
+  {
+   "text": "Whiskers are the stiff hairs on the dog's face.",
+   "atoms": [
+    "HasProperty(whiskers, stiff_hairs_on)"
+   ]
+  },
+  {
+   "text": "Therefore whiskers are used for feeling by animals.",
+   "atoms": [
+    "UsedFor(whiskers, feeling_by_animals)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore whiskers are used for feeling by animals.",
+ "answer_atom": "UsedFor(whiskers, feeling_by_animals)",
+ "raw_generation": "Whiskers are used for feeling by animals.\nWhiskers are the stiff hairs on the dog's face.\nTherefore whiskers are used for feeling by animals.\n"
+}

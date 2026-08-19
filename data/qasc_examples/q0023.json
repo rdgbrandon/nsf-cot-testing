@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z2R0DQ0JHDKFAO2706OYIXGNTUE20",
+ "question": "What requires meteorology?",
+ "gold": "predicting weather",
+ "choices": [
+  {
+   "label": "A",
+   "text": "waiting for bad weather"
+  },
+  {
+   "label": "B",
+   "text": "gas spreads in the air"
+  },
+  {
+   "label": "C",
+   "text": "precipitation"
+  },
+  {
+   "label": "D",
+   "text": "moving over land"
+  },
+  {
+   "label": "E",
+   "text": "predicting weather"
+  },
+  {
+   "label": "F",
+   "text": "extremely dangerous storms"
+  },
+  {
+   "label": "G",
+   "text": "measure of motion"
+  },
+  {
+   "label": "H",
+   "text": "hoping for good weather"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "predicting weather requires studying weater",
+  "Introduction to the Weather Introduction to Weather Meteorology is the study of weather."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(predicting_weather, studying_weater)"
+  ],
+  [
+   "HasProperty(introduction_weather_introduction, study_weather)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Meteorology requires studying weather.",
+   "atoms": [
+    "HasPrerequisite(meteorology, studying_weather)"
+   ]
+  },
+  {
+   "text": "Meteorology is the study of weather.",
+   "atoms": [
+    "HasProperty(meteorology, study_weather)"
+   ]
+  },
+  {
+   "text": "Therefore meteorology requires studying weather.",
+   "atoms": [
+    "HasPrerequisite(meteorology, studying_weather)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore meteorology requires studying weather.",
+ "answer_atom": "HasPrerequisite(meteorology, studying_weather)",
+ "raw_generation": "Meteorology requires studying weather.\nMeteorology is the study of weather.\nTherefore meteorology requires studying weather.\n"
+}

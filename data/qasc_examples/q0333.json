@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3MTMREQS4VH31D5X5FT9Q6NE87BWAZ",
+ "question": "What is inherited?",
+ "gold": "Skin color",
+ "choices": [
+  {
+   "label": "A",
+   "text": "fever"
+  },
+  {
+   "label": "B",
+   "text": "dirt"
+  },
+  {
+   "label": "C",
+   "text": "sense"
+  },
+  {
+   "label": "D",
+   "text": "enzymes"
+  },
+  {
+   "label": "E",
+   "text": "Lymphocytes"
+  },
+  {
+   "label": "F",
+   "text": "Skin color"
+  },
+  {
+   "label": "G",
+   "text": "layers"
+  },
+  {
+   "label": "H",
+   "text": "diphtheria"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Some traits are inherited."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(traits, inherited)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Some traits are inherited.",
+   "atoms": [
+    "HasProperty(traits, inherited)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is inherited.",
+   "atoms": [
+    "HasProperty(skin_color, inherited)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is inherited.",
+ "answer_atom": "HasProperty(skin_color, inherited)",
+ "raw_generation": "Skin color is a polygenic trait.\nSome traits are inherited.\nTherefore skin color is inherited.\n"
+}

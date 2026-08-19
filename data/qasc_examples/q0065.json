@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "31HQ4X3T3S9RQFFSI18Y2V04XPKLS0",
+ "question": "what uses whiskers for feeling?",
+ "gold": "cats",
+ "choices": [
+  {
+   "label": "A",
+   "text": "adult"
+  },
+  {
+   "label": "B",
+   "text": "jellyfish"
+  },
+  {
+   "label": "C",
+   "text": "cats"
+  },
+  {
+   "label": "D",
+   "text": "babies"
+  },
+  {
+   "label": "E",
+   "text": "cows"
+  },
+  {
+   "label": "F",
+   "text": "bacteria"
+  },
+  {
+   "label": "G",
+   "text": "humans"
+  },
+  {
+   "label": "H",
+   "text": "weather"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "whiskers are used for feeling by animals",
+  "All cats are animals."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(whiskers, feeling_by_animals)"
+  ],
+  [
+   "HasProperty(cats, animals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All cats are animals.",
+   "atoms": [
+    "HasProperty(cats, animals)"
+   ]
+  },
+  {
+   "text": "Whiskers are used for feeling by animals.",
+   "atoms": [
+    "UsedFor(whiskers, feeling_by_animals)"
+   ]
+  },
+  {
+   "text": "Therefore whiskers are used for feeling by cats.",
+   "atoms": [
+    "UsedFor(whiskers, feeling_by_cats)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore whiskers are used for feeling by cats.",
+ "answer_atom": "UsedFor(whiskers, feeling_by_cats)",
+ "raw_generation": "All cats are animals.\nWhiskers are used for feeling by animals.\nTherefore whiskers are used for feeling by cats.\n"
+}

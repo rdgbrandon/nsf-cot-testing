@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3IXEICO792IAMUP0KX7MNHET7NC6TN",
+ "question": "What is released during sexual intercourse?",
+ "gold": "Sperm",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Sperm"
+  },
+  {
+   "label": "B",
+   "text": "calcium"
+  },
+  {
+   "label": "C",
+   "text": "nectar"
+  },
+  {
+   "label": "D",
+   "text": "oxygen"
+  },
+  {
+   "label": "E",
+   "text": "Fertilized eggs"
+  },
+  {
+   "label": "F",
+   "text": "antigen"
+  },
+  {
+   "label": "G",
+   "text": "Saliva"
+  },
+  {
+   "label": "H",
+   "text": "Ovaries"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "During intercourse several hundred million sperm are released inside the vagina."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(during_intercourse_several, released_inside_vagina)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "During intercourse several hundred million sperm are released inside the vagina.",
+   "atoms": [
+    "HasProperty(during_intercourse_several, released_inside_vagina)"
+   ]
+  },
+  {
+   "text": "Therefore during intercourse several hundred million sperm are released inside the vagina.",
+   "atoms": [
+    "HasProperty(during_intercourse_several, released_inside_vagina)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore during intercourse several hundred million sperm are released inside the vagina.",
+ "answer_atom": "HasProperty(during_intercourse_several, released_inside_vagina)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nDuring intercourse several hundred million sperm are released inside the vagina.\nTherefore during intercourse several hundred million sperm are released inside the vagina.\n"
+}

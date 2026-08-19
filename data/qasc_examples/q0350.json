@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Y54SXRO1LKVO5F1GF5P3NS9EMXTU9",
+ "question": "What is a polygenic trait?",
+ "gold": "pigmentation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "dwarfism"
+  },
+  {
+   "label": "B",
+   "text": "black widows"
+  },
+  {
+   "label": "C",
+   "text": "pigmentation"
+  },
+  {
+   "label": "D",
+   "text": "Sickle-cell disease"
+  },
+  {
+   "label": "E",
+   "text": "orange"
+  },
+  {
+   "label": "F",
+   "text": "coliform"
+  },
+  {
+   "label": "G",
+   "text": "canis lupus"
+  },
+  {
+   "label": "H",
+   "text": "ability to roll tongue"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Skin color is another polygenic trait.",
+  "Skin color is determined by the melanin pigment in the skin cells."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(skin_color, another_polygenic_trait)"
+  ],
+  [
+   "HasProperty(skin_color, determined_by_melanin)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is determined by the melanin pigment in the skin cells.",
+   "atoms": [
+    "HasProperty(skin_color, determined_by_melanin)"
+   ]
+  },
+  {
+   "text": "Skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is determined by the melanin pigment in the skin cells.",
+   "atoms": [
+    "HasProperty(skin_color, determined_by_melanin)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is determined by the melanin pigment in the skin cells.",
+ "answer_atom": "HasProperty(skin_color, determined_by_melanin)",
+ "raw_generation": "Skin color is determined by the melanin pigment in the skin cells.\nSkin color is another polygenic trait.\nTherefore skin color is determined by the melanin pigment in the skin cells.\n"
+}

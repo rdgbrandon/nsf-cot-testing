@@ -1,0 +1,66 @@
+{
+ "dataset": "QASC",
+ "qid": "3YDTZAI2WXFVYN9DZQUXKDBKJVK41W",
+ "question": "What do fingers have over the ends that become more brittle with age?",
+ "gold": "protective plates",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "B",
+   "text": "far fewer in number"
+  },
+  {
+   "label": "C",
+   "text": "protective plates"
+  },
+  {
+   "label": "D",
+   "text": "Major effects"
+  },
+  {
+   "label": "E",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "F",
+   "text": "protection"
+  },
+  {
+   "label": "G",
+   "text": "changes in size"
+  },
+  {
+   "label": "H",
+   "text": "several genes"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Fingernails prevent injury by forming protective plates over the ends of the fingers.",
+  "Fingernails become more brittle with age."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fingernails, injury_by_forming)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Fingernails become more brittle with age.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore fingers have over the ends that become more brittle with age.",
+   "atoms": [
+    "HasA(fingers, over_ends_become)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fingers have over the ends that become more brittle with age.",
+ "answer_atom": "HasA(fingers, over_ends_become)",
+ "raw_generation": "Fingernails prevent injury by forming protective plates over the ends of the fingers.\nFingernails become more brittle with age.\nTherefore fingers have over the ends that become more brittle with age.\n"
+}

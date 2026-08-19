@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3TEM0PF1Q5W8RU7OWIRQ9CMGS0V0DV",
+ "question": "What increases with altitude?",
+ "gold": "moisture",
+ "choices": [
+  {
+   "label": "A",
+   "text": "moisture"
+  },
+  {
+   "label": "B",
+   "text": "elephants"
+  },
+  {
+   "label": "C",
+   "text": "worms"
+  },
+  {
+   "label": "D",
+   "text": "fever"
+  },
+  {
+   "label": "E",
+   "text": "heat"
+  },
+  {
+   "label": "F",
+   "text": "Gravity"
+  },
+  {
+   "label": "G",
+   "text": "water vapor"
+  },
+  {
+   "label": "H",
+   "text": "earthquakes"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Precipitation increases moisture.",
+  "Local precipitation increases sharply with altitude."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(precipitation, moisture)"
+  ],
+  [
+   "Causes(local_precipitation, sharply_with_altitude)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Local precipitation increases sharply with altitude.",
+   "atoms": [
+    "Causes(local_precipitation, sharply_with_altitude)"
+   ]
+  },
+  {
+   "text": "Therefore local precipitation increases with altitude.",
+   "atoms": [
+    "Causes(local_precipitation, with_altitude)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore local precipitation increases with altitude.",
+ "answer_atom": "Causes(local_precipitation, with_altitude)",
+ "raw_generation": "Precipitation increases moisture.\nLocal precipitation increases sharply with altitude.\nTherefore local precipitation increases with altitude.\n"
+}

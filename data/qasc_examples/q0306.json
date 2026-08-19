@@ -1,0 +1,78 @@
+{
+ "dataset": "QASC",
+ "qid": "3SPJ0334212IRB31EMOA42BDCLYJYZ",
+ "question": "Skin color is a trait controlled by what?",
+ "gold": "several genes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "B",
+   "text": "one gene"
+  },
+  {
+   "label": "C",
+   "text": "enzymes"
+  },
+  {
+   "label": "D",
+   "text": "keratin"
+  },
+  {
+   "label": "E",
+   "text": "one's descendants"
+  },
+  {
+   "label": "F",
+   "text": "several genes"
+  },
+  {
+   "label": "G",
+   "text": "the environment"
+  },
+  {
+   "label": "H",
+   "text": "a single gene"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Skin color is another polygenic trait.",
+  "Most dental variations are polygenic, that is controlled by several genes."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(skin_color, another_polygenic_trait)"
+  ],
+  [
+   "HasProperty(dental_variations, polygenic)",
+   "HasProperty(that, controlled_by_several)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a trait controlled by several genes.",
+   "atoms": [
+    "IsA(skin_color, trait_controlled_by)"
+   ]
+  },
+  {
+   "text": "Most dental variations are polygenic, that is controlled by several genes.",
+   "atoms": [
+    "HasProperty(dental_variations, polygenic)",
+    "HasProperty(that, controlled_by_several)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is controlled by several genes.",
+   "atoms": [
+    "HasProperty(skin_color, controlled_by_several)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is controlled by several genes.",
+ "answer_atom": "HasProperty(skin_color, controlled_by_several)",
+ "raw_generation": "Skin color is a trait controlled by several genes.\nMost dental variations are polygenic, that is controlled by several genes.\nTherefore skin color is controlled by several genes.\n"
+}

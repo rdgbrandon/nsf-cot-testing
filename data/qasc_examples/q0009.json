@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3S96KQ6I9M39734FUKF0TNOL1K6TD8",
+ "question": "What do most fish not have to deal with?",
+ "gold": "Temperature extremes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "negative feedback"
+  },
+  {
+   "label": "B",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "C",
+   "text": "Exposure to oxygen and water"
+  },
+  {
+   "label": "D",
+   "text": "the environment"
+  },
+  {
+   "label": "E",
+   "text": "Temperature extremes"
+  },
+  {
+   "label": "F",
+   "text": "protein foreign to the body."
+  },
+  {
+   "label": "G",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "H",
+   "text": "Warmer temperatures"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+  "Fish and other aquatic creatures are no exception."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(aquatic_organisms_do, deal_with_extremes)"
+  ],
+  [
+   "HasProperty(fish, no_exception)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+   "atoms": [
+    "HasA(aquatic_organisms_do, deal_with_extremes)"
+   ]
+  },
+  {
+   "text": "Fish and other aquatic creatures are no exception.",
+   "atoms": [
+    "HasProperty(fish, no_exception)"
+   ]
+  },
+  {
+   "text": "Therefore most fish do not have to deal with extremes of temperature or moisture.",
+   "atoms": [
+    "HasA(fish_do_not, deal_with_extremes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore most fish do not have to deal with extremes of temperature or moisture.",
+ "answer_atom": "HasA(fish_do_not, deal_with_extremes)",
+ "raw_generation": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.\nFish and other aquatic creatures are no exception.\nTherefore most fish do not have to deal with extremes of temperature or moisture.\n"
+}

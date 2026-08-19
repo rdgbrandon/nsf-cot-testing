@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3UOUJI6MTDD25MOLLP6MSQDFRVJXUK",
+ "question": "What often can drastically change a biome?",
+ "gold": "wildfire",
+ "choices": [
+  {
+   "label": "A",
+   "text": "wildfire"
+  },
+  {
+   "label": "B",
+   "text": "destruction"
+  },
+  {
+   "label": "C",
+   "text": "infection"
+  },
+  {
+   "label": "D",
+   "text": "winter"
+  },
+  {
+   "label": "E",
+   "text": "movement"
+  },
+  {
+   "label": "F",
+   "text": "malaria"
+  },
+  {
+   "label": "G",
+   "text": "sea anemones"
+  },
+  {
+   "label": "H",
+   "text": "the Arctic"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Biomes are global ecosystems."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "HasProperty(biomes, global_ecosystems)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a wildfire changes an ecosystem drastically",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Biomes are global ecosystems.",
+   "atoms": [
+    "HasProperty(biomes, global_ecosystems)"
+   ]
+  },
+  {
+   "text": "Therefore a wildfire can drastically change a biome.",
+   "atoms": [
+    "Causes(wildfire_can_drastically, biome)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a wildfire can drastically change a biome.",
+ "answer_atom": "Causes(wildfire_can_drastically, biome)",
+ "raw_generation": "a wildfire changes an ecosystem drastically\nBiomes are global ecosystems.\nTherefore a wildfire can drastically change a biome.\n"
+}

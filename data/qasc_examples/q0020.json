@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3DQQ64TANGKAOHBZUYB6G1C99SOPWL",
+ "question": "Creatures that have no internal hard tissues at all are noted for what-ing large amounts of thick,?",
+ "gold": "secreting",
+ "choices": [
+  {
+   "label": "A",
+   "text": "space between"
+  },
+  {
+   "label": "B",
+   "text": "protection"
+  },
+  {
+   "label": "C",
+   "text": "secreting"
+  },
+  {
+   "label": "D",
+   "text": "coarse grit"
+  },
+  {
+   "label": "E",
+   "text": "dandelions"
+  },
+  {
+   "label": "F",
+   "text": "sponges"
+  },
+  {
+   "label": "G",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "H",
+   "text": "Therapsids"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Hagfish are noted for secreting large amounts of thick, slimy mucus.",
+  "Hagfish and lampreys have no internal hard tissues at all."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hagfish, noted_for_secreting)"
+  ],
+  [
+   "HasA(hagfish, no_internal_hard)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hagfish and lampreys have no internal hard tissues at all.",
+   "atoms": [
+    "HasA(hagfish, no_internal_hard)"
+   ]
+  },
+  {
+   "text": "Therefore creatures that have no internal hard tissues at all are noted for what-ing large amounts of thick, slimy mucus.",
+   "atoms": [
+    "HasA(creatures, no_internal_hard)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore creatures that have no internal hard tissues at all are noted for what-ing large amounts of thick, slimy mucus.",
+ "answer_atom": "HasA(creatures, no_internal_hard)",
+ "raw_generation": "Hagfish and lampreys have no internal hard tissues at all.\nTherefore creatures that have no internal hard tissues at all are noted for what-ing large amounts of thick, slimy mucus.\n"
+}

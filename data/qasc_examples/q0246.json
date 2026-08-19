@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3C8HJ7UOP7T8X9JRD53LY1CWFF7MZC",
+ "question": "Why do polar bears have two layers of fur?",
+ "gold": "To survive in their environment",
+ "choices": [
+  {
+   "label": "A",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "B",
+   "text": "Prevent injuries"
+  },
+  {
+   "label": "C",
+   "text": "To survive in their environment"
+  },
+  {
+   "label": "D",
+   "text": "Amount of melanin"
+  },
+  {
+   "label": "E",
+   "text": "To stay cold"
+  },
+  {
+   "label": "F",
+   "text": "Ultraviolet shielding"
+  },
+  {
+   "label": "G",
+   "text": "protective plates"
+  },
+  {
+   "label": "H",
+   "text": "To help them swim faster"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a polar bear requires a cold environment",
+  "Polar bears have two layers of fur for further protection from the cold."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(polar_bear, cold_environment)"
+  ],
+  [
+   "HasA(polar_bears, two_layers_fur)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Polar bears have two layers of fur for further protection from the cold.",
+   "atoms": [
+    "HasA(polar_bears, two_layers_fur)"
+   ]
+  },
+  {
+   "text": "Polar bears require a cold environment.",
+   "atoms": [
+    "HasPrerequisite(polar_bears, cold_environment)"
+   ]
+  },
+  {
+   "text": "Therefore polar bears have two layers of fur for further protection from the cold.",
+   "atoms": [
+    "HasA(polar_bears, two_layers_fur)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore polar bears have two layers of fur for further protection from the cold.",
+ "answer_atom": "HasA(polar_bears, two_layers_fur)",
+ "raw_generation": "Polar bears have two layers of fur for further protection from the cold.\nPolar bears require a cold environment.\nTherefore polar bears have two layers of fur for further protection from the cold.\n"
+}

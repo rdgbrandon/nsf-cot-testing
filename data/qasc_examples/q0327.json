@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3CPLWGV3MOYZ90MEL8OMYSZ35T39NC",
+ "question": "Lightning can be bad for what?",
+ "gold": "the environment",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the environment"
+  },
+  {
+   "label": "B",
+   "text": "rainstorms"
+  },
+  {
+   "label": "C",
+   "text": "destruction"
+  },
+  {
+   "label": "D",
+   "text": "visibility"
+  },
+  {
+   "label": "E",
+   "text": "thunder"
+  },
+  {
+   "label": "F",
+   "text": "the sun"
+  },
+  {
+   "label": "G",
+   "text": "The weather."
+  },
+  {
+   "label": "H",
+   "text": "transportation"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Forest fires are bad for the environment."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "HasProperty(forest_fires, bad_for_environment)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Forest fires are bad for the environment.",
+   "atoms": [
+    "HasProperty(forest_fires, bad_for_environment)"
+   ]
+  },
+  {
+   "text": "Therefore lightning can be bad for the environment.",
+   "atoms": [
+    "CapableOf(lightning, bad_for_environment)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lightning can be bad for the environment.",
+ "answer_atom": "CapableOf(lightning, bad_for_environment)",
+ "raw_generation": "Lightning can cause a forest fire.\nForest fires are bad for the environment.\nTherefore lightning can be bad for the environment.\n"
+}

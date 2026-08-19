@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3SB4CE2TJVUIQDANFKPVSP1LFNTXAV",
+ "question": "What can cause new growth and revitalization in a forest?",
+ "gold": "lightning",
+ "choices": [
+  {
+   "label": "A",
+   "text": "flowers"
+  },
+  {
+   "label": "B",
+   "text": "a hosta"
+  },
+  {
+   "label": "C",
+   "text": "stardust"
+  },
+  {
+   "label": "D",
+   "text": "male gametes"
+  },
+  {
+   "label": "E",
+   "text": "contacts"
+  },
+  {
+   "label": "F",
+   "text": "hormones"
+  },
+  {
+   "label": "G",
+   "text": "internet connections"
+  },
+  {
+   "label": "H",
+   "text": "lightning"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Like fire cleaning out a forest, it leads to new growth and revitalization."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "Causes(like_fire_cleaning, new_growth)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Like fire cleaning out a forest, it leads to new growth and revitalization.",
+   "atoms": [
+    "Causes(like_fire_cleaning, new_growth)"
+   ]
+  },
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Therefore lightning can cause new growth and revitalization in a forest.",
+   "atoms": [
+    "Causes(lightning_can, new_growth)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lightning can cause new growth and revitalization in a forest.",
+ "answer_atom": "Causes(lightning_can, new_growth)",
+ "raw_generation": "Like fire cleaning out a forest, it leads to new growth and revitalization.\nLightning can cause a forest fire.\nTherefore lightning can cause new growth and revitalization in a forest.\n"
+}

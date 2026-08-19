@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TVRFO09GKEZMW1RCBEL13HWN7FLXI",
+ "question": "If the state of the atmosphere is what then there is a greater chance of rain?",
+ "gold": "stormy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "calm"
+  },
+  {
+   "label": "B",
+   "text": "sunny"
+  },
+  {
+   "label": "C",
+   "text": "damaging"
+  },
+  {
+   "label": "D",
+   "text": "seasonal"
+  },
+  {
+   "label": "E",
+   "text": "clear"
+  },
+  {
+   "label": "F",
+   "text": "danger"
+  },
+  {
+   "label": "G",
+   "text": "wind"
+  },
+  {
+   "label": "H",
+   "text": "stormy"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Weather is the state of the atmosphere at any particular moment in time."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "HasProperty(weather, state_atmosphere_at)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "If the state of the atmosphere is what then there is a greater chance of rain.",
+   "atoms": [
+    "IsA(if_state_atmosphere, greater_chance_rain)"
+   ]
+  },
+  {
+   "text": "If weather is stormy then there is a greater chance of rain.",
+   "atoms": [
+    "IsA(if_weather_stormy, greater_chance_rain)"
+   ]
+  },
+  {
+   "text": "Therefore weather is the state of the atmosphere at any particular moment in time.",
+   "atoms": [
+    "HasProperty(weather, state_atmosphere_at)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore weather is the state of the atmosphere at any particular moment in time.",
+ "answer_atom": "HasProperty(weather, state_atmosphere_at)",
+ "raw_generation": "If the state of the atmosphere is what then there is a greater chance of rain.\nIf weather is stormy then there is a greater chance of rain.\nTherefore weather is the state of the atmosphere at any particular moment in time.\n"
+}

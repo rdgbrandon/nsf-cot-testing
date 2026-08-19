@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "339ANSOTR51RCVUESP2JJTH2V9NKIA",
+ "question": "what is a compass used to navigate?",
+ "gold": "Pacific",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lamphreys"
+  },
+  {
+   "label": "B",
+   "text": "calibrated"
+  },
+  {
+   "label": "C",
+   "text": "navigation"
+  },
+  {
+   "label": "D",
+   "text": "eight"
+  },
+  {
+   "label": "E",
+   "text": "elevators"
+  },
+  {
+   "label": "F",
+   "text": "100 meter dash"
+  },
+  {
+   "label": "G",
+   "text": "Pacific"
+  },
+  {
+   "label": "H",
+   "text": "the same"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a compass is used to navigate oceans",
+  "Largest of the oceans on Earth is the Pacific Ocean ."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, navigate_oceans)"
+  ],
+  [
+   "HasProperty(largest_oceans_on, pacific_ocean)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a compass is used to navigate oceans",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  },
+  {
+   "text": "Largest of the oceans on Earth is the Pacific Ocean.",
+   "atoms": [
+    "HasProperty(largest_oceans_on, pacific_ocean)"
+   ]
+  },
+  {
+   "text": "Therefore a compass is used to navigate the Pacific Ocean.",
+   "atoms": [
+    "UsedFor(compass, navigate_pacific_ocean)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a compass is used to navigate the Pacific Ocean.",
+ "answer_atom": "UsedFor(compass, navigate_pacific_ocean)",
+ "raw_generation": "a compass is used to navigate oceans\nLargest of the oceans on Earth is the Pacific Ocean.\nTherefore a compass is used to navigate the Pacific Ocean.\n"
+}

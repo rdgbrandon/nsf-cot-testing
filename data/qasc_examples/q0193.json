@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LWJHTCVCCLTD7QJ4MGVCIGJKZRFQ4",
+ "question": "What parents provide little if any care to their young?",
+ "gold": "lizards",
+ "choices": [
+  {
+   "label": "A",
+   "text": "meerkats"
+  },
+  {
+   "label": "B",
+   "text": "humans"
+  },
+  {
+   "label": "C",
+   "text": "neonatal"
+  },
+  {
+   "label": "D",
+   "text": "Pelycosaur"
+  },
+  {
+   "label": "E",
+   "text": "cheetahs"
+  },
+  {
+   "label": "F",
+   "text": "backbones"
+  },
+  {
+   "label": "G",
+   "text": "lizards"
+  },
+  {
+   "label": "H",
+   "text": "orangutans"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Reptile parents provide little if any care to their young.",
+  "All lizards are reptiles."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(reptile_parents, little_if_care)"
+  ],
+  [
+   "HasProperty(lizards, reptiles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All lizards are reptiles.",
+   "atoms": [
+    "HasProperty(lizards, reptiles)"
+   ]
+  },
+  {
+   "text": "Reptile parents provide little if any care to their young.",
+   "atoms": [
+    "HasA(reptile_parents, little_if_care)"
+   ]
+  },
+  {
+   "text": "Therefore all lizards provide little if any care to their young.",
+   "atoms": [
+    "HasA(lizards, little_if_care)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore all lizards provide little if any care to their young.",
+ "answer_atom": "HasA(lizards, little_if_care)",
+ "raw_generation": "All lizards are reptiles.\nReptile parents provide little if any care to their young.\nTherefore all lizards provide little if any care to their young.\n"
+}

@@ -1,0 +1,66 @@
+{
+ "dataset": "QASC",
+ "qid": "3X4MXAO0BGNV0URE7QFVLWCO849RWY",
+ "question": "Any area that has not been what is likely to be covered with bacteria?",
+ "gold": "scrubbed with bleach",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "B",
+   "text": "bleached with teeth"
+  },
+  {
+   "label": "C",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "D",
+   "text": "scrubbed with bleach"
+  },
+  {
+   "label": "E",
+   "text": "on a plant possessing stoma"
+  },
+  {
+   "label": "F",
+   "text": "extreme environments"
+  },
+  {
+   "label": "G",
+   "text": "washed with rags"
+  },
+  {
+   "label": "H",
+   "text": "scrubbed with sand"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "Every surface was scrubbed with bleach."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Every surface was scrubbed with bleach.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore any area that has not been scrubbed with bleach is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(area, not_scrubbed_with)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore any area that has not been scrubbed with bleach is likely to be covered with bacteria.",
+ "answer_atom": "HasA(area, not_scrubbed_with)",
+ "raw_generation": "Every surface was scrubbed with bleach.\nTherefore any area that has not been scrubbed with bleach is likely to be covered with bacteria.\n"
+}

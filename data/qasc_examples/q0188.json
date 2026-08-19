@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "39U1BHVTDLQBPB2I1V9OGE29XUXT3N",
+ "question": "What has a similar cell type to sponges?",
+ "gold": "sea anemone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "some prokaryotes"
+  },
+  {
+   "label": "B",
+   "text": "sea anemone"
+  },
+  {
+   "label": "C",
+   "text": "shirt cells"
+  },
+  {
+   "label": "D",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "E",
+   "text": "a hosta"
+  },
+  {
+   "label": "F",
+   "text": "coliform"
+  },
+  {
+   "label": "G",
+   "text": "coelenterates"
+  },
+  {
+   "label": "H",
+   "text": "collar cells"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Sponges have specialized cells called collar cells.",
+  "Spicules, amoeboid cells, and collar cells are characteristic of sea anemones."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(sponges, specialized_cells_called)"
+  ],
+  [
+   "HasProperty(spicules_amoeboid_cells, characteristic_sea_anemones)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges have specialized cells called collar cells.",
+   "atoms": [
+    "HasA(sponges, specialized_cells_called)"
+   ]
+  },
+  {
+   "text": "Spicules, amoeboid cells, and collar cells are characteristic of sea anemones.",
+   "atoms": [
+    "HasProperty(spicules_amoeboid_cells, characteristic_sea_anemones)"
+   ]
+  },
+  {
+   "text": "Therefore sponges have collar cells.",
+   "atoms": [
+    "HasA(sponges, collar_cells)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sponges have collar cells.",
+ "answer_atom": "HasA(sponges, collar_cells)",
+ "raw_generation": "Sponges have specialized cells called collar cells.\nSpicules, amoeboid cells, and collar cells are characteristic of sea anemones.\nTherefore sponges have collar cells.\n"
+}

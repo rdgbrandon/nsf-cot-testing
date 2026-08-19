@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3HYA4D452RICLOOY2BQUG0IGX102F9",
+ "question": "How can you measure the hardness of a gem stone?",
+ "gold": "Scratch it",
+ "choices": [
+  {
+   "label": "A",
+   "text": "melanin amount"
+  },
+  {
+   "label": "B",
+   "text": "classified"
+  },
+  {
+   "label": "C",
+   "text": "inches"
+  },
+  {
+   "label": "D",
+   "text": "Weigh it on a scale"
+  },
+  {
+   "label": "E",
+   "text": "Scratch it"
+  },
+  {
+   "label": "F",
+   "text": "Trigonometry"
+  },
+  {
+   "label": "G",
+   "text": "Break it open"
+  },
+  {
+   "label": "H",
+   "text": "Leave it in the sun"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Most gem stones are hard minerals."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "HasProperty(gem_stones, hard_minerals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most gem stones are hard minerals.",
+   "atoms": [
+    "HasProperty(gem_stones, hard_minerals)"
+   ]
+  },
+  {
+   "text": "Measuring the hardness of a gem stone requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_gem, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Therefore measuring the hardness of a gem stone requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_gem, scratching_materials)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring the hardness of a gem stone requires scratching those materials.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_gem, scratching_materials)",
+ "raw_generation": "Most gem stones are hard minerals.\nMeasuring the hardness of a gem stone requires scratching those materials.\nTherefore measuring the hardness of a gem stone requires scratching those materials.\n"
+}

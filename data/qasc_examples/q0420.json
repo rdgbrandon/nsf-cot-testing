@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3N1FSUEFL5ZPQIPPFJESLFCTATYD4A",
+ "question": "Some pelycosaurs gave rise to a group of what ancestral to mammals",
+ "gold": "reptiles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "arachnids"
+  },
+  {
+   "label": "B",
+   "text": "cartilage"
+  },
+  {
+   "label": "C",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotes"
+  },
+  {
+   "label": "E",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "F",
+   "text": "angiosperm"
+  },
+  {
+   "label": "G",
+   "text": "skin color"
+  },
+  {
+   "label": "H",
+   "text": "reptiles"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Some pelycosaurs gave rise to a group of animals called therapsids.",
+  "Therapsids are reptiles ancestral to mammals."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(therapsids, reptiles_ancestral_mammals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Therapsids are reptiles ancestral to mammals.",
+   "atoms": [
+    "HasProperty(therapsids, reptiles_ancestral_mammals)"
+   ]
+  },
+  {
+   "text": "Therefore therapsids are reptiles ancestral to mammals.",
+   "atoms": [
+    "HasProperty(therapsids, reptiles_ancestral_mammals)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore therapsids are reptiles ancestral to mammals.",
+ "answer_atom": "HasProperty(therapsids, reptiles_ancestral_mammals)",
+ "raw_generation": "Some pelycosaurs gave rise to a group of animals called therapsids.\nTherapsids are reptiles ancestral to mammals.\nTherefore therapsids are reptiles ancestral to mammals.\n"
+}

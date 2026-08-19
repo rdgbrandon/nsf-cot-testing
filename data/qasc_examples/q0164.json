@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3YZ8UPK3VTLE2ODQUTAZEDS5KTACU2",
+ "question": "What is the same as seeing?",
+ "gold": "vision",
+ "choices": [
+  {
+   "label": "A",
+   "text": "taste"
+  },
+  {
+   "label": "B",
+   "text": "vision"
+  },
+  {
+   "label": "C",
+   "text": "SI units"
+  },
+  {
+   "label": "D",
+   "text": "movement"
+  },
+  {
+   "label": "E",
+   "text": "cilia"
+  },
+  {
+   "label": "F",
+   "text": "distal"
+  },
+  {
+   "label": "G",
+   "text": "Watch"
+  },
+  {
+   "label": "H",
+   "text": "Type O"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "seeing requires light",
+  "Light is essential to vision."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(seeing, light)"
+  ],
+  [
+   "HasProperty(light, essential_vision)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Light is essential to vision.",
+   "atoms": [
+    "HasProperty(light, essential_vision)"
+   ]
+  },
+  {
+   "text": "Therefore seeing is the same as vision.",
+   "atoms": [
+    "HasProperty(seeing, same_as_vision)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore seeing is the same as vision.",
+ "answer_atom": "HasProperty(seeing, same_as_vision)",
+ "raw_generation": "Light is essential to vision.\nTherefore seeing is the same as vision.\n"
+}

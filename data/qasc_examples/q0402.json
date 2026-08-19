@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KGTPGBS6XK146LOX0LT20JJEP1U2V",
+ "question": "When is the period of most rapid growth in life?",
+ "gold": "three stages after birth",
+ "choices": [
+  {
+   "label": "A",
+   "text": "three stages after birth"
+  },
+  {
+   "label": "B",
+   "text": "tetraceratops"
+  },
+  {
+   "label": "C",
+   "text": "reptiles ancestral to mammals"
+  },
+  {
+   "label": "D",
+   "text": "elderly age"
+  },
+  {
+   "label": "E",
+   "text": "single celled organisms"
+  },
+  {
+   "label": "F",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "G",
+   "text": "menopause"
+  },
+  {
+   "label": "H",
+   "text": "around 5 to 27 degrees Celsius"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Infancy is the period of most rapid growth after birth.",
+  "Infancy has three stages."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(infancy, period_most_rapid)"
+  ],
+  [
+   "HasA(infancy, three_stages)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Infancy has three stages.",
+   "atoms": [
+    "HasA(infancy, three_stages)"
+   ]
+  },
+  {
+   "text": "Infancy is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  },
+  {
+   "text": "Therefore the period of most rapid growth in life is infancy.",
+   "atoms": [
+    "HasProperty(period_most_rapid, infancy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the period of most rapid growth in life is infancy.",
+ "answer_atom": "HasProperty(period_most_rapid, infancy)",
+ "raw_generation": "Infancy has three stages.\nInfancy is the period of most rapid growth after birth.\nTherefore the period of most rapid growth in life is infancy.\n"
+}

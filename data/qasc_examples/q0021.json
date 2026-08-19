@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3I33IC7ZWF1HPX7QRV422Z7P3NO2A4",
+ "question": "What are you treating when you clean blood with an artificial kidney?",
+ "gold": "Kidney failure",
+ "choices": [
+  {
+   "label": "A",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "B",
+   "text": "Cancer"
+  },
+  {
+   "label": "C",
+   "text": "coliform"
+  },
+  {
+   "label": "D",
+   "text": "Kidney failure"
+  },
+  {
+   "label": "E",
+   "text": "Kidney growth"
+  },
+  {
+   "label": "F",
+   "text": "bacterial infections"
+  },
+  {
+   "label": "G",
+   "text": "Pasteurization"
+  },
+  {
+   "label": "H",
+   "text": "saves lives"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Kidney failure may be treated with dialysis.",
+  "Dialysis Dialysis is a way of cleaning the blood with an artificial kidney."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "IsA(dialysis_dialysis, cleaning_blood_with)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Dialysis is a way of cleaning the blood with an artificial kidney.",
+   "atoms": [
+    "IsA(dialysis, cleaning_blood_with)"
+   ]
+  },
+  {
+   "text": "Therefore dialysis is a way of cleaning the blood with an artificial kidney.",
+   "atoms": [
+    "IsA(dialysis, cleaning_blood_with)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore dialysis is a way of cleaning the blood with an artificial kidney.",
+ "answer_atom": "IsA(dialysis, cleaning_blood_with)",
+ "raw_generation": "Kidney failure may be treated with dialysis.\nDialysis is a way of cleaning the blood with an artificial kidney.\nTherefore dialysis is a way of cleaning the blood with an artificial kidney.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3U5NZHP4LR1SRRGAZZP6FY2MU5RPH3",
+ "question": "What is a fat that is composed of closely packed molecules at room temperature?",
+ "gold": "butter",
+ "choices": [
+  {
+   "label": "A",
+   "text": "potassium"
+  },
+  {
+   "label": "B",
+   "text": "steak"
+  },
+  {
+   "label": "C",
+   "text": "fat"
+  },
+  {
+   "label": "D",
+   "text": "keratin"
+  },
+  {
+   "label": "E",
+   "text": "butter"
+  },
+  {
+   "label": "F",
+   "text": "liquids"
+  },
+  {
+   "label": "G",
+   "text": "Mohs"
+  },
+  {
+   "label": "H",
+   "text": "Protein"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "Solids are composed of closely packed molecules."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  [
+   "HasProperty(solids, composed_closely_packed)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Solids are composed of closely packed molecules.",
+   "atoms": [
+    "HasProperty(solids, composed_closely_packed)"
+   ]
+  },
+  {
+   "text": "Therefore butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter is a fat that is a solid at room temperature.",
+ "answer_atom": "IsA(butter, fat_solid_at)",
+ "raw_generation": "Butter is a fat that is a solid at room temperature.\nSolids are composed of closely packed molecules.\nTherefore butter is a fat that is a solid at room temperature.\n"
+}

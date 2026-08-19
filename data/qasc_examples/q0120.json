@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3J88R45B2GXPDHGP437SIKQGJHHPXC",
+ "question": "What can be classified on the basis of how they move?",
+ "gold": "single celled animals",
+ "choices": [
+  {
+   "label": "A",
+   "text": "eggs"
+  },
+  {
+   "label": "B",
+   "text": "single celled animals"
+  },
+  {
+   "label": "C",
+   "text": "ovaries"
+  },
+  {
+   "label": "D",
+   "text": "microbes and mussels"
+  },
+  {
+   "label": "E",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "F",
+   "text": "melanin content"
+  },
+  {
+   "label": "G",
+   "text": "dermal & vascular tissue"
+  },
+  {
+   "label": "H",
+   "text": "reptiles ancestral to mammals"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Protozoa can be classified on the basis of how they move.",
+  "Paramecium are protozoa, single celled animals."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(protozoa, classified_on_basis)"
+  ],
+  [
+   "HasProperty(paramecium, protozoa_single_celled)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Protozoa can be classified on the basis of how they move.",
+   "atoms": [
+    "CapableOf(protozoa, classified_on_basis)"
+   ]
+  },
+  {
+   "text": "Protozoa are single celled animals.",
+   "atoms": [
+    "HasProperty(protozoa, single_celled_animals)"
+   ]
+  }
+ ],
+ "answer_text": "Protozoa are single celled animals.",
+ "answer_atom": "HasProperty(protozoa, single_celled_animals)",
+ "raw_generation": "Protozoa can be classified on the basis of how they move.\nProtozoa are single celled animals.\nProtozoa can be classified on the basis of how they move.\nProtozoa are single celled animals.\n"
+}

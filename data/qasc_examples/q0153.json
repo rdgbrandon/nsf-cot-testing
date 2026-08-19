@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PW9OPU9PQJLV9UQVCB9RYEM1KT21B",
+ "question": "What traps particles?",
+ "gold": "flagellum or tiny hairs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "detritus and detrital organism"
+  },
+  {
+   "label": "B",
+   "text": "sunlight"
+  },
+  {
+   "label": "C",
+   "text": "thick, slimy mucus"
+  },
+  {
+   "label": "D",
+   "text": "microbes and mussels"
+  },
+  {
+   "label": "E",
+   "text": "flagellum or tiny hairs"
+  },
+  {
+   "label": "F",
+   "text": "free space"
+  },
+  {
+   "label": "G",
+   "text": "moonlight"
+  },
+  {
+   "label": "H",
+   "text": "tubular organ"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Collar cells have tiny hairs that trap the particles.",
+  "Collar cells each have a flagellum."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(collar_cells, tiny_hairs_trap)"
+  ],
+  [
+   "HasA(collar_cells_each, flagellum)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Collar cells each have a flagellum.",
+   "atoms": [
+    "HasA(collar_cells_each, flagellum)"
+   ]
+  },
+  {
+   "text": "Collar cells have tiny hairs that trap the particles.",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  },
+  {
+   "text": "Therefore collar cells have tiny hairs that trap the particles.",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore collar cells have tiny hairs that trap the particles.",
+ "answer_atom": "HasA(collar_cells, tiny_hairs_trap)",
+ "raw_generation": "Collar cells each have a flagellum.\nCollar cells have tiny hairs that trap the particles.\nTherefore collar cells have tiny hairs that trap the particles.\n"
+}

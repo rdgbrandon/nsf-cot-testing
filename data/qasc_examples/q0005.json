@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3OS46CRSLFYPZMTPPS71OZ2E8056V4",
+ "question": "what in our body contains minerals?",
+ "gold": "blood",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tissues"
+  },
+  {
+   "label": "B",
+   "text": "pigment"
+  },
+  {
+   "label": "C",
+   "text": "seeds"
+  },
+  {
+   "label": "D",
+   "text": "Protein"
+  },
+  {
+   "label": "E",
+   "text": "bytes"
+  },
+  {
+   "label": "F",
+   "text": "calcium"
+  },
+  {
+   "label": "G",
+   "text": "blood"
+  },
+  {
+   "label": "H",
+   "text": "information"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Blood is a fluid connective tissue.",
+  "All tissues and fluids in our body contain minerals."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(blood, fluid_connective_tissue)"
+  ],
+  [
+   "HasA(tissues, minerals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All tissues and fluids in our body contain minerals.",
+   "atoms": [
+    "HasA(tissues, minerals)"
+   ]
+  },
+  {
+   "text": "Blood is a fluid connective tissue.",
+   "atoms": [
+    "IsA(blood, fluid_connective_tissue)"
+   ]
+  },
+  {
+   "text": "Therefore all tissues and fluids in our body contain minerals.",
+   "atoms": [
+    "HasA(tissues, minerals)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore all tissues and fluids in our body contain minerals.",
+ "answer_atom": "HasA(tissues, minerals)",
+ "raw_generation": "All tissues and fluids in our body contain minerals.\nBlood is a fluid connective tissue.\nTherefore all tissues and fluids in our body contain minerals.\n"
+}

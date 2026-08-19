@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KV0LJBBH2KZVIX03O98CYAX843RMH",
+ "question": "Where is the device to measure wind placed?",
+ "gold": "At the top of a station",
+ "choices": [
+  {
+   "label": "A",
+   "text": "At the top of a station"
+  },
+  {
+   "label": "B",
+   "text": "Being over land"
+  },
+  {
+   "label": "C",
+   "text": "local weather conditions"
+  },
+  {
+   "label": "D",
+   "text": "Underwater"
+  },
+  {
+   "label": "E",
+   "text": "Inside a tree"
+  },
+  {
+   "label": "F",
+   "text": "points north"
+  },
+  {
+   "label": "G",
+   "text": "Inside a station"
+  },
+  {
+   "label": "H",
+   "text": "when it passes over a continent"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "an anemometer is used to measure wind speed",
+  "An anemometer and vane are at the top of the station."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(anemometer, measure_wind_speed)"
+  ],
+  [
+   "HasProperty(anemometer, at_top_station)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An anemometer and vane are at the top of the station.",
+   "atoms": [
+    "HasProperty(anemometer, at_top_station)"
+   ]
+  },
+  {
+   "text": "An anemometer is used to measure wind speed.",
+   "atoms": [
+    "UsedFor(anemometer, measure_wind_speed)"
+   ]
+  },
+  {
+   "text": "Therefore the device to measure wind is placed at the top of the station.",
+   "atoms": [
+    "HasProperty(device_measure_wind, placed_at_top)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the device to measure wind is placed at the top of the station.",
+ "answer_atom": "HasProperty(device_measure_wind, placed_at_top)",
+ "raw_generation": "An anemometer and vane are at the top of the station.\nAn anemometer is used to measure wind speed.\nTherefore the device to measure wind is placed at the top of the station.\n"
+}

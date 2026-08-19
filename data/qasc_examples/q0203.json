@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3TPWUS5F890RUS2VPTP0W1D27NYCW8",
+ "question": "Embryonic development is also known as",
+ "gold": "pregnancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "pregnancy"
+  },
+  {
+   "label": "B",
+   "text": "Type O"
+  },
+  {
+   "label": "C",
+   "text": "fertilization"
+  },
+  {
+   "label": "D",
+   "text": "neonatal"
+  },
+  {
+   "label": "E",
+   "text": "cells"
+  },
+  {
+   "label": "F",
+   "text": "infancy"
+  },
+  {
+   "label": "G",
+   "text": "puberty"
+  },
+  {
+   "label": "H",
+   "text": "adolescence"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+  "Human Embryonic Development Follows human development from fertilization through birth."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(pregnancy, carrying_one)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+   "atoms": [
+    "HasProperty(pregnancy, carrying_one)"
+   ]
+  },
+  {
+   "text": "Therefore human embryonic development is also known as pregnancy.",
+   "atoms": [
+    "HasProperty(human_embryonic_development, also_known_as)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore human embryonic development is also known as pregnancy.",
+ "answer_atom": "HasProperty(human_embryonic_development, also_known_as)",
+ "raw_generation": "Human Embryonic Development Follows human development from fertilization through birth.\nPregnancy is the carrying of one or more offspring from fertilization until birth.\nTherefore human embryonic development is also known as pregnancy.\n"
+}

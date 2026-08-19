@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3LOZAJ85YDCTLAFJ25WGM7IN388X2D",
+ "question": "Where can polar bears live?",
+ "gold": "the Arctic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "in unnatural habitats"
+  },
+  {
+   "label": "B",
+   "text": "aquatic"
+  },
+  {
+   "label": "C",
+   "text": "in volcanoes"
+  },
+  {
+   "label": "D",
+   "text": "log cabins"
+  },
+  {
+   "label": "E",
+   "text": "in deserts"
+  },
+  {
+   "label": "F",
+   "text": "the Arctic"
+  },
+  {
+   "label": "G",
+   "text": "Being over land"
+  },
+  {
+   "label": "H",
+   "text": "the environment"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a polar bear requires a cold environment",
+  "Arctic air masses are exceedingly cold, with the Arctic Ocean as their source region."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(polar_bear, cold_environment)"
+  ],
+  [
+   "HasProperty(arctic_air_masses, exceedingly_cold_with)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a polar bear requires a cold environment",
+   "atoms": [
+    "HasPrerequisite(polar_bear, cold_environment)"
+   ]
+  },
+  {
+   "text": "Therefore polar bears live in the Arctic.",
+   "atoms": [
+    "AtLocation(polar_bears, arctic)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore polar bears live in the Arctic.",
+ "answer_atom": "AtLocation(polar_bears, arctic)",
+ "raw_generation": "a polar bear requires a cold environment\nTherefore polar bears live in the Arctic.\n"
+}

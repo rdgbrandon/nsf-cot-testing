@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "352YTHGROVC62YUR1FXIC0RREHE4H1",
+ "question": "What is regulated by feedback mechanisms?",
+ "gold": "estrogen",
+ "choices": [
+  {
+   "label": "A",
+   "text": "estrogen"
+  },
+  {
+   "label": "B",
+   "text": "kinase"
+  },
+  {
+   "label": "C",
+   "text": "Otoacoustic"
+  },
+  {
+   "label": "D",
+   "text": "pigmentation"
+  },
+  {
+   "label": "E",
+   "text": "ducks"
+  },
+  {
+   "label": "F",
+   "text": "prokaryotes"
+  },
+  {
+   "label": "G",
+   "text": "birds"
+  },
+  {
+   "label": "H",
+   "text": "fish"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Most hormones are regulated by feedback mechanisms.",
+  "Female hormone is estrogen."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hormones, regulated_by_feedback)"
+  ],
+  [
+   "HasProperty(female_hormone, estrogen)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most hormones are regulated by feedback mechanisms.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_feedback)"
+   ]
+  },
+  {
+   "text": "Female hormone is estrogen.",
+   "atoms": [
+    "HasProperty(female_hormone, estrogen)"
+   ]
+  }
+ ],
+ "answer_text": "Female hormone is estrogen.",
+ "answer_atom": "HasProperty(female_hormone, estrogen)",
+ "raw_generation": "Most hormones are regulated by feedback mechanisms.\nFemale hormone is estrogen.\nTherefore feedback mechanisms regulate female hormone.\n"
+}

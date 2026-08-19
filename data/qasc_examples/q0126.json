@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "30BXRYBRP4WIB0DBBL317SAIN13WHC",
+ "question": "Flexible or strong might be words used to describe these parts of the body:",
+ "gold": "tissues",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hormones"
+  },
+  {
+   "label": "B",
+   "text": "protection"
+  },
+  {
+   "label": "C",
+   "text": "tissues"
+  },
+  {
+   "label": "D",
+   "text": "metal"
+  },
+  {
+   "label": "E",
+   "text": "gymnast"
+  },
+  {
+   "label": "F",
+   "text": "movement"
+  },
+  {
+   "label": "G",
+   "text": "SI units"
+  },
+  {
+   "label": "H",
+   "text": "ice skater"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Tissues include bone and cartilage, bone marrow and corneas."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage but stronger.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Therefore bone is less flexible than cartilage but stronger.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bone is less flexible than cartilage but stronger.",
+ "answer_atom": "HasProperty(bone, less_flexible_than)",
+ "raw_generation": "Bone is less flexible than cartilage but stronger.\nTissues include bone and cartilage, bone marrow and corneas.\nTherefore bone is less flexible than cartilage but stronger.\n"
+}

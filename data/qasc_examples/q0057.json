@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "326O153BMIX7IKMI4PQ5U1OKO6IDEJ",
+ "question": "what is pulsed through the body?",
+ "gold": "fluid connective tissue",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "B",
+   "text": "magnetic fields"
+  },
+  {
+   "label": "C",
+   "text": "melanin content"
+  },
+  {
+   "label": "D",
+   "text": "Two or more sets of alleles"
+  },
+  {
+   "label": "E",
+   "text": "higher ultraviolet  radiation"
+  },
+  {
+   "label": "F",
+   "text": "fluid connective tissue"
+  },
+  {
+   "label": "G",
+   "text": "ejaculate is carried"
+  },
+  {
+   "label": "H",
+   "text": "kidneys"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Blood is a fluid connective tissue.",
+  "Blood is pulsed through the body."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(blood, fluid_connective_tissue)"
+  ],
+  [
+   "HasProperty(blood, pulsed_through_body)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Blood is a fluid connective tissue.",
+   "atoms": [
+    "IsA(blood, fluid_connective_tissue)"
+   ]
+  },
+  {
+   "text": "Blood is pulsed through the body.",
+   "atoms": [
+    "HasProperty(blood, pulsed_through_body)"
+   ]
+  },
+  {
+   "text": "Therefore blood is a fluid connective tissue.",
+   "atoms": [
+    "IsA(blood, fluid_connective_tissue)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood is a fluid connective tissue.",
+ "answer_atom": "IsA(blood, fluid_connective_tissue)",
+ "raw_generation": "Blood is a fluid connective tissue.\nBlood is pulsed through the body.\nTherefore blood is a fluid connective tissue.\n"
+}

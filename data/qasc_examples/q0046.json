@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3TMFV4NEP8DPIPCI8H9VUFHJGZM8WC",
+ "question": "How can we overcome uncertainty when lost?",
+ "gold": "Navigate",
+ "choices": [
+  {
+   "label": "A",
+   "text": "feedback"
+  },
+  {
+   "label": "B",
+   "text": "Sleep"
+  },
+  {
+   "label": "C",
+   "text": "Navigate"
+  },
+  {
+   "label": "D",
+   "text": "vision"
+  },
+  {
+   "label": "E",
+   "text": "lamphreys"
+  },
+  {
+   "label": "F",
+   "text": "Wander"
+  },
+  {
+   "label": "G",
+   "text": "Pace"
+  },
+  {
+   "label": "H",
+   "text": "movement"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "Star Star Generally speaking, the star is a symbol of hope and guidance in the midst of uncertainty."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "IsA(star_star_generally, symbol_hope)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Star Star Generally speaking, the star is a symbol of hope and guidance in the midst of uncertainty.",
+   "atoms": [
+    "IsA(star_star_generally, symbol_hope)"
+   ]
+  },
+  {
+   "text": "Therefore, we can overcome uncertainty when lost by using the stars to guide us.",
+   "atoms": [
+    "CapableOf(we, overcome_uncertainty_when)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore, we can overcome uncertainty when lost by using the stars to guide us.",
+ "answer_atom": "CapableOf(we, overcome_uncertainty_when)",
+ "raw_generation": "Star Star Generally speaking, the star is a symbol of hope and guidance in the midst of uncertainty.\nTherefore, we can overcome uncertainty when lost by using the stars to guide us.\n"
+}

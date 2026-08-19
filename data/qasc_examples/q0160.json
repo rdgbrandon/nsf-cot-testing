@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3KJYX6QCM9A1NH8W9B1QX37J3C2VJX",
+ "question": "Ground tissue makes up most of the interior of what?",
+ "gold": "oaks",
+ "choices": [
+  {
+   "label": "A",
+   "text": "air"
+  },
+  {
+   "label": "B",
+   "text": "Earth"
+  },
+  {
+   "label": "C",
+   "text": "Sponge"
+  },
+  {
+   "label": "D",
+   "text": "oaks"
+  },
+  {
+   "label": "E",
+   "text": "bacteria"
+  },
+  {
+   "label": "F",
+   "text": "homes"
+  },
+  {
+   "label": "G",
+   "text": "rocks"
+  },
+  {
+   "label": "H",
+   "text": "stoma"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Ground tissue makes up most of the interior of a plant.",
+  "Oaks are the most commonly attacked plants."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(oaks, most_commonly_attacked)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ground tissue makes up most of the interior of an oak.",
+   "atoms": []
+  },
+  {
+   "text": "Oaks are the most commonly attacked plants.",
+   "atoms": [
+    "HasProperty(oaks, most_commonly_attacked)"
+   ]
+  },
+  {
+   "text": "Therefore oaks are the most commonly attacked plants.",
+   "atoms": [
+    "HasProperty(oaks, most_commonly_attacked)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore oaks are the most commonly attacked plants.",
+ "answer_atom": "HasProperty(oaks, most_commonly_attacked)",
+ "raw_generation": "Ground tissue makes up most of the interior of an oak.\nOaks are the most commonly attacked plants.\nTherefore oaks are the most commonly attacked plants.\n"
+}

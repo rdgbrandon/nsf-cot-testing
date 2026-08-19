@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3I3WADAZ9Q3YQYKEJXBI11U6DUC5OX",
+ "question": "What precedes the adult life stage?",
+ "gold": "puberty",
+ "choices": [
+  {
+   "label": "A",
+   "text": "before"
+  },
+  {
+   "label": "B",
+   "text": "becoming a parent"
+  },
+  {
+   "label": "C",
+   "text": "Pregnancy"
+  },
+  {
+   "label": "D",
+   "text": "infection"
+  },
+  {
+   "label": "E",
+   "text": "fever"
+  },
+  {
+   "label": "F",
+   "text": "winter"
+  },
+  {
+   "label": "G",
+   "text": "puberty"
+  },
+  {
+   "label": "H",
+   "text": "30 birthdays"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Adolescence is the last stage of life before adulthood.",
+  "For many, adolescence is synonymous with puberty."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(adolescence, last_stage_life)"
+  ],
+  [
+   "HasProperty(adolescence, synonymous_with_puberty)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Adolescence is the last stage of life before adulthood.",
+   "atoms": [
+    "HasProperty(adolescence, last_stage_life)"
+   ]
+  },
+  {
+   "text": "For many, adolescence is synonymous with puberty.",
+   "atoms": [
+    "HasProperty(adolescence, synonymous_with_puberty)"
+   ]
+  },
+  {
+   "text": "Therefore adolescence is the first stage of life.",
+   "atoms": [
+    "HasProperty(adolescence, first_stage_life)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore adolescence is the first stage of life.",
+ "answer_atom": "HasProperty(adolescence, first_stage_life)",
+ "raw_generation": "Adolescence is the last stage of life before adulthood.\nFor many, adolescence is synonymous with puberty.\nTherefore adolescence is the first stage of life.\n"
+}

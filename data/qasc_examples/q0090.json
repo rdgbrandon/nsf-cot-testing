@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NPI0JQDAO4IW075ZT6VTH5A51DTPC",
+ "question": "What protects the eyes during experiments?",
+ "gold": "plastic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "magnesium"
+  },
+  {
+   "label": "B",
+   "text": "Chemicals"
+  },
+  {
+   "label": "C",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "D",
+   "text": "Type O"
+  },
+  {
+   "label": "E",
+   "text": "Rolex"
+  },
+  {
+   "label": "F",
+   "text": "plastic"
+  },
+  {
+   "label": "G",
+   "text": "water"
+  },
+  {
+   "label": "H",
+   "text": "wind"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "safety goggles are used for protecting the eyes during experiments",
+  "Firm plastic eyeglasses or goggles are better."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(safety_goggles, protecting_eyes_during)"
+  ],
+  [
+   "HasProperty(firm_plastic_eyeglasses, better)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Firm plastic eyeglasses or goggles are better.",
+   "atoms": [
+    "HasProperty(firm_plastic_eyeglasses, better)"
+   ]
+  },
+  {
+   "text": "Safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  },
+  {
+   "text": "Therefore firm plastic eyeglasses or goggles are better.",
+   "atoms": [
+    "HasProperty(firm_plastic_eyeglasses, better)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore firm plastic eyeglasses or goggles are better.",
+ "answer_atom": "HasProperty(firm_plastic_eyeglasses, better)",
+ "raw_generation": "Firm plastic eyeglasses or goggles are better.\nSafety goggles are used for protecting the eyes during experiments.\nTherefore firm plastic eyeglasses or goggles are better.\n"
+}

@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3TEM0PF1Q5W8RU7OWIRQ9CMGVK30DA",
+ "question": "butter is a fat that is solid at what temperature?",
+ "gold": "70-75 degrees Fahrenheit",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lipids"
+  },
+  {
+   "label": "B",
+   "text": "boiling point"
+  },
+  {
+   "label": "C",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "D",
+   "text": "amount of heat"
+  },
+  {
+   "label": "E",
+   "text": "To survive in their environment"
+  },
+  {
+   "label": "F",
+   "text": "100 degrees Celsius"
+  },
+  {
+   "label": "G",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "H",
+   "text": "measure of motion"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "Room temperatures, 70-75 degrees Fahrenheit or so, seem acceptable to most species."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Therefore butter is a fat that is solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter is a fat that is solid at room temperature.",
+ "answer_atom": "IsA(butter, fat_solid_at)",
+ "raw_generation": "Butter is a fat that is a solid at room temperature.\nRoom temperatures, 70-75 degrees Fahrenheit or so, seem acceptable to most species.\nTherefore butter is a fat that is solid at room temperature.\n"
+}

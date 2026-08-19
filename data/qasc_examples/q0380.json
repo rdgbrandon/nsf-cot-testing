@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3X08E93BHVH4KWEOOKZTC7MFK2Z66H",
+ "question": "A push forward is used for what by a spacecraft?",
+ "gold": "flying",
+ "choices": [
+  {
+   "label": "A",
+   "text": "beeping"
+  },
+  {
+   "label": "B",
+   "text": "Navigate"
+  },
+  {
+   "label": "C",
+   "text": "flying"
+  },
+  {
+   "label": "D",
+   "text": "distance"
+  },
+  {
+   "label": "E",
+   "text": "sitting"
+  },
+  {
+   "label": "F",
+   "text": "reversing"
+  },
+  {
+   "label": "G",
+   "text": "travel"
+  },
+  {
+   "label": "H",
+   "text": "safety"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "propulsion is used for flying by a spacecraft",
+  "Propulsion means to push forward or drive an object forward."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(propulsion, flying_by_spacecraft)"
+  ],
+  [
+   "IsA(propulsion, push_forward)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A push forward is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(push_forward, flying_by_spacecraft)"
+   ]
+  },
+  {
+   "text": "Propulsion means to push forward or drive an object forward.",
+   "atoms": [
+    "IsA(propulsion, push_forward)"
+   ]
+  },
+  {
+   "text": "Therefore propulsion is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(propulsion, flying_by_spacecraft)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore propulsion is used for flying by a spacecraft.",
+ "answer_atom": "UsedFor(propulsion, flying_by_spacecraft)",
+ "raw_generation": "A push forward is used for flying by a spacecraft.\nPropulsion means to push forward or drive an object forward.\nTherefore propulsion is used for flying by a spacecraft.\n"
+}

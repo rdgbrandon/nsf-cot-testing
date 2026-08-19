@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3GU1KF0O4I0I0EDOZ7FATNZOA1QPBK",
+ "question": "What decreases the temperature by blocking the Sun?",
+ "gold": "haze",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cilia"
+  },
+  {
+   "label": "B",
+   "text": "the Sun"
+  },
+  {
+   "label": "C",
+   "text": "the wind"
+  },
+  {
+   "label": "D",
+   "text": "haze"
+  },
+  {
+   "label": "E",
+   "text": "ice"
+  },
+  {
+   "label": "F",
+   "text": "fat"
+  },
+  {
+   "label": "G",
+   "text": "rain"
+  },
+  {
+   "label": "H",
+   "text": "acids"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Supersaturation is inferred to be a common state for atmospheric haze particles."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "HasProperty(supersaturation, inferred_common_state)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Volcanic ash in the atmosphere decreases the temperature by blocking the Sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Supersaturation is inferred to be a common state for atmospheric haze particles.",
+   "atoms": [
+    "HasProperty(supersaturation, inferred_common_state)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the Sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the Sun.",
+ "answer_atom": "not Causes(volcanic_ash_in, temperature_by_blocking)",
+ "raw_generation": "Volcanic ash in the atmosphere decreases the temperature by blocking the Sun.\nSupersaturation is inferred to be a common state for atmospheric haze particles.\nTherefore volcanic ash in the atmosphere decreases the temperature by blocking the Sun.\n"
+}

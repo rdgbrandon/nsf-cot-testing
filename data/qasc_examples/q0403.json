@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PJ71Z61R41WVTFPGLQO1LM068A91G",
+ "question": "Something that is deposited in the vagina during sexual intercourse is made where?",
+ "gold": "Testes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tissue"
+  },
+  {
+   "label": "B",
+   "text": "breasts"
+  },
+  {
+   "label": "C",
+   "text": "cilia"
+  },
+  {
+   "label": "D",
+   "text": "fluid"
+  },
+  {
+   "label": "E",
+   "text": "secreting"
+  },
+  {
+   "label": "F",
+   "text": "flagellum"
+  },
+  {
+   "label": "G",
+   "text": "Testes"
+  },
+  {
+   "label": "H",
+   "text": "Ovaries"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "Male sperm are made in a man's testes."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(male_sperm, made_in_man)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "Sperm are made in a man's testes.",
+   "atoms": [
+    "HasProperty(sperm, made_in_man)"
+   ]
+  },
+  {
+   "text": "Therefore sperm are made in a man's testes.",
+   "atoms": [
+    "HasProperty(sperm, made_in_man)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sperm are made in a man's testes.",
+ "answer_atom": "HasProperty(sperm, made_in_man)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nSperm are made in a man's testes.\nTherefore sperm are made in a man's testes.\n"
+}

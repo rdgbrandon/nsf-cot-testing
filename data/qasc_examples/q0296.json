@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3YW4XOSQKQKUFL3SEWLFXH9EM6CU1D",
+ "question": "While swerving, what can help prevent injuries?",
+ "gold": "seatbelts",
+ "choices": [
+  {
+   "label": "A",
+   "text": "oncoming traffic"
+  },
+  {
+   "label": "B",
+   "text": "seatbelts"
+  },
+  {
+   "label": "C",
+   "text": "popped tire"
+  },
+  {
+   "label": "D",
+   "text": "strength"
+  },
+  {
+   "label": "E",
+   "text": "safe driving"
+  },
+  {
+   "label": "F",
+   "text": "vorticella"
+  },
+  {
+   "label": "G",
+   "text": "friction"
+  },
+  {
+   "label": "H",
+   "text": "deer crossing"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "seat belts are used for preventing injuries to passengers in cars",
+  "Injuries to drivers and passengers increase when the vehicle swerves."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seat_belts, preventing_injuries_passengers)"
+  ],
+  [
+   "Causes(injuries_drivers, when_vehicle_swerves)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Injuries to drivers and passengers increase when the vehicle swerves.",
+   "atoms": [
+    "Causes(injuries_drivers, when_vehicle_swerves)"
+   ]
+  },
+  {
+   "text": "Seat belts are used for preventing injuries to passengers in cars.",
+   "atoms": [
+    "UsedFor(seat_belts, preventing_injuries_passengers)"
+   ]
+  },
+  {
+   "text": "Therefore seat belts are used for preventing injuries to drivers and passengers in cars.",
+   "atoms": [
+    "UsedFor(seat_belts, preventing_injuries_drivers)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore seat belts are used for preventing injuries to drivers and passengers in cars.",
+ "answer_atom": "UsedFor(seat_belts, preventing_injuries_drivers)",
+ "raw_generation": "Injuries to drivers and passengers increase when the vehicle swerves.\nSeat belts are used for preventing injuries to passengers in cars.\nTherefore seat belts are used for preventing injuries to drivers and passengers in cars.\n"
+}

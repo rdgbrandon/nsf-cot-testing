@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TESA3PJ3198Y2K8YGDRQZGN339MM2",
+ "question": "where are nonmetals far fewer in number?",
+ "gold": "periodic table",
+ "choices": [
+  {
+   "label": "A",
+   "text": "mountains"
+  },
+  {
+   "label": "B",
+   "text": "periodic table"
+  },
+  {
+   "label": "C",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "D",
+   "text": "road bends"
+  },
+  {
+   "label": "E",
+   "text": "Plate tectonics"
+  },
+  {
+   "label": "F",
+   "text": "SI units"
+  },
+  {
+   "label": "G",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "H",
+   "text": "melanin content"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Elements are grouped into the Periodic Table ."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(elements, grouped_into_periodic)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetals are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetals, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Elements are grouped into the Periodic Table.",
+   "atoms": [
+    "HasProperty(elements, grouped_into_periodic)"
+   ]
+  },
+  {
+   "text": "Therefore nonmetals are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetals, far_fewer_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore nonmetals are far fewer in number.",
+ "answer_atom": "HasProperty(nonmetals, far_fewer_in)",
+ "raw_generation": "Nonmetals are far fewer in number.\nElements are grouped into the Periodic Table.\nTherefore nonmetals are far fewer in number.\n"
+}

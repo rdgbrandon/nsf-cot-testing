@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3ATPCQ38J897QI0XKGBXB38UI03AY9",
+ "question": "Hermit crabs are scavengers for what?",
+ "gold": "dead snails",
+ "choices": [
+  {
+   "label": "A",
+   "text": "their young"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "capture prey"
+  },
+  {
+   "label": "D",
+   "text": "male gametes"
+  },
+  {
+   "label": "E",
+   "text": "dead snails"
+  },
+  {
+   "label": "F",
+   "text": "how they move"
+  },
+  {
+   "label": "G",
+   "text": "nutritious fluid"
+  },
+  {
+   "label": "H",
+   "text": "the environment"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Hermit crabs use the shells of dead snails for homes.",
+  "Hermit crabs live in shells and are scavengers."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "AtLocation(hermit_crabs, shells)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hermit crabs use the shells of dead snails for homes.",
+   "atoms": []
+  },
+  {
+   "text": "Hermit crabs live in shells.",
+   "atoms": [
+    "AtLocation(hermit_crabs, shells)"
+   ]
+  },
+  {
+   "text": "Therefore Hermit crabs are scavengers for shells.",
+   "atoms": [
+    "HasProperty(hermit_crabs, scavengers_for_shells)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore Hermit crabs are scavengers for shells.",
+ "answer_atom": "HasProperty(hermit_crabs, scavengers_for_shells)",
+ "raw_generation": "Hermit crabs use the shells of dead snails for homes.\nHermit crabs live in shells.\nTherefore Hermit crabs are scavengers for shells.\n"
+}

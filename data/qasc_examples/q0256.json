@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3XM0HYN6NKYG7HP89YH0UV59YBLEP2",
+ "question": "What prevents the destruction of tooth enamel?",
+ "gold": "Flouride",
+ "choices": [
+  {
+   "label": "A",
+   "text": "protection"
+  },
+  {
+   "label": "B",
+   "text": "treatment"
+  },
+  {
+   "label": "C",
+   "text": "Flouride"
+  },
+  {
+   "label": "D",
+   "text": "the cervix"
+  },
+  {
+   "label": "E",
+   "text": "keratin"
+  },
+  {
+   "label": "F",
+   "text": "estrogen"
+  },
+  {
+   "label": "G",
+   "text": "Soda"
+  },
+  {
+   "label": "H",
+   "text": "Nitrogen"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "fluoride decreases tooth decay",
+  "Tooth decay is a destruction of the tooth enamel."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fluoride, tooth_decay)"
+  ],
+  [
+   "IsA(tooth_decay, destruction_tooth_enamel)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  },
+  {
+   "text": "Tooth decay is a destruction of the tooth enamel.",
+   "atoms": [
+    "IsA(tooth_decay, destruction_tooth_enamel)"
+   ]
+  }
+ ],
+ "answer_text": "Tooth decay is a destruction of the tooth enamel.",
+ "answer_atom": "IsA(tooth_decay, destruction_tooth_enamel)",
+ "raw_generation": "Fluoride decreases tooth decay.\nTooth decay is a destruction of the tooth enamel.\nTherefore fluoride prevents tooth decay.\n"
+}

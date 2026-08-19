@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PS7W85Z8Z1X4DRYI4AY7R5VAIY9TG",
+ "question": "The first year is the period of what?",
+ "gold": "rapid growth",
+ "choices": [
+  {
+   "label": "A",
+   "text": "communication"
+  },
+  {
+   "label": "B",
+   "text": "blossoms"
+  },
+  {
+   "label": "C",
+   "text": "rapid growth"
+  },
+  {
+   "label": "D",
+   "text": "Flowers"
+  },
+  {
+   "label": "E",
+   "text": "flower secretion"
+  },
+  {
+   "label": "F",
+   "text": "Prehistoric"
+  },
+  {
+   "label": "G",
+   "text": "Mesozoic"
+  },
+  {
+   "label": "H",
+   "text": "melanin content"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Infancy is the period of most rapid growth after birth.",
+  "Infants are birth to one year."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(infancy, period_most_rapid)"
+  ],
+  [
+   "HasProperty(infants, birth_one_year)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Infancy is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  },
+  {
+   "text": "Infants are birth to one year.",
+   "atoms": [
+    "HasProperty(infants, birth_one_year)"
+   ]
+  },
+  {
+   "text": "Therefore the first year is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(first_year, period_most_rapid)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the first year is the period of most rapid growth after birth.",
+ "answer_atom": "HasProperty(first_year, period_most_rapid)",
+ "raw_generation": "Infancy is the period of most rapid growth after birth.\nInfants are birth to one year.\nTherefore the first year is the period of most rapid growth after birth.\n"
+}

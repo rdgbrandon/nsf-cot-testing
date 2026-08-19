@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DBQWDE4Y6XG8DK2IIB5MCU1M6U5NC",
+ "question": "what happens in the last stage of life before adulthood",
+ "gold": "rapid changes occur",
+ "choices": [
+  {
+   "label": "A",
+   "text": "menopause"
+  },
+  {
+   "label": "B",
+   "text": "people mutate"
+  },
+  {
+   "label": "C",
+   "text": "fetal development"
+  },
+  {
+   "label": "D",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "E",
+   "text": "tissue made of chondrocytes"
+  },
+  {
+   "label": "F",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "G",
+   "text": "death occurs"
+  },
+  {
+   "label": "H",
+   "text": "Ages 0 to 3"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Adolescence is the last stage of life before adulthood.",
+  "Adolescence Moving into adolescence, rapid changes occur."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(adolescence, last_stage_life)"
+  ],
+  [
+   "Causes(adolescence_moving_into, occur)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Adolescence is the last stage of life before adulthood.",
+   "atoms": [
+    "HasProperty(adolescence, last_stage_life)"
+   ]
+  },
+  {
+   "text": "Rapid changes occur in adolescence.",
+   "atoms": [
+    "Causes(rapid, occur_in_adolescence)"
+   ]
+  },
+  {
+   "text": "Therefore adolescence is the last stage of life before adulthood.",
+   "atoms": [
+    "HasProperty(adolescence, last_stage_life)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore adolescence is the last stage of life before adulthood.",
+ "answer_atom": "HasProperty(adolescence, last_stage_life)",
+ "raw_generation": "Adolescence is the last stage of life before adulthood.\nRapid changes occur in adolescence.\nTherefore adolescence is the last stage of life before adulthood.\n"
+}

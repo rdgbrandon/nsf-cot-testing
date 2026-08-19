@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3HL8HNGX450NL89XNK59QNQU53J9FB",
+ "question": "What does a scale measure?",
+ "gold": "pounds",
+ "choices": [
+  {
+   "label": "A",
+   "text": "dimension"
+  },
+  {
+   "label": "B",
+   "text": "temperature"
+  },
+  {
+   "label": "C",
+   "text": "magnitude"
+  },
+  {
+   "label": "D",
+   "text": "pounds"
+  },
+  {
+   "label": "E",
+   "text": "time"
+  },
+  {
+   "label": "F",
+   "text": "SI units"
+  },
+  {
+   "label": "G",
+   "text": "intensity"
+  },
+  {
+   "label": "H",
+   "text": "inches"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a scale is used for measuring weight",
+  "Weight Weaning weight is expressed in pounds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(scale, measuring_weight)"
+  ],
+  [
+   "HasProperty(weight_weaning_weight, expressed_in_pounds)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a scale is used for measuring weight",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  },
+  {
+   "text": "Weight Weaning weight is expressed in pounds.",
+   "atoms": [
+    "HasProperty(weight_weaning_weight, expressed_in_pounds)"
+   ]
+  }
+ ],
+ "answer_text": "Weight Weaning weight is expressed in pounds.",
+ "answer_atom": "HasProperty(weight_weaning_weight, expressed_in_pounds)",
+ "raw_generation": "a scale is used for measuring weight\nWeight Weaning weight is expressed in pounds.\nTherefore a scale measures weight.\n"
+}

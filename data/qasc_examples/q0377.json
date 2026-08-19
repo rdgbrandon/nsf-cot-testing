@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "39GXDJN2OTDC30CDI74Z8DY596Z8VD",
+ "question": "What can cause uplifting to occur",
+ "gold": "Earthquakes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "B",
+   "text": "oil drilling"
+  },
+  {
+   "label": "C",
+   "text": "it increases"
+  },
+  {
+   "label": "D",
+   "text": "Earthquakes"
+  },
+  {
+   "label": "E",
+   "text": "deposits"
+  },
+  {
+   "label": "F",
+   "text": "erosion"
+  },
+  {
+   "label": "G",
+   "text": "mud slides"
+  },
+  {
+   "label": "H",
+   "text": "hurricanes"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "Many mountains are formed through uplifting."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  [
+   "HasProperty(mountains, formed_through_uplifting)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  },
+  {
+   "text": "Uplifting can occur through earthquakes.",
+   "atoms": [
+    "CapableOf(uplifting, occur_through_earthquakes)"
+   ]
+  },
+  {
+   "text": "Therefore uplifting can occur through earthquakes.",
+   "atoms": [
+    "CapableOf(uplifting, occur_through_earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore uplifting can occur through earthquakes.",
+ "answer_atom": "CapableOf(uplifting, occur_through_earthquakes)",
+ "raw_generation": "Mountains are formed by earthquakes.\nUplifting can occur through earthquakes.\nTherefore uplifting can occur through earthquakes.\n"
+}

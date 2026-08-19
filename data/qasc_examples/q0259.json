@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3VE8AYVF8MWN73QNISZVQRVJLA5F8M",
+ "question": "What element can help prevent cavities?",
+ "gold": "fluoride",
+ "choices": [
+  {
+   "label": "A",
+   "text": "weater"
+  },
+  {
+   "label": "B",
+   "text": "cartilage"
+  },
+  {
+   "label": "C",
+   "text": "cesium"
+  },
+  {
+   "label": "D",
+   "text": "homeostasis"
+  },
+  {
+   "label": "E",
+   "text": "antibodies"
+  },
+  {
+   "label": "F",
+   "text": "cilia"
+  },
+  {
+   "label": "G",
+   "text": "magnesium"
+  },
+  {
+   "label": "H",
+   "text": "fluoride"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "fluoride decreases tooth decay",
+  "Cavities are also known as carries and tooth decay."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fluoride, tooth_decay)"
+  ],
+  [
+   "CapableOf(cavities_also_known, and_tooth_decay)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  },
+  {
+   "text": "Cavities are also known as carries and tooth decay.",
+   "atoms": [
+    "CapableOf(cavities_also_known, and_tooth_decay)"
+   ]
+  },
+  {
+   "text": "Therefore fluoride can help prevent cavities.",
+   "atoms": [
+    "not Causes(fluoride_can_help, cavities)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fluoride can help prevent cavities.",
+ "answer_atom": "not Causes(fluoride_can_help, cavities)",
+ "raw_generation": "Fluoride decreases tooth decay.\nCavities are also known as carries and tooth decay.\nTherefore fluoride can help prevent cavities.\n"
+}

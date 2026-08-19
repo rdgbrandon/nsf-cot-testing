@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3B3WTRP3DB13KEXLZPQ264W5YN892Z",
+ "question": "What does the deposition of the sperm into the vagina sometimes lead to?",
+ "gold": "pregnancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "destruction"
+  },
+  {
+   "label": "B",
+   "text": "pregnancy"
+  },
+  {
+   "label": "C",
+   "text": "danger"
+  },
+  {
+   "label": "D",
+   "text": "antigens"
+  },
+  {
+   "label": "E",
+   "text": "expression"
+  },
+  {
+   "label": "F",
+   "text": "amebiasis"
+  },
+  {
+   "label": "G",
+   "text": "pre- menstrual symptoms"
+  },
+  {
+   "label": "H",
+   "text": "Unsafe"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "Pregnancy is evidence of sexual intercourse."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(pregnancy, evidence_sexual_intercourse)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "Pregnancy is evidence of sexual intercourse.",
+   "atoms": [
+    "HasProperty(pregnancy, evidence_sexual_intercourse)"
+   ]
+  },
+  {
+   "text": "Therefore pregnancy sometimes leads to sexual intercourse.",
+   "atoms": [
+    "Causes(pregnancy_sometimes, sexual_intercourse)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore pregnancy sometimes leads to sexual intercourse.",
+ "answer_atom": "Causes(pregnancy_sometimes, sexual_intercourse)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nPregnancy is evidence of sexual intercourse.\nTherefore pregnancy sometimes leads to sexual intercourse.\n"
+}

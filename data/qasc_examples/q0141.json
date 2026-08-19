@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3S4AW7T80BH8OUDHS0CG4SKYL834LY",
+ "question": "What do sponges clean?",
+ "gold": "water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "reefs"
+  },
+  {
+   "label": "B",
+   "text": "trees"
+  },
+  {
+   "label": "C",
+   "text": "aquatic"
+  },
+  {
+   "label": "D",
+   "text": "matter"
+  },
+  {
+   "label": "E",
+   "text": "dirt"
+  },
+  {
+   "label": "F",
+   "text": "retina"
+  },
+  {
+   "label": "G",
+   "text": "snails"
+  },
+  {
+   "label": "H",
+   "text": "water"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Sponges are filter feeders.",
+  "Since mussels are filter-feeders, they clean water as they feed."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sponges, filter_feeders)"
+  ],
+  [
+   "HasProperty(mussels, filter-feeders_they_clean)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges are filter feeders.",
+   "atoms": [
+    "HasProperty(sponges, filter_feeders)"
+   ]
+  },
+  {
+   "text": "Since mussels are filter-feeders, they clean water as they feed.",
+   "atoms": [
+    "HasProperty(mussels, filter-feeders_they_clean)"
+   ]
+  }
+ ],
+ "answer_text": "Since mussels are filter-feeders, they clean water as they feed.",
+ "answer_atom": "HasProperty(mussels, filter-feeders_they_clean)",
+ "raw_generation": "Sponges are filter feeders.\nSince mussels are filter-feeders, they clean water as they feed.\nTherefore mussels clean water as they feed.\n"
+}

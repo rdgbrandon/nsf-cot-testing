@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3P1L2B7AD1OCSNNZBKRPIQQ3ZL3LOU",
+ "question": "What do cats have body parts for?",
+ "gold": "feeling",
+ "choices": [
+  {
+   "label": "A",
+   "text": "bone"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "flight"
+  },
+  {
+   "label": "D",
+   "text": "magic"
+  },
+  {
+   "label": "E",
+   "text": "feeling"
+  },
+  {
+   "label": "F",
+   "text": "tissue"
+  },
+  {
+   "label": "G",
+   "text": "adult"
+  },
+  {
+   "label": "H",
+   "text": "telekinesis"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "whiskers are used for feeling by animals",
+  "Another name for it is cat's whiskers."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(whiskers, feeling_by_animals)"
+  ],
+  [
+   "HasProperty(another_name_for, cat_s_whiskers)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Whiskers are used for feeling by animals.",
+   "atoms": [
+    "UsedFor(whiskers, feeling_by_animals)"
+   ]
+  },
+  {
+   "text": "Another name for it is cat's whiskers.",
+   "atoms": [
+    "HasProperty(another_name_for, cat_s_whiskers)"
+   ]
+  },
+  {
+   "text": "Therefore cats have body parts for feeling.",
+   "atoms": [
+    "HasA(cats, body_parts_for)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cats have body parts for feeling.",
+ "answer_atom": "HasA(cats, body_parts_for)",
+ "raw_generation": "Whiskers are used for feeling by animals.\nAnother name for it is cat's whiskers.\nTherefore cats have body parts for feeling.\n"
+}

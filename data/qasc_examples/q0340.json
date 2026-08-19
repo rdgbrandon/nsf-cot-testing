@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZV9H2YQQD63HS6CW0EZ3Y98ZXCW3T",
+ "question": "What can hurricanes cause a greater chance of?",
+ "gold": "rain",
+ "choices": [
+  {
+   "label": "A",
+   "text": "MPH"
+  },
+  {
+   "label": "B",
+   "text": "fever"
+  },
+  {
+   "label": "C",
+   "text": "homes"
+  },
+  {
+   "label": "D",
+   "text": "soil"
+  },
+  {
+   "label": "E",
+   "text": "fire"
+  },
+  {
+   "label": "F",
+   "text": "life"
+  },
+  {
+   "label": "G",
+   "text": "rain"
+  },
+  {
+   "label": "H",
+   "text": "air"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Rapid warming thus increases global storminess, creating perfect conditions for hurricanes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "Causes(rapid_warming_thus, global_storminess_creating)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Rapid warming thus increases global storminess, creating perfect conditions for hurricanes.",
+   "atoms": [
+    "Causes(rapid_warming_thus, global_storminess_creating)"
+   ]
+  },
+  {
+   "text": "Therefore hurricanes cause a greater chance of rain.",
+   "atoms": [
+    "Causes(hurricanes, greater_chance_rain)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hurricanes cause a greater chance of rain.",
+ "answer_atom": "Causes(hurricanes, greater_chance_rain)",
+ "raw_generation": "Rapid warming thus increases global storminess, creating perfect conditions for hurricanes.\nTherefore hurricanes cause a greater chance of rain.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3CFVK00FWLKM3HHVBO5V1Q4CAYS6LV",
+ "question": "A thermometer is used to do what with the amount of heat?",
+ "gold": "measure it",
+ "choices": [
+  {
+   "label": "A",
+   "text": "safe operation"
+  },
+  {
+   "label": "B",
+   "text": "contain it"
+  },
+  {
+   "label": "C",
+   "text": "Low pressure"
+  },
+  {
+   "label": "D",
+   "text": "measure it"
+  },
+  {
+   "label": "E",
+   "text": "Pasteurization"
+  },
+  {
+   "label": "F",
+   "text": "it increases"
+  },
+  {
+   "label": "G",
+   "text": "decrease it"
+  },
+  {
+   "label": "H",
+   "text": "spread it"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a thermometer is used to measure temperature",
+  "Temperature Temperature is an measurement of the amount of heat."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(thermometer, measure_temperature)"
+  ],
+  [
+   "IsA(temperature_temperature, measurement_amount_heat)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A thermometer is used to measure temperature.",
+   "atoms": [
+    "UsedFor(thermometer, measure_temperature)"
+   ]
+  },
+  {
+   "text": "Temperature is an measurement of the amount of heat.",
+   "atoms": [
+    "IsA(temperature, measurement_amount_heat)"
+   ]
+  },
+  {
+   "text": "Therefore a thermometer is used to measure the amount of heat.",
+   "atoms": [
+    "UsedFor(thermometer, measure_amount_heat)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a thermometer is used to measure the amount of heat.",
+ "answer_atom": "UsedFor(thermometer, measure_amount_heat)",
+ "raw_generation": "A thermometer is used to measure temperature.\nTemperature is an measurement of the amount of heat.\nTherefore a thermometer is used to measure the amount of heat.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QXNC7EIPIUWO4U7K2MONG3QYMB90T",
+ "question": "What produces brake dust?",
+ "gold": "Stopping a vehicle",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Filling a tire with air"
+  },
+  {
+   "label": "B",
+   "text": "uncontrollable burning"
+  },
+  {
+   "label": "C",
+   "text": "mild heating process"
+  },
+  {
+   "label": "D",
+   "text": "A rubber tire"
+  },
+  {
+   "label": "E",
+   "text": "microscopic organisms"
+  },
+  {
+   "label": "F",
+   "text": "collision of crustal plates"
+  },
+  {
+   "label": "G",
+   "text": "A parked car"
+  },
+  {
+   "label": "H",
+   "text": "Stopping a vehicle"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "friction is used for stopping a vehicle by brakes",
+  "Brake dust is produced during the friction of braking."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(friction, stopping_vehicle_by)"
+  ],
+  [
+   "HasProperty(brake_dust, produced_during_friction)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  },
+  {
+   "text": "Brake dust is produced during the friction of braking.",
+   "atoms": [
+    "HasProperty(brake_dust, produced_during_friction)"
+   ]
+  },
+  {
+   "text": "Therefore friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore friction is used for stopping a vehicle by brakes.",
+ "answer_atom": "UsedFor(friction, stopping_vehicle_by)",
+ "raw_generation": "Friction is used for stopping a vehicle by brakes.\nBrake dust is produced during the friction of braking.\nTherefore friction is used for stopping a vehicle by brakes.\n"
+}

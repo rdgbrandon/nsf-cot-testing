@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3R2UR8A0IAF7SH4OP3UDTKLQ8PIXOP",
+ "question": "bone is stronger but less what than the material that covers it",
+ "gold": "flexible",
+ "choices": [
+  {
+   "label": "A",
+   "text": "surface"
+  },
+  {
+   "label": "B",
+   "text": "weight"
+  },
+  {
+   "label": "C",
+   "text": "flexible"
+  },
+  {
+   "label": "D",
+   "text": "key element"
+  },
+  {
+   "label": "E",
+   "text": "damaging"
+  },
+  {
+   "label": "F",
+   "text": "viscous"
+  },
+  {
+   "label": "G",
+   "text": "fluid"
+  },
+  {
+   "label": "H",
+   "text": "money"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Articular cartilage is the cartilage that covers the bone and the joint areas."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "HasProperty(articular_cartilage, cartilage_covers_bone)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is stronger than cartilage.",
+   "atoms": [
+    "HasProperty(bone, stronger_than_cartilage)"
+   ]
+  },
+  {
+   "text": "Articular cartilage is the cartilage that covers the bone and the joint areas.",
+   "atoms": [
+    "HasProperty(articular_cartilage, cartilage_covers_bone)"
+   ]
+  },
+  {
+   "text": "Therefore bone is stronger than cartilage.",
+   "atoms": [
+    "HasProperty(bone, stronger_than_cartilage)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bone is stronger than cartilage.",
+ "answer_atom": "HasProperty(bone, stronger_than_cartilage)",
+ "raw_generation": "Bone is stronger than cartilage.\nArticular cartilage is the cartilage that covers the bone and the joint areas.\nTherefore bone is stronger than cartilage.\n"
+}

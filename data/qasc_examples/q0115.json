@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "32AT8R96GL8U952MRF0ZTIWN6UDUSR",
+ "question": "What was formed by earthquakes?",
+ "gold": "The Alps",
+ "choices": [
+  {
+   "label": "A",
+   "text": "deposits"
+  },
+  {
+   "label": "B",
+   "text": "coarse grit"
+  },
+  {
+   "label": "C",
+   "text": "backbones"
+  },
+  {
+   "label": "D",
+   "text": "road bends"
+  },
+  {
+   "label": "E",
+   "text": "The Alps"
+  },
+  {
+   "label": "F",
+   "text": "pitches"
+  },
+  {
+   "label": "G",
+   "text": "waves"
+  },
+  {
+   "label": "H",
+   "text": "Otoacoustic"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "For mountains one goes to the Alps."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  },
+  {
+   "text": "Therefore mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore mountains are formed by earthquakes.",
+ "answer_atom": "HasProperty(mountains, formed_by_earthquakes)",
+ "raw_generation": "Mountains are formed by earthquakes.\nFor mountains one goes to the Alps.\nTherefore mountains are formed by earthquakes.\n"
+}

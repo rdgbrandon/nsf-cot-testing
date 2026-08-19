@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3EJPLAJKEMF686YZQPW495FAVR86ZW",
+ "question": "What can be used to navigate oceans?",
+ "gold": "magnets",
+ "choices": [
+  {
+   "label": "A",
+   "text": "spacecraft"
+  },
+  {
+   "label": "B",
+   "text": "magnets"
+  },
+  {
+   "label": "C",
+   "text": "navigation"
+  },
+  {
+   "label": "D",
+   "text": "altimeters"
+  },
+  {
+   "label": "E",
+   "text": "sun dials"
+  },
+  {
+   "label": "F",
+   "text": "calibrated"
+  },
+  {
+   "label": "G",
+   "text": "wind"
+  },
+  {
+   "label": "H",
+   "text": "boats"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a compass is used to navigate oceans",
+  "Magnets are used in compasses."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, navigate_oceans)"
+  ],
+  [
+   "HasProperty(magnets, used_in_compasses)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a compass is used to navigate oceans",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  },
+  {
+   "text": "Magnetism is used in compasses.",
+   "atoms": [
+    "HasProperty(magnetism, used_in_compasses)"
+   ]
+  },
+  {
+   "text": "Therefore magnets can be used to navigate oceans.",
+   "atoms": [
+    "CapableOf(magnets, used_navigate_oceans)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore magnets can be used to navigate oceans.",
+ "answer_atom": "CapableOf(magnets, used_navigate_oceans)",
+ "raw_generation": "a compass is used to navigate oceans\nMagnetism is used in compasses.\nTherefore magnets can be used to navigate oceans.\n"
+}

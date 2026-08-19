@@ -1,0 +1,64 @@
+{
+ "dataset": "QASC",
+ "qid": "39LNWE0K4UV5FRZQM36LPGQ00WJIUY",
+ "question": "After someone eats, the food is chemically digested mainly where?",
+ "gold": "in the small bowel",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "B",
+   "text": "in the small bowel"
+  },
+  {
+   "label": "C",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "D",
+   "text": "on a plant possessing stoma"
+  },
+  {
+   "label": "E",
+   "text": "dermal & vascular tissue"
+  },
+  {
+   "label": "F",
+   "text": "the environment"
+  },
+  {
+   "label": "G",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "H",
+   "text": "occurs over a wide range"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Chemical digestion occurs mainly in the small intestine.",
+  "Physicians often call the intestines the bowels."
+ ],
+ "fact_atoms": [
+  [],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Chemical digestion occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore the small intestine is the main place where chemical digestion occurs.",
+   "atoms": [
+    "HasProperty(small_intestine, main_place_where)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the small intestine is the main place where chemical digestion occurs.",
+ "answer_atom": "HasProperty(small_intestine, main_place_where)",
+ "raw_generation": "Chemical digestion occurs mainly in the small intestine.\nPhysicians often call the intestines the bowels.\nTherefore the small intestine is the main place where chemical digestion occurs.\n"
+}

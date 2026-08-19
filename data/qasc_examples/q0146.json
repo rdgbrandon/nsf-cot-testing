@@ -1,0 +1,74 @@
+{
+ "dataset": "QASC",
+ "qid": "3PPTZCWALQJZIOHJ5YA2FAW1RAWZQU",
+ "question": "What decreases tooth decay?",
+ "gold": "drinking water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "vitamin content"
+  },
+  {
+   "label": "B",
+   "text": "melanin content"
+  },
+  {
+   "label": "C",
+   "text": "homeostasis"
+  },
+  {
+   "label": "D",
+   "text": "thermal expansion"
+  },
+  {
+   "label": "E",
+   "text": "estrogen"
+  },
+  {
+   "label": "F",
+   "text": "drinking water"
+  },
+  {
+   "label": "G",
+   "text": "ribonucleic acid"
+  },
+  {
+   "label": "H",
+   "text": "warmer air"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "fluoride decreases tooth decay",
+  "Humans get most of their fluoride in drinking water."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fluoride, tooth_decay)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  },
+  {
+   "text": "Fluoride is found in drinking water.",
+   "atoms": [
+    "AtLocation(fluoride, drinking_water)"
+   ]
+  },
+  {
+   "text": "Therefore drinking water decreases tooth decay.",
+   "atoms": [
+    "not Causes(drinking_water, tooth_decay)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore drinking water decreases tooth decay.",
+ "answer_atom": "not Causes(drinking_water, tooth_decay)",
+ "raw_generation": "Fluoride decreases tooth decay.\nFluoride is found in drinking water.\nTherefore drinking water decreases tooth decay.\n"
+}

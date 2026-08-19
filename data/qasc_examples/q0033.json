@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3O6CYIULED0NGMJVBKA0Q7Z8F2LUWB",
+ "question": "what is likely to be covered with bacteria if it has not been sterilized?",
+ "gold": "counterop",
+ "choices": [
+  {
+   "label": "A",
+   "text": "counterop"
+  },
+  {
+   "label": "B",
+   "text": "Therapsids"
+  },
+  {
+   "label": "C",
+   "text": "dandelions"
+  },
+  {
+   "label": "D",
+   "text": "clouds"
+  },
+  {
+   "label": "E",
+   "text": "Lymph fluid"
+  },
+  {
+   "label": "F",
+   "text": "sea anemones"
+  },
+  {
+   "label": "G",
+   "text": "ferns"
+  },
+  {
+   "label": "H",
+   "text": "density"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "All countertop surfaces are natural stone."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  [
+   "HasProperty(countertop_surfaces, natural_stone)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All countertop surfaces are natural stone.",
+   "atoms": [
+    "HasProperty(countertop_surfaces, natural_stone)"
+   ]
+  },
+  {
+   "text": "Any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  },
+  {
+   "text": "Therefore any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore any surface that has not been sterilized is likely to be covered with bacteria.",
+ "answer_atom": "HasA(surface, not_sterilized_likely)",
+ "raw_generation": "All countertop surfaces are natural stone.\nAny surface that has not been sterilized is likely to be covered with bacteria.\nTherefore any surface that has not been sterilized is likely to be covered with bacteria.\n"
+}

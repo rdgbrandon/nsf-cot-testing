@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3TYCR1GOTCIORR16DT26YOX7LLDLZX",
+ "question": "what are needed for precipitation?",
+ "gold": "clouds",
+ "choices": [
+  {
+   "label": "A",
+   "text": "deposits"
+  },
+  {
+   "label": "B",
+   "text": "clouds"
+  },
+  {
+   "label": "C",
+   "text": "fluid"
+  },
+  {
+   "label": "D",
+   "text": "trees"
+  },
+  {
+   "label": "E",
+   "text": "tornadoes"
+  },
+  {
+   "label": "F",
+   "text": "liquids"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "oxidizers"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Precipitation increases moisture.",
+  "Moisture is a necessary ingredient for the production of clouds and precipitation."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(precipitation, moisture)"
+  ],
+  [
+   "IsA(moisture, necessary_ingredient_for)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Moisture is a necessary ingredient for the production of clouds and precipitation.",
+   "atoms": [
+    "IsA(moisture, necessary_ingredient_for)"
+   ]
+  },
+  {
+   "text": "Therefore precipitation is needed for the production of clouds and precipitation.",
+   "atoms": [
+    "HasProperty(precipitation, needed_for_production)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore precipitation is needed for the production of clouds and precipitation.",
+ "answer_atom": "HasProperty(precipitation, needed_for_production)",
+ "raw_generation": "Precipitation increases moisture.\nMoisture is a necessary ingredient for the production of clouds and precipitation.\nTherefore precipitation is needed for the production of clouds and precipitation.\n"
+}

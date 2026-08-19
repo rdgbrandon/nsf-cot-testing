@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3C2NJ6JBKAGO9G1F0Z97O5RP6JMN2Q",
+ "question": "swallowing pills whole is used for curing people when they are what?",
+ "gold": "sick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "healthy"
+  },
+  {
+   "label": "B",
+   "text": "sick"
+  },
+  {
+   "label": "C",
+   "text": "Type O"
+  },
+  {
+   "label": "D",
+   "text": "Unsafe"
+  },
+  {
+   "label": "E",
+   "text": "death"
+  },
+  {
+   "label": "F",
+   "text": "danger"
+  },
+  {
+   "label": "G",
+   "text": "safe"
+  },
+  {
+   "label": "H",
+   "text": "people"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "medicine is used for curing people when they are sick",
+  "If the medicine is in the form of a pill, swallow the pill whole."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(medicine, curing_people_when)"
+  ],
+  [
+   "HasProperty(if_medicine, in_form_pill)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "If the medicine is in the form of a pill, swallow the pill whole.",
+   "atoms": [
+    "HasProperty(if_medicine, in_form_pill)"
+   ]
+  },
+  {
+   "text": "Swallowing pills whole is used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(swallowing_pills_whole, curing_people_when)"
+   ]
+  },
+  {
+   "text": "Therefore swallowing pills whole is used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(swallowing_pills_whole, curing_people_when)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore swallowing pills whole is used for curing people when they are sick.",
+ "answer_atom": "UsedFor(swallowing_pills_whole, curing_people_when)",
+ "raw_generation": "If the medicine is in the form of a pill, swallow the pill whole.\nSwallowing pills whole is used for curing people when they are sick.\nTherefore swallowing pills whole is used for curing people when they are sick.\n"
+}

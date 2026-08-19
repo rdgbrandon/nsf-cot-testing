@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "32Q90QCQ1SKFWQSSW6CSYEJA8JKEKA",
+ "question": "Sponges trap and filter out their what as the water passes by.",
+ "gold": "food",
+ "choices": [
+  {
+   "label": "A",
+   "text": "gemmules"
+  },
+  {
+   "label": "B",
+   "text": "snails"
+  },
+  {
+   "label": "C",
+   "text": "mucus"
+  },
+  {
+   "label": "D",
+   "text": "Worms"
+  },
+  {
+   "label": "E",
+   "text": "matter"
+  },
+  {
+   "label": "F",
+   "text": "eggs"
+  },
+  {
+   "label": "G",
+   "text": "food"
+  },
+  {
+   "label": "H",
+   "text": "marine"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Sponges are filter feeders.",
+  "Clams are filter feeders and thus trap and filter out their food as the water passes by."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sponges, filter_feeders)"
+  ],
+  [
+   "HasProperty(clams, filter_feeders)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges are filter feeders.",
+   "atoms": [
+    "HasProperty(sponges, filter_feeders)"
+   ]
+  },
+  {
+   "text": "Clams are filter feeders and thus trap and filter out their food as the water passes by.",
+   "atoms": [
+    "HasProperty(clams, filter_feeders)"
+   ]
+  }
+ ],
+ "answer_text": "Clams are filter feeders and thus trap and filter out their food as the water passes by.",
+ "answer_atom": "HasProperty(clams, filter_feeders)",
+ "raw_generation": "Sponges are filter feeders.\nClams are filter feeders and thus trap and filter out their food as the water passes by.\nTherefore sponges trap and filter out their food as the water passes by.\n"
+}

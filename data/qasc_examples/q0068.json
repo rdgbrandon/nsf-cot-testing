@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3VD82FOHKQNJPJTTY7YQF70G7AQOCG",
+ "question": "What kind of animal are jellyfish?",
+ "gold": "aquatic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "protozoa"
+  },
+  {
+   "label": "B",
+   "text": "adult"
+  },
+  {
+   "label": "C",
+   "text": "paramecium"
+  },
+  {
+   "label": "D",
+   "text": "dry"
+  },
+  {
+   "label": "E",
+   "text": "land-based"
+  },
+  {
+   "label": "F",
+   "text": "Porifera"
+  },
+  {
+   "label": "G",
+   "text": "anemones"
+  },
+  {
+   "label": "H",
+   "text": "aquatic"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "All cnidarians are aquatic.",
+  "Cnidarians include jellyfish and anemones."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, aquatic)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "All cnidarians are aquatic.",
+   "atoms": [
+    "HasProperty(cnidarians, aquatic)"
+   ]
+  },
+  {
+   "text": "Therefore jellyfish are an animal.",
+   "atoms": [
+    "IsA(jellyfish, animal)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore jellyfish are an animal.",
+ "answer_atom": "IsA(jellyfish, animal)",
+ "raw_generation": "All cnidarians are aquatic.\nCnidarians include jellyfish and anemones.\nTherefore jellyfish are an animal.\n"
+}

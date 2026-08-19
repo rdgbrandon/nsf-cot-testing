@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Y4W8Q93LZJOKV84ZFFFU5C6J0ZVDE",
+ "question": "what is used to stop a vehicle on an incline",
+ "gold": "friction",
+ "choices": [
+  {
+   "label": "A",
+   "text": "warmer air"
+  },
+  {
+   "label": "B",
+   "text": "rocks"
+  },
+  {
+   "label": "C",
+   "text": "a spring"
+  },
+  {
+   "label": "D",
+   "text": "sand"
+  },
+  {
+   "label": "E",
+   "text": "fluid"
+  },
+  {
+   "label": "F",
+   "text": "vibration"
+  },
+  {
+   "label": "G",
+   "text": "friction"
+  },
+  {
+   "label": "H",
+   "text": "very complex"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "friction is used for stopping a vehicle by brakes",
+  "Brakes are also involved when the vehicle is on an incline."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(friction, stopping_vehicle_by)"
+  ],
+  [
+   "HasProperty(brakes, also_involved_when)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  },
+  {
+   "text": "Brakes are also involved when the vehicle is on an incline.",
+   "atoms": [
+    "HasProperty(brakes, also_involved_when)"
+   ]
+  },
+  {
+   "text": "Therefore friction is used to stop a vehicle on an incline.",
+   "atoms": [
+    "not Causes(friction_used, vehicle_on_incline)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore friction is used to stop a vehicle on an incline.",
+ "answer_atom": "not Causes(friction_used, vehicle_on_incline)",
+ "raw_generation": "Friction is used for stopping a vehicle by brakes.\nBrakes are also involved when the vehicle is on an incline.\nTherefore friction is used to stop a vehicle on an incline.\n"
+}

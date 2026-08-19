@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34HJIJKLP5VBKZPB64EMR1I0CWOV47",
+ "question": "A symbiotic relationship in which both living beings benefit is called what?",
+ "gold": "mutualism",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Pacific"
+  },
+  {
+   "label": "B",
+   "text": "Synchronous"
+  },
+  {
+   "label": "C",
+   "text": "social"
+  },
+  {
+   "label": "D",
+   "text": "amebiasis"
+  },
+  {
+   "label": "E",
+   "text": "mutualism"
+  },
+  {
+   "label": "F",
+   "text": "couple"
+  },
+  {
+   "label": "G",
+   "text": "flora and fauna"
+  },
+  {
+   "label": "H",
+   "text": "gut flora"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Out of the 8,400,000 different species of living beings, there are 400,000 human species."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasProperty(there, 400_000_human)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Out of the 8,400,000 different species of living beings, there are 400,000 human species.",
+   "atoms": [
+    "HasProperty(there, 400_000_human)"
+   ]
+  },
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Therefore a symbiotic relationship in which both living beings benefit is called mutualism.",
+   "atoms": [
+    "HasProperty(symbiotic_relationship_in, called_mutualism)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a symbiotic relationship in which both living beings benefit is called mutualism.",
+ "answer_atom": "HasProperty(symbiotic_relationship_in, called_mutualism)",
+ "raw_generation": "Out of the 8,400,000 different species of living beings, there are 400,000 human species.\nMutualism is a symbiotic relationship in which both species benefit.\nTherefore a symbiotic relationship in which both living beings benefit is called mutualism.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "35GMH2SV3EGYMHD7UY4L5V0JP44OE7",
+ "question": "sperm is deposited after what during sexual intercourse?",
+ "gold": "ejaculate is carried",
+ "choices": [
+  {
+   "label": "A",
+   "text": "intercourse is forbidden"
+  },
+  {
+   "label": "B",
+   "text": "flower secretion"
+  },
+  {
+   "label": "C",
+   "text": "carrying offspring to birth"
+  },
+  {
+   "label": "D",
+   "text": "mild heating process"
+  },
+  {
+   "label": "E",
+   "text": "Exposure to oxygen and water"
+  },
+  {
+   "label": "F",
+   "text": "sex is stalled"
+  },
+  {
+   "label": "G",
+   "text": "ejaculate is carried"
+  },
+  {
+   "label": "H",
+   "text": "amount of heat"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "Erection is necessary to carry the ejaculate containing the sperm into the vagina."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(erection, necessary_carry_ejaculate)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "Erection is necessary to carry the ejaculate containing the sperm into the vagina.",
+   "atoms": [
+    "HasProperty(erection, necessary_carry_ejaculate)"
+   ]
+  },
+  {
+   "text": "Therefore erection is necessary to carry the ejaculate containing the sperm into the vagina.",
+   "atoms": [
+    "HasProperty(erection, necessary_carry_ejaculate)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore erection is necessary to carry the ejaculate containing the sperm into the vagina.",
+ "answer_atom": "HasProperty(erection, necessary_carry_ejaculate)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nErection is necessary to carry the ejaculate containing the sperm into the vagina.\nTherefore erection is necessary to carry the ejaculate containing the sperm into the vagina.\n"
+}

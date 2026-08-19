@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3QY5DC2MXRJL50X0LV00MJD8LE2FU0",
+ "question": "what do sponges capture?",
+ "gold": "particles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "water vapor"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "particles"
+  },
+  {
+   "label": "D",
+   "text": "light"
+  },
+  {
+   "label": "E",
+   "text": "magma"
+  },
+  {
+   "label": "F",
+   "text": "fish"
+  },
+  {
+   "label": "G",
+   "text": "jellyfish"
+  },
+  {
+   "label": "H",
+   "text": "coelenterates"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Collar cells have tiny hairs that trap the particles.",
+  "Collar cells are the work horses of the sponge."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(collar_cells, tiny_hairs_trap)"
+  ],
+  [
+   "HasProperty(collar_cells, work_horses_sponge)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Collar cells have tiny hairs that trap the particles.",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  },
+  {
+   "text": "Collar cells are the work horses of the sponge.",
+   "atoms": [
+    "HasProperty(collar_cells, work_horses_sponge)"
+   ]
+  }
+ ],
+ "answer_text": "Collar cells are the work horses of the sponge.",
+ "answer_atom": "HasProperty(collar_cells, work_horses_sponge)",
+ "raw_generation": "Collar cells have tiny hairs that trap the particles.\nCollar cells are the work horses of the sponge.\nTherefore sponges capture particles.\n"
+}

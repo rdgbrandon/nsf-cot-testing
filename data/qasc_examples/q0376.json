@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3X87C8JFV6A2HCV5A6GUJHZYJLXSQE",
+ "question": "If the weather is stormy then there is a greater chance of what?",
+ "gold": "precipitation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "reverberating noise"
+  },
+  {
+   "label": "B",
+   "text": "earthquake"
+  },
+  {
+   "label": "C",
+   "text": "fire"
+  },
+  {
+   "label": "D",
+   "text": "air pollution"
+  },
+  {
+   "label": "E",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "F",
+   "text": "precipitation"
+  },
+  {
+   "label": "G",
+   "text": "negative feedback"
+  },
+  {
+   "label": "H",
+   "text": "sunlight"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Rain is our usual form of precipitation."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "HasProperty(rain, our_usual_form)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "If the weather is stormy then there is a greater chance of rain.",
+   "atoms": [
+    "IsA(if_weather_stormy, greater_chance_rain)"
+   ]
+  },
+  {
+   "text": "Rain is our usual form of precipitation.",
+   "atoms": [
+    "HasProperty(rain, our_usual_form)"
+   ]
+  },
+  {
+   "text": "Therefore rain is our usual form of precipitation.",
+   "atoms": [
+    "HasProperty(rain, our_usual_form)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore rain is our usual form of precipitation.",
+ "answer_atom": "HasProperty(rain, our_usual_form)",
+ "raw_generation": "If the weather is stormy then there is a greater chance of rain.\nRain is our usual form of precipitation.\nTherefore rain is our usual form of precipitation.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3BXQMRHWKZXRBAPH7I4DH9XHFNRUMC",
+ "question": "What decreases visibility while driving?",
+ "gold": "hail",
+ "choices": [
+  {
+   "label": "A",
+   "text": "caution"
+  },
+  {
+   "label": "B",
+   "text": "hail"
+  },
+  {
+   "label": "C",
+   "text": "wind"
+  },
+  {
+   "label": "D",
+   "text": "awareness"
+  },
+  {
+   "label": "E",
+   "text": "winter"
+  },
+  {
+   "label": "F",
+   "text": "watching the road"
+  },
+  {
+   "label": "G",
+   "text": "ozone"
+  },
+  {
+   "label": "H",
+   "text": "stormy"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "bad weather decreases visibility while driving",
+  "Another dangerous weather phenomena that thunderstorms produce is hail."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bad_weather, visibility_while_driving)"
+  ],
+  [
+   "HasProperty(another_dangerous_weather, hail)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bad weather decreases visibility while driving.",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  },
+  {
+   "text": "Therefore bad weather decreases visibility while driving.",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bad weather decreases visibility while driving.",
+ "answer_atom": "not Causes(bad_weather, visibility_while_driving)",
+ "raw_generation": "Bad weather decreases visibility while driving.\nThunderstorms produce hail.\nTherefore bad weather decreases visibility while driving.\n"
+}

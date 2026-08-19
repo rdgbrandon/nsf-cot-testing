@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "304SM51WA33FD6TGROJ4OS4ZWAQSB9",
+ "question": "a what can be used to display the number of residents that are black, Asian, and Latino",
+ "gold": "circle graph",
+ "choices": [
+  {
+   "label": "A",
+   "text": "painting"
+  },
+  {
+   "label": "B",
+   "text": "classified"
+  },
+  {
+   "label": "C",
+   "text": "as a base"
+  },
+  {
+   "label": "D",
+   "text": "thermometer"
+  },
+  {
+   "label": "E",
+   "text": "it increases"
+  },
+  {
+   "label": "F",
+   "text": "rapid growth"
+  },
+  {
+   "label": "G",
+   "text": "circle graph"
+  },
+  {
+   "label": "H",
+   "text": "song"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Seventeen percent of residents are black, four percent are Asian, and three percent are Latino."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  [
+   "HasProperty(seventeen_percent_residents, black_four_percent)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Seventeen percent of residents are black, four percent are Asian, and three percent are Latino.",
+   "atoms": [
+    "HasProperty(seventeen_percent_residents, black_four_percent)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display the number of residents that are black, Asian, and Latino.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_number)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display the number of residents that are black, Asian, and Latino.",
+ "answer_atom": "CapableOf(circle_graph, used_display_number)",
+ "raw_generation": "a circle graph can be used to display percents\nSeventeen percent of residents are black, four percent are Asian, and three percent are Latino.\nTherefore a circle graph can be used to display the number of residents that are black, Asian, and Latino.\n"
+}

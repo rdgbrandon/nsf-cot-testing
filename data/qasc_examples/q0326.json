@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3URFVVM165HRAHO0M7U7PBTQV5KZU2",
+ "question": "where are islet cells location?",
+ "gold": "where insulin is secreted",
+ "choices": [
+  {
+   "label": "A",
+   "text": "interior chambers"
+  },
+  {
+   "label": "B",
+   "text": "more specialized"
+  },
+  {
+   "label": "C",
+   "text": "fluid connective tissue"
+  },
+  {
+   "label": "D",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "E",
+   "text": "where insulin is secreted"
+  },
+  {
+   "label": "F",
+   "text": "building blocks of organisms"
+  },
+  {
+   "label": "G",
+   "text": "close relatives of coral"
+  },
+  {
+   "label": "H",
+   "text": "in the vagina"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Negative feedback controls insulin secretion by the pancreas.",
+  "Islet cells are located in the pancreas."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "AtLocation(islet_cells, pancreas)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Islet cells are located in the pancreas.",
+   "atoms": [
+    "AtLocation(islet_cells, pancreas)"
+   ]
+  },
+  {
+   "text": "Therefore islet cells are located in the pancreas.",
+   "atoms": [
+    "AtLocation(islet_cells, pancreas)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore islet cells are located in the pancreas.",
+ "answer_atom": "AtLocation(islet_cells, pancreas)",
+ "raw_generation": "Negative feedback controls insulin secretion by the pancreas.\nIslet cells are located in the pancreas.\nTherefore islet cells are located in the pancreas.\n"
+}

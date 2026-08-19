@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DUZQ9U6SMNUMKRMW5A4P4Y6JJKVSE",
+ "question": "What sort of magnets are used to help compasses to point North?",
+ "gold": "permanent",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Type O"
+  },
+  {
+   "label": "B",
+   "text": "their speed"
+  },
+  {
+   "label": "C",
+   "text": "lamphreys"
+  },
+  {
+   "label": "D",
+   "text": "the Arctic"
+  },
+  {
+   "label": "E",
+   "text": "as a base"
+  },
+  {
+   "label": "F",
+   "text": "weater"
+  },
+  {
+   "label": "G",
+   "text": "permanent"
+  },
+  {
+   "label": "H",
+   "text": "marine"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "natural magnetism is used for pointing north by a compass",
+  "Natural magnets are permanent magnets that never lose their magnetism."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(natural_magnetism, pointing_north_by)"
+  ],
+  [
+   "HasProperty(natural_magnets, permanent_magnets_never)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Natural magnets are permanent magnets that never lose their magnetism.",
+   "atoms": [
+    "HasProperty(natural_magnets, permanent_magnets_never)"
+   ]
+  },
+  {
+   "text": "Natural magnets are used to help compasses to point North.",
+   "atoms": [
+    "Causes(natural_magnets_used, compasses_point_north)"
+   ]
+  },
+  {
+   "text": "Therefore natural magnets are used to help compasses to point North.",
+   "atoms": [
+    "Causes(natural_magnets_used, compasses_point_north)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore natural magnets are used to help compasses to point North.",
+ "answer_atom": "Causes(natural_magnets_used, compasses_point_north)",
+ "raw_generation": "Natural magnets are permanent magnets that never lose their magnetism.\nNatural magnets are used to help compasses to point North.\nTherefore natural magnets are used to help compasses to point North.\n"
+}

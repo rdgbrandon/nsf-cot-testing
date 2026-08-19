@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3KV0LJBBH2KZVIX03O98CYAXC7SRMG",
+ "question": "What is dialysis used to treat?",
+ "gold": "Renal failure",
+ "choices": [
+  {
+   "label": "A",
+   "text": "coliform"
+  },
+  {
+   "label": "B",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "C",
+   "text": "Dialysis"
+  },
+  {
+   "label": "D",
+   "text": "Blood loss"
+  },
+  {
+   "label": "E",
+   "text": "diphtheria"
+  },
+  {
+   "label": "F",
+   "text": "saves lives"
+  },
+  {
+   "label": "G",
+   "text": "Renal failure"
+  },
+  {
+   "label": "H",
+   "text": "Renal removal"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Kidney failure may be treated with dialysis.",
+  "Kidney, or renal, failure is an inability of the kidneys to do their job."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "IsA(failure, inability_kidneys_do)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Kidney failure is an inability of the kidneys to do their job.",
+   "atoms": [
+    "IsA(kidney_failure, inability_kidneys_do)"
+   ]
+  },
+  {
+   "text": "Therefore dialysis is used to treat kidney failure.",
+   "atoms": [
+    "UsedFor(dialysis, treat_kidney_failure)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore dialysis is used to treat kidney failure.",
+ "answer_atom": "UsedFor(dialysis, treat_kidney_failure)",
+ "raw_generation": "Kidney failure may be treated with dialysis.\nKidney failure is an inability of the kidneys to do their job.\nTherefore dialysis is used to treat kidney failure.\n"
+}

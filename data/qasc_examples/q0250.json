@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32KTQ2V7RDETRI1E979MLDA33HLM9C",
+ "question": "what has tiny hairs that trap particles?",
+ "gold": "sponges",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sponges"
+  },
+  {
+   "label": "B",
+   "text": "molecules"
+  },
+  {
+   "label": "C",
+   "text": "oaks"
+  },
+  {
+   "label": "D",
+   "text": "lizards"
+  },
+  {
+   "label": "E",
+   "text": "protozoa"
+  },
+  {
+   "label": "F",
+   "text": "snakes"
+  },
+  {
+   "label": "G",
+   "text": "cilia"
+  },
+  {
+   "label": "H",
+   "text": "clouds"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Collar cells have tiny hairs that trap the particles.",
+  "Collar cells are the work horses of the sponge."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(collar_cells, tiny_hairs_trap)"
+  ],
+  [
+   "HasProperty(collar_cells, work_horses_sponge)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Collar cells have tiny hairs that trap particles.",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  },
+  {
+   "text": "Collar cells are the work horses of the sponge.",
+   "atoms": [
+    "HasProperty(collar_cells, work_horses_sponge)"
+   ]
+  },
+  {
+   "text": "Therefore tiny hairs that trap particles are the work horses of the sponge.",
+   "atoms": [
+    "HasProperty(tiny_hairs_trap, work_horses_sponge)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore tiny hairs that trap particles are the work horses of the sponge.",
+ "answer_atom": "HasProperty(tiny_hairs_trap, work_horses_sponge)",
+ "raw_generation": "Collar cells have tiny hairs that trap particles.\nCollar cells are the work horses of the sponge.\nTherefore tiny hairs that trap particles are the work horses of the sponge.\n"
+}

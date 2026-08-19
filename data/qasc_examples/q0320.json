@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PMBY0YE272GIWPNWIF8IH5RDR4C9N",
+ "question": "What is something that adds complexity to species interactions?",
+ "gold": "mutualism",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sea anemones"
+  },
+  {
+   "label": "B",
+   "text": "vibration"
+  },
+  {
+   "label": "C",
+   "text": "animals"
+  },
+  {
+   "label": "D",
+   "text": "pigmentation"
+  },
+  {
+   "label": "E",
+   "text": "anemones"
+  },
+  {
+   "label": "F",
+   "text": "several genes"
+  },
+  {
+   "label": "G",
+   "text": "mutualism"
+  },
+  {
+   "label": "H",
+   "text": "sponges"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Symbiotic relationships are common and add to the complexity of species interactions."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasProperty(symbiotic_relationships, common)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Symbiotic relationships are common and add to the complexity of species interactions.",
+   "atoms": [
+    "HasProperty(symbiotic_relationships, common)"
+   ]
+  },
+  {
+   "text": "Therefore mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore mutualism is a symbiotic relationship in which both species benefit.",
+ "answer_atom": "IsA(mutualism, symbiotic_relationship_in)",
+ "raw_generation": "Mutualism is a symbiotic relationship in which both species benefit.\nSymbiotic relationships are common and add to the complexity of species interactions.\nTherefore mutualism is a symbiotic relationship in which both species benefit.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3D4CH1LGEASTZ85SY4BR88Q64IE9G3",
+ "question": "What are the vibrations in the ear called?",
+ "gold": "Otoacoustic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "intensity"
+  },
+  {
+   "label": "B",
+   "text": "very complex"
+  },
+  {
+   "label": "C",
+   "text": "melanin content"
+  },
+  {
+   "label": "D",
+   "text": "lamphreys"
+  },
+  {
+   "label": "E",
+   "text": "Otoacoustic"
+  },
+  {
+   "label": "F",
+   "text": "weater"
+  },
+  {
+   "label": "G",
+   "text": "Seisometers"
+  },
+  {
+   "label": "H",
+   "text": "trucks and cars"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "when sound reaches the ear , that sound can be heard",
+  "Otoacoustic emissions are sounds the ear generates."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(when_sound_reaches, heard)"
+  ],
+  [
+   "HasProperty(otoacoustic_emissions, sounds_ear_generates)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When sound reaches the ear , that sound can be heard.",
+   "atoms": [
+    "CapableOf(when_sound_reaches, heard)"
+   ]
+  },
+  {
+   "text": "Otoacoustic emissions are sounds the ear generates.",
+   "atoms": [
+    "HasProperty(otoacoustic_emissions, sounds_ear_generates)"
+   ]
+  },
+  {
+   "text": "Therefore vibrations in the ear are called otoacoustic emissions.",
+   "atoms": [
+    "HasProperty(vibrations_in_ear, called_otoacoustic_emissions)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore vibrations in the ear are called otoacoustic emissions.",
+ "answer_atom": "HasProperty(vibrations_in_ear, called_otoacoustic_emissions)",
+ "raw_generation": "When sound reaches the ear , that sound can be heard.\nOtoacoustic emissions are sounds the ear generates.\nTherefore vibrations in the ear are called otoacoustic emissions.\n"
+}

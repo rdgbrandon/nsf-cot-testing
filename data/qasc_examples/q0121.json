@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3L4D84MILZRW5GDC4MKMI2GAHLGHJG",
+ "question": "What can satellites do?",
+ "gold": "take photos from space",
+ "choices": [
+  {
+   "label": "A",
+   "text": "safe operation"
+  },
+  {
+   "label": "B",
+   "text": "raise lizards"
+  },
+  {
+   "label": "C",
+   "text": "Transporting humans"
+  },
+  {
+   "label": "D",
+   "text": "breed dogs"
+  },
+  {
+   "label": "E",
+   "text": "take photos from space"
+  },
+  {
+   "label": "F",
+   "text": "harvest asteroids"
+  },
+  {
+   "label": "G",
+   "text": "capture prey"
+  },
+  {
+   "label": "H",
+   "text": "help other species benefit"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "satellites are used to take images from space",
+  "All photos are digital images."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(satellites, take_images_from)"
+  ],
+  [
+   "HasProperty(photos, digital_images)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Satellites are used to take images from space.",
+   "atoms": [
+    "UsedFor(satellites, take_images_from)"
+   ]
+  },
+  {
+   "text": "All photos are digital images.",
+   "atoms": [
+    "HasProperty(photos, digital_images)"
+   ]
+  },
+  {
+   "text": "Therefore satellites can take digital images.",
+   "atoms": [
+    "CapableOf(satellites, take_digital_images)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore satellites can take digital images.",
+ "answer_atom": "CapableOf(satellites, take_digital_images)",
+ "raw_generation": "Satellites are used to take images from space.\nAll photos are digital images.\nTherefore satellites can take digital images.\n"
+}

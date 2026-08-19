@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3YT88D1N08XCMSCV7MVWFNFDSY13KY",
+ "question": "What can volcanic ash in the atmosphere do to natural ecosystems?",
+ "gold": "Major effects",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Create wealth"
+  },
+  {
+   "label": "B",
+   "text": "negative feedback"
+  },
+  {
+   "label": "C",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "D",
+   "text": "Major effects"
+  },
+  {
+   "label": "E",
+   "text": "erosion"
+  },
+  {
+   "label": "F",
+   "text": "No effect"
+  },
+  {
+   "label": "G",
+   "text": "Forest fire"
+  },
+  {
+   "label": "H",
+   "text": "Start engines"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Small temperature variations can have major effects on natural ecosystems."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "CapableOf(small_temperature_variations, have_major_effects)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Small temperature variations can have major effects on natural ecosystems.",
+   "atoms": [
+    "CapableOf(small_temperature_variations, have_major_effects)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere can have major effects on natural ecosystems.",
+   "atoms": [
+    "CapableOf(volcanic_ash_in, have_major_effects)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere can have major effects on natural ecosystems.",
+ "answer_atom": "CapableOf(volcanic_ash_in, have_major_effects)",
+ "raw_generation": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.\nSmall temperature variations can have major effects on natural ecosystems.\nTherefore volcanic ash in the atmosphere can have major effects on natural ecosystems.\n"
+}

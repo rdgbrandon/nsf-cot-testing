@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3VAR3R6G1P0HDG3GHVILDL4XDYWO8R",
+ "question": "What can be formed in a mountain?",
+ "gold": "boulder",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rain"
+  },
+  {
+   "label": "B",
+   "text": "solid"
+  },
+  {
+   "label": "C",
+   "text": "valleys"
+  },
+  {
+   "label": "D",
+   "text": "lowlands"
+  },
+  {
+   "label": "E",
+   "text": "pitches"
+  },
+  {
+   "label": "F",
+   "text": "backbones"
+  },
+  {
+   "label": "G",
+   "text": "boulder"
+  },
+  {
+   "label": "H",
+   "text": "as a base"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "boulders are formed by glaciers melting sometimes",
+  "Alpine glaciers form in the mountains."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(boulders, formed_by_glaciers)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Boulders are formed by glaciers melting sometimes.",
+   "atoms": [
+    "HasProperty(boulders, formed_by_glaciers)"
+   ]
+  },
+  {
+   "text": "Therefore boulders can be formed in the mountains.",
+   "atoms": [
+    "CapableOf(boulders, formed_in_mountains)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore boulders can be formed in the mountains.",
+ "answer_atom": "CapableOf(boulders, formed_in_mountains)",
+ "raw_generation": "Alpine glaciers form in the mountains.\nBoulders are formed by glaciers melting sometimes.\nTherefore boulders can be formed in the mountains.\n"
+}

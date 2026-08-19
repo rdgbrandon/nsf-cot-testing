@@ -1,0 +1,78 @@
+{
+ "dataset": "QASC",
+ "qid": "3YDTZAI2WXFVYN9DZQUXKDBKXTS14B",
+ "question": "Measuring the what of minerals requires chipping those materials?",
+ "gold": "hardness",
+ "choices": [
+  {
+   "label": "A",
+   "text": "deposits"
+  },
+  {
+   "label": "B",
+   "text": "potassium"
+  },
+  {
+   "label": "C",
+   "text": "size"
+  },
+  {
+   "label": "D",
+   "text": "weight"
+  },
+  {
+   "label": "E",
+   "text": "hardness"
+  },
+  {
+   "label": "F",
+   "text": "shape"
+  },
+  {
+   "label": "G",
+   "text": "key element"
+  },
+  {
+   "label": "H",
+   "text": "strength"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Although a diamond is the hardest substance known to man, it can be chipped or scratched."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "HasProperty(although_diamond, hardest_substance_known)",
+   "CapableOf(it, chipped)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Although a diamond is the hardest substance known to man, it can be chipped or scratched.",
+   "atoms": [
+    "HasProperty(although_diamond, hardest_substance_known)",
+    "CapableOf(it, chipped)"
+   ]
+  },
+  {
+   "text": "Therefore measuring the hardness of minerals requires chipping those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, chipping_materials)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring the hardness of minerals requires chipping those materials.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_minerals, chipping_materials)",
+ "raw_generation": "Measuring the hardness of minerals requires scratching those materials.\nAlthough a diamond is the hardest substance known to man, it can be chipped or scratched.\nTherefore measuring the hardness of minerals requires chipping those materials.\n"
+}

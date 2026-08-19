@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NC5L260MOLQSVD3P9ORNDLJ11JFO8",
+ "question": "what is easier to chew because it is moistened by saliva from the salivary glands",
+ "gold": "steak",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cows"
+  },
+  {
+   "label": "B",
+   "text": "mammals"
+  },
+  {
+   "label": "C",
+   "text": "steak"
+  },
+  {
+   "label": "D",
+   "text": "h2o"
+  },
+  {
+   "label": "E",
+   "text": "vapor"
+  },
+  {
+   "label": "F",
+   "text": "hydrogen"
+  },
+  {
+   "label": "G",
+   "text": "Honey"
+  },
+  {
+   "label": "H",
+   "text": "keratin"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+  "Favorite food is steak."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(food, easier_chew_because)"
+  ],
+  [
+   "HasProperty(favorite_food, steak)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Favorite food is steak.",
+   "atoms": [
+    "HasProperty(favorite_food, steak)"
+   ]
+  },
+  {
+   "text": "Favorite food is moistened by saliva from the salivary glands.",
+   "atoms": [
+    "HasProperty(favorite_food, moistened_by_saliva)"
+   ]
+  },
+  {
+   "text": "Therefore steak is easier to chew because it is moistened by saliva from the salivary glands.",
+   "atoms": [
+    "HasProperty(steak, easier_chew_because)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore steak is easier to chew because it is moistened by saliva from the salivary glands.",
+ "answer_atom": "HasProperty(steak, easier_chew_because)",
+ "raw_generation": "Favorite food is steak.\nFavorite food is moistened by saliva from the salivary glands.\nTherefore steak is easier to chew because it is moistened by saliva from the salivary glands.\n"
+}

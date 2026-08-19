@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34J10VATJFXDNYS95UMGFFTBWR4QIN",
+ "question": "Climate is generally described in terms of temperature and what?",
+ "gold": "humidity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "humidity"
+  },
+  {
+   "label": "B",
+   "text": "wind"
+  },
+  {
+   "label": "C",
+   "text": "warmer air"
+  },
+  {
+   "label": "D",
+   "text": "calibrated"
+  },
+  {
+   "label": "E",
+   "text": "percentages"
+  },
+  {
+   "label": "F",
+   "text": "matter"
+  },
+  {
+   "label": "G",
+   "text": "skin color"
+  },
+  {
+   "label": "H",
+   "text": "SI units"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Climate is generally described in terms of temperature and moisture.",
+  "Humidity is a measure of moisture content of air."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(climate, temperature)"
+  ],
+  [
+   "IsA(humidity, measure_moisture_content)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Climate is generally described in terms of temperature and moisture.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  },
+  {
+   "text": "Temperature is a measure of heat.",
+   "atoms": [
+    "IsA(temperature, measure_heat)"
+   ]
+  },
+  {
+   "text": "Therefore climate is generally described in terms of heat and moisture.",
+   "atoms": [
+    "Causes(climate_generally_described, and_moisture)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore climate is generally described in terms of heat and moisture.",
+ "answer_atom": "Causes(climate_generally_described, and_moisture)",
+ "raw_generation": "Climate is generally described in terms of temperature and moisture.\nTemperature is a measure of heat.\nTherefore climate is generally described in terms of heat and moisture.\n"
+}

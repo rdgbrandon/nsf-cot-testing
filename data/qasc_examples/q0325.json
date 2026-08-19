@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37ZHEEHM6WLORD5BOS6NBIAR7TK37Q",
+ "question": "What measures meters?",
+ "gold": "meter stick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tetraceratops"
+  },
+  {
+   "label": "B",
+   "text": "sunlight"
+  },
+  {
+   "label": "C",
+   "text": "graduated cylinder"
+  },
+  {
+   "label": "D",
+   "text": "animals"
+  },
+  {
+   "label": "E",
+   "text": "as a base"
+  },
+  {
+   "label": "F",
+   "text": "yard stick"
+  },
+  {
+   "label": "G",
+   "text": "meter stick"
+  },
+  {
+   "label": "H",
+   "text": "lamphreys"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "All distances are in meters , by the way."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(distances, in_meters_by)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a meter stick is used to measure distance",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "All distances are in meters , by the way.",
+   "atoms": [
+    "HasProperty(distances, in_meters_by)"
+   ]
+  },
+  {
+   "text": "Therefore a meter stick is used to measure distance.",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a meter stick is used to measure distance.",
+ "answer_atom": "UsedFor(meter_stick, measure_distance)",
+ "raw_generation": "a meter stick is used to measure distance\nAll distances are in meters , by the way.\nTherefore a meter stick is used to measure distance.\n"
+}

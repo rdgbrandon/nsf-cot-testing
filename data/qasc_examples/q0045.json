@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3L0KT67Y8EFBQEMR1GXOW3205AJYSB",
+ "question": "Where do newborns get nutrition?",
+ "gold": "breasts",
+ "choices": [
+  {
+   "label": "A",
+   "text": "water"
+  },
+  {
+   "label": "B",
+   "text": "neonatal"
+  },
+  {
+   "label": "C",
+   "text": "breasts"
+  },
+  {
+   "label": "D",
+   "text": "Pregnancy"
+  },
+  {
+   "label": "E",
+   "text": "air"
+  },
+  {
+   "label": "F",
+   "text": "Protein"
+  },
+  {
+   "label": "G",
+   "text": "solid food"
+  },
+  {
+   "label": "H",
+   "text": "intestinal"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Milk is a nutritious fluid.",
+  "Breast milk is the ideal nutrition for a newborn."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(milk, nutritious_fluid)"
+  ],
+  [
+   "HasProperty(breast_milk, ideal_nutrition_for)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Breast milk is the ideal nutrition for a newborn.",
+   "atoms": [
+    "HasProperty(breast_milk, ideal_nutrition_for)"
+   ]
+  },
+  {
+   "text": "Milk is a nutritious fluid.",
+   "atoms": [
+    "IsA(milk, nutritious_fluid)"
+   ]
+  },
+  {
+   "text": "Therefore breast milk is the ideal nutrition for a newborn.",
+   "atoms": [
+    "HasProperty(breast_milk, ideal_nutrition_for)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore breast milk is the ideal nutrition for a newborn.",
+ "answer_atom": "HasProperty(breast_milk, ideal_nutrition_for)",
+ "raw_generation": "Breast milk is the ideal nutrition for a newborn.\nMilk is a nutritious fluid.\nTherefore breast milk is the ideal nutrition for a newborn.\n"
+}

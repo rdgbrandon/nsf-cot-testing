@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3G2UL9A02DDNOWST7U4LILMBW6E67E",
+ "question": "What has been lost that created a hole over the south pole?",
+ "gold": "ozone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "calcium"
+  },
+  {
+   "label": "B",
+   "text": "gas"
+  },
+  {
+   "label": "C",
+   "text": "ozone"
+  },
+  {
+   "label": "D",
+   "text": "smoke"
+  },
+  {
+   "label": "E",
+   "text": "water"
+  },
+  {
+   "label": "F",
+   "text": "oxygen"
+  },
+  {
+   "label": "G",
+   "text": "fluid"
+  },
+  {
+   "label": "H",
+   "text": "erosion"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "An annual ozone hole over Antarctica has been observed since the 1980s."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "HasA(annual_ozone_hole, observed_since_1980s)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An annual ozone hole over Antarctica has been observed since the 1980s.",
+   "atoms": [
+    "HasA(annual_ozone_hole, observed_since_1980s)"
+   ]
+  },
+  {
+   "text": "Loss of ozone has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, created_ozone_hole)"
+   ]
+  },
+  {
+   "text": "Therefore loss of ozone has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, created_ozone_hole)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore loss of ozone has created an ozone hole over Antarctica.",
+ "answer_atom": "HasA(loss_ozone, created_ozone_hole)",
+ "raw_generation": "An annual ozone hole over Antarctica has been observed since the 1980s.\nLoss of ozone has created an ozone hole over Antarctica.\nTherefore loss of ozone has created an ozone hole over Antarctica.\n"
+}

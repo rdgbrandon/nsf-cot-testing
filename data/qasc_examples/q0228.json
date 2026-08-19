@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3B2X28YI3WEAQ8VJKBG1NN872D4B6P",
+ "question": "What is titanium?",
+ "gold": "a metal",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a metal"
+  },
+  {
+   "label": "B",
+   "text": "protection"
+  },
+  {
+   "label": "C",
+   "text": "solid"
+  },
+  {
+   "label": "D",
+   "text": "iron oxide"
+  },
+  {
+   "label": "E",
+   "text": "biological element"
+  },
+  {
+   "label": "F",
+   "text": "SI units"
+  },
+  {
+   "label": "G",
+   "text": "a non metal"
+  },
+  {
+   "label": "H",
+   "text": "cartilage"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Titanium is a lustrous white metallic element."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "IsA(titanium, lustrous_white_metallic)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Titanium is a lustrous white metallic element.",
+   "atoms": [
+    "IsA(titanium, lustrous_white_metallic)"
+   ]
+  },
+  {
+   "text": "Therefore titanium is a nonmetal element.",
+   "atoms": [
+    "IsA(titanium, nonmetal_element)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore titanium is a nonmetal element.",
+ "answer_atom": "IsA(titanium, nonmetal_element)",
+ "raw_generation": "Nonmetal elements are far fewer in number.\nTitanium is a lustrous white metallic element.\nTherefore titanium is a nonmetal element.\n"
+}

@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3ERET4BTVM8Y1U1BOVW660IZE9J9KH",
+ "question": "fat that is a what at room temperature can be kept in the cooler?",
+ "gold": "solid",
+ "choices": [
+  {
+   "label": "A",
+   "text": "melted"
+  },
+  {
+   "label": "B",
+   "text": "fat"
+  },
+  {
+   "label": "C",
+   "text": "grams"
+  },
+  {
+   "label": "D",
+   "text": "liquids"
+  },
+  {
+   "label": "E",
+   "text": "Unsafe"
+  },
+  {
+   "label": "F",
+   "text": "solid"
+  },
+  {
+   "label": "G",
+   "text": "soft"
+  },
+  {
+   "label": "H",
+   "text": "fluid"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "Eggs, butter or margarine keep in the cooler as they do in the refrigerator."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Eggs, butter or margarine keep in the cooler as they do in the refrigerator.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore butter can be kept in the cooler.",
+   "atoms": [
+    "CapableOf(butter, kept_in_cooler)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter can be kept in the cooler.",
+ "answer_atom": "CapableOf(butter, kept_in_cooler)",
+ "raw_generation": "Butter is a fat that is a solid at room temperature.\nEggs, butter or margarine keep in the cooler as they do in the refrigerator.\nTherefore butter can be kept in the cooler.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZR9AIQJUB8VRYOV37QX68SAHS704Z",
+ "question": "what can be diagnosed with a thermometer?",
+ "gold": "fever",
+ "choices": [
+  {
+   "label": "A",
+   "text": "broken bone"
+  },
+  {
+   "label": "B",
+   "text": "stoma"
+  },
+  {
+   "label": "C",
+   "text": "fever"
+  },
+  {
+   "label": "D",
+   "text": "bipolar disorder"
+  },
+  {
+   "label": "E",
+   "text": "cancer"
+  },
+  {
+   "label": "F",
+   "text": "cells"
+  },
+  {
+   "label": "G",
+   "text": "antigen"
+  },
+  {
+   "label": "H",
+   "text": "malaria"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a thermometer is used to measure temperature",
+  "Fever is measured using a thermometer."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(thermometer, measure_temperature)"
+  ],
+  [
+   "HasProperty(fever, measured_using_thermometer)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a thermometer is used to measure temperature",
+   "atoms": [
+    "UsedFor(thermometer, measure_temperature)"
+   ]
+  },
+  {
+   "text": "Fever is measured using a thermometer.",
+   "atoms": [
+    "HasProperty(fever, measured_using_thermometer)"
+   ]
+  },
+  {
+   "text": "Therefore a thermometer can be used to diagnose fever.",
+   "atoms": [
+    "CapableOf(thermometer, used_diagnose_fever)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a thermometer can be used to diagnose fever.",
+ "answer_atom": "CapableOf(thermometer, used_diagnose_fever)",
+ "raw_generation": "a thermometer is used to measure temperature\nFever is measured using a thermometer.\nTherefore a thermometer can be used to diagnose fever.\n"
+}

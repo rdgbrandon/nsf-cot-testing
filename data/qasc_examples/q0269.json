@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QECW5O0KH0E3QPMFEXHVB0TBGKT5P",
+ "question": "What were the earliest vertebrates who has relatives today?",
+ "gold": "Fish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "snails"
+  },
+  {
+   "label": "B",
+   "text": "humans"
+  },
+  {
+   "label": "C",
+   "text": "lynx"
+  },
+  {
+   "label": "D",
+   "text": "ferns"
+  },
+  {
+   "label": "E",
+   "text": "cows"
+  },
+  {
+   "label": "F",
+   "text": "Fish"
+  },
+  {
+   "label": "G",
+   "text": "Type O"
+  },
+  {
+   "label": "H",
+   "text": "cats"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Descendants of the early jawless fish are present today in the lampreys and hagfishes."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "HasProperty(descendants_early_jawless, present_today_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Descendants of the early jawless fish are present today in the lampreys and hagfishes.",
+   "atoms": [
+    "HasProperty(descendants_early_jawless, present_today_in)"
+   ]
+  },
+  {
+   "text": "Therefore ancestors of hagfish are present today in the lampreys and hagfishes.",
+   "atoms": [
+    "HasProperty(ancestors_hagfish, present_today_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore ancestors of hagfish are present today in the lampreys and hagfishes.",
+ "answer_atom": "HasProperty(ancestors_hagfish, present_today_in)",
+ "raw_generation": "Ancestors of hagfish are thought to have been the earliest vertebrates.\nDescendants of the early jawless fish are present today in the lampreys and hagfishes.\nTherefore ancestors of hagfish are present today in the lampreys and hagfishes.\n"
+}

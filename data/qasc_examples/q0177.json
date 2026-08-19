@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KB8R4ZV1E6CN1KPWOPNZELWSR5BGL",
+ "question": "What type of mercury is used to measure air pressure?",
+ "gold": "Elemental",
+ "choices": [
+  {
+   "label": "A",
+   "text": "weater"
+  },
+  {
+   "label": "B",
+   "text": "lamphreys"
+  },
+  {
+   "label": "C",
+   "text": "tubular organ"
+  },
+  {
+   "label": "D",
+   "text": "Type O"
+  },
+  {
+   "label": "E",
+   "text": "Otoacoustic"
+  },
+  {
+   "label": "F",
+   "text": "the same"
+  },
+  {
+   "label": "G",
+   "text": "Elemental"
+  },
+  {
+   "label": "H",
+   "text": "marine"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a barometer is used to measure air pressure",
+  "Uses Elemental mercury is used in thermometers, barometers, and pressure-sensing devices."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(barometer, measure_air_pressure)"
+  ],
+  [
+   "HasProperty(uses_elemental_mercury, used_in_thermometers)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a barometer is used to measure air pressure",
+   "atoms": [
+    "UsedFor(barometer, measure_air_pressure)"
+   ]
+  },
+  {
+   "text": "Uses Elemental mercury is used in thermometers, barometers, and pressure-sensing devices.",
+   "atoms": [
+    "HasProperty(uses_elemental_mercury, used_in_thermometers)"
+   ]
+  },
+  {
+   "text": "Therefore Elemental mercury is used to measure air pressure.",
+   "atoms": [
+    "UsedFor(elemental_mercury, measure_air_pressure)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore Elemental mercury is used to measure air pressure.",
+ "answer_atom": "UsedFor(elemental_mercury, measure_air_pressure)",
+ "raw_generation": "a barometer is used to measure air pressure\nUses Elemental mercury is used in thermometers, barometers, and pressure-sensing devices.\nTherefore Elemental mercury is used to measure air pressure.\n"
+}

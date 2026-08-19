@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3M23Y66PO2697UCLVX2WDCI7JJ9S63",
+ "question": "What can a circle graph be used for?",
+ "gold": "to show percents",
+ "choices": [
+  {
+   "label": "A",
+   "text": "to show cause and effect"
+  },
+  {
+   "label": "B",
+   "text": "homeostasis"
+  },
+  {
+   "label": "C",
+   "text": "safe operation"
+  },
+  {
+   "label": "D",
+   "text": "feedback"
+  },
+  {
+   "label": "E",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "F",
+   "text": "safe driving"
+  },
+  {
+   "label": "G",
+   "text": "to show patterns"
+  },
+  {
+   "label": "H",
+   "text": "to show percents"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Display screen shows it all."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display percents.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display percents.",
+ "answer_atom": "CapableOf(circle_graph, used_display_percents)",
+ "raw_generation": "a circle graph can be used to display percents\nDisplay screen shows it all.\nTherefore a circle graph can be used to display percents.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32XVDSJFPZWIRYGFOYU7BQ2PYFAM2S",
+ "question": "Cars and trucks are used for what?",
+ "gold": "travel",
+ "choices": [
+  {
+   "label": "A",
+   "text": "travel"
+  },
+  {
+   "label": "B",
+   "text": "chassis"
+  },
+  {
+   "label": "C",
+   "text": "running"
+  },
+  {
+   "label": "D",
+   "text": "SUV"
+  },
+  {
+   "label": "E",
+   "text": "danger"
+  },
+  {
+   "label": "F",
+   "text": "damaging"
+  },
+  {
+   "label": "G",
+   "text": "Navigate"
+  },
+  {
+   "label": "H",
+   "text": "safety"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a vehicle is used for travel",
+  "Cars are vehicles and trucks are vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, travel)"
+  ],
+  [
+   "HasProperty(cars, vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Cars and trucks are used for travel.",
+   "atoms": [
+    "UsedFor(cars, travel)"
+   ]
+  },
+  {
+   "text": "Cars and trucks are vehicles.",
+   "atoms": [
+    "HasProperty(cars, vehicles)"
+   ]
+  },
+  {
+   "text": "Therefore cars and trucks are used for travel.",
+   "atoms": [
+    "UsedFor(cars, travel)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cars and trucks are used for travel.",
+ "answer_atom": "UsedFor(cars, travel)",
+ "raw_generation": "Cars and trucks are used for travel.\nCars and trucks are vehicles.\nTherefore cars and trucks are used for travel.\n"
+}

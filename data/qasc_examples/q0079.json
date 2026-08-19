@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3L4PIM1GQTFZPZMEMRXJ6TX4HY6YR7",
+ "question": "What have explorers traditionally used to orient themselves?",
+ "gold": "stars",
+ "choices": [
+  {
+   "label": "A",
+   "text": "clocks"
+  },
+  {
+   "label": "B",
+   "text": "sponges"
+  },
+  {
+   "label": "C",
+   "text": "hairs"
+  },
+  {
+   "label": "D",
+   "text": "waves"
+  },
+  {
+   "label": "E",
+   "text": "vehicle"
+  },
+  {
+   "label": "F",
+   "text": "osculum"
+  },
+  {
+   "label": "G",
+   "text": "harpoons"
+  },
+  {
+   "label": "H",
+   "text": "stars"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "Explorers have used the North Star for navigational purposes for centuries."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "HasA(explorers, used_north_star)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Explorers have used the North Star for navigational purposes for centuries.",
+   "atoms": [
+    "HasA(explorers, used_north_star)"
+   ]
+  },
+  {
+   "text": "Knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  },
+  {
+   "text": "Therefore explorers have traditionally used the North Star to orient themselves.",
+   "atoms": [
+    "HasA(explorers, traditionally_used_north)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore explorers have traditionally used the North Star to orient themselves.",
+ "answer_atom": "HasA(explorers, traditionally_used_north)",
+ "raw_generation": "Explorers have used the North Star for navigational purposes for centuries.\nKnowledge of the stars can be used to navigate.\nTherefore explorers have traditionally used the North Star to orient themselves.\n"
+}

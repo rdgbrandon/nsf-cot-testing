@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z9WI9EOZZNRG0JUM7KYJHGNUE0KH8",
+ "question": "What can be used for transportation?",
+ "gold": "trailers and boats",
+ "choices": [
+  {
+   "label": "A",
+   "text": "trailers and boats"
+  },
+  {
+   "label": "B",
+   "text": "hitches"
+  },
+  {
+   "label": "C",
+   "text": "couches"
+  },
+  {
+   "label": "D",
+   "text": "trees and flowers"
+  },
+  {
+   "label": "E",
+   "text": "chemical messengers"
+  },
+  {
+   "label": "F",
+   "text": "potassium"
+  },
+  {
+   "label": "G",
+   "text": "cats"
+  },
+  {
+   "label": "H",
+   "text": "air masses"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a vehicle is used for transportation",
+  "Trailers and boats are counted as a private vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, transportation)"
+  ],
+  [
+   "HasProperty(trailers, counted_as_private)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a vehicle is used for transportation",
+   "atoms": [
+    "UsedFor(vehicle, transportation)"
+   ]
+  },
+  {
+   "text": "Trailers and boats are counted as a private vehicles.",
+   "atoms": [
+    "HasProperty(trailers, counted_as_private)"
+   ]
+  },
+  {
+   "text": "Therefore a vehicle can be used for transportation.",
+   "atoms": [
+    "CapableOf(vehicle, used_for_transportation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a vehicle can be used for transportation.",
+ "answer_atom": "CapableOf(vehicle, used_for_transportation)",
+ "raw_generation": "a vehicle is used for transportation\nTrailers and boats are counted as a private vehicles.\nTherefore a vehicle can be used for transportation.\n"
+}

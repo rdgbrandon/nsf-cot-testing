@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3UN61F00HWO1NBCUBPSMVWZBM96R5K",
+ "question": "what uses propulsion for flying?",
+ "gold": "Apollo 13",
+ "choices": [
+  {
+   "label": "A",
+   "text": "mammals"
+  },
+  {
+   "label": "B",
+   "text": "kites"
+  },
+  {
+   "label": "C",
+   "text": "jellyfish"
+  },
+  {
+   "label": "D",
+   "text": "vertebrates"
+  },
+  {
+   "label": "E",
+   "text": "angiosperm"
+  },
+  {
+   "label": "F",
+   "text": "Apollo 13"
+  },
+  {
+   "label": "G",
+   "text": "chickens"
+  },
+  {
+   "label": "H",
+   "text": "cars"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "propulsion is used for flying by a spacecraft",
+  "Apollo 13 spacecraft is launched."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(propulsion, flying_by_spacecraft)"
+  ],
+  [
+   "HasProperty(apollo_13_spacecraft, launched)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Propulsion is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(propulsion, flying_by_spacecraft)"
+   ]
+  },
+  {
+   "text": "Apollo 13 spacecraft is launched.",
+   "atoms": [
+    "HasProperty(apollo_13_spacecraft, launched)"
+   ]
+  },
+  {
+   "text": "Therefore propulsion is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(propulsion, flying_by_spacecraft)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore propulsion is used for flying by a spacecraft.",
+ "answer_atom": "UsedFor(propulsion, flying_by_spacecraft)",
+ "raw_generation": "Propulsion is used for flying by a spacecraft.\nApollo 13 spacecraft is launched.\nTherefore propulsion is used for flying by a spacecraft.\n"
+}

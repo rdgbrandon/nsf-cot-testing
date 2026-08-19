@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3IAS3U3I0FFM87CIX94YXARVL9J2BH",
+ "question": "organisms that can cause infection do what?",
+ "gold": "make humans sick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "bandage open sores"
+  },
+  {
+   "label": "B",
+   "text": "keep flesh clean"
+  },
+  {
+   "label": "C",
+   "text": "Inject venom"
+  },
+  {
+   "label": "D",
+   "text": "change an ecosystem"
+  },
+  {
+   "label": "E",
+   "text": "antibodies"
+  },
+  {
+   "label": "F",
+   "text": "make humans better"
+  },
+  {
+   "label": "G",
+   "text": "make humans sick"
+  },
+  {
+   "label": "H",
+   "text": "occurs over a wide range"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Protozoa make humans sick when they become human parasites.",
+  "Bacteria, viruses, fungi, or protozoa are organisms that can cause infection in the lung."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "Causes(bacteria_viruses_fungi, infection_in_lung)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Protozoa make humans sick when they become human parasites.",
+   "atoms": []
+  },
+  {
+   "text": "Protozoa are organisms that can cause infection in the lung.",
+   "atoms": [
+    "Causes(protozoa_organisms_can, infection_in_lung)"
+   ]
+  },
+  {
+   "text": "Therefore protozoa cause infection in the lung.",
+   "atoms": [
+    "Causes(protozoa, infection_in_lung)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore protozoa cause infection in the lung.",
+ "answer_atom": "Causes(protozoa, infection_in_lung)",
+ "raw_generation": "Protozoa make humans sick when they become human parasites.\nProtozoa are organisms that can cause infection in the lung.\nTherefore protozoa cause infection in the lung.\n"
+}

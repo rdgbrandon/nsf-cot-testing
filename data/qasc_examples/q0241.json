@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3AMW0RGHOD1K1N2L2XKJKIZICYMPNS",
+ "question": "What can knowledge of the stars be used for?",
+ "gold": "travel",
+ "choices": [
+  {
+   "label": "A",
+   "text": "travel"
+  },
+  {
+   "label": "B",
+   "text": "art"
+  },
+  {
+   "label": "C",
+   "text": "as a base"
+  },
+  {
+   "label": "D",
+   "text": "safety"
+  },
+  {
+   "label": "E",
+   "text": "story telling"
+  },
+  {
+   "label": "F",
+   "text": "light source"
+  },
+  {
+   "label": "G",
+   "text": "vision"
+  },
+  {
+   "label": "H",
+   "text": "life"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "Navigation is a key element of space travel."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "IsA(navigation, key_element_space)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  },
+  {
+   "text": "Navigation is a key element of space travel.",
+   "atoms": [
+    "IsA(navigation, key_element_space)"
+   ]
+  },
+  {
+   "text": "Therefore knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore knowledge of the stars can be used to navigate.",
+ "answer_atom": "CapableOf(knowledge_stars, used_navigate)",
+ "raw_generation": "Knowledge of the stars can be used to navigate.\nNavigation is a key element of space travel.\nTherefore knowledge of the stars can be used to navigate.\n"
+}

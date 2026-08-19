@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3PMBY0YE272GIWPNWIF8IH5RC8OC94",
+ "question": "Cast-iron and steel surfaces are susceptible to becoming what on the surface?",
+ "gold": "orange",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hardness"
+  },
+  {
+   "label": "B",
+   "text": "solid"
+  },
+  {
+   "label": "C",
+   "text": "irritants"
+  },
+  {
+   "label": "D",
+   "text": "acids"
+  },
+  {
+   "label": "E",
+   "text": "orange"
+  },
+  {
+   "label": "F",
+   "text": "heat"
+  },
+  {
+   "label": "G",
+   "text": "Unsafe"
+  },
+  {
+   "label": "H",
+   "text": "damaging"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "when a metal rusts , that metal becomes orange on the surface",
+  "Cast-iron and steel surfaces are susceptible to corrosion in the form of rust."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(cast-iron, susceptible_corrosion_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Cast-iron and steel surfaces are susceptible to becoming rust.",
+   "atoms": [
+    "HasProperty(cast-iron, susceptible_becoming_rust)"
+   ]
+  },
+  {
+   "text": "Therefore cast-iron and steel surfaces are susceptible to becoming rust.",
+   "atoms": [
+    "HasProperty(cast-iron, susceptible_becoming_rust)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cast-iron and steel surfaces are susceptible to becoming rust.",
+ "answer_atom": "HasProperty(cast-iron, susceptible_becoming_rust)",
+ "raw_generation": "Cast-iron and steel surfaces are susceptible to becoming rust.\nCast-iron and steel surfaces are susceptible to becoming rust.\nTherefore cast-iron and steel surfaces are susceptible to becoming rust.\n"
+}

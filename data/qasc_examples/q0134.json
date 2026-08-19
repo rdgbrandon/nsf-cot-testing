@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JMSRU9HQITTC1M4VAQZ0NURI33VER",
+ "question": "seconds can be used to measure",
+ "gold": "Speed",
+ "choices": [
+  {
+   "label": "A",
+   "text": "shaking"
+  },
+  {
+   "label": "B",
+   "text": "Seconds"
+  },
+  {
+   "label": "C",
+   "text": "Speed"
+  },
+  {
+   "label": "D",
+   "text": "matter"
+  },
+  {
+   "label": "E",
+   "text": "wind"
+  },
+  {
+   "label": "F",
+   "text": "rain"
+  },
+  {
+   "label": "G",
+   "text": "fields"
+  },
+  {
+   "label": "H",
+   "text": "Pupils"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "seconds are used to measure time",
+  "Speed is measured by the distance covered divided by the elapsed time."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seconds, measure_time)"
+  ],
+  [
+   "HasProperty(speed, measured_by_distance)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "seconds can be used to measure time",
+   "atoms": [
+    "CapableOf(seconds, used_measure_time)"
+   ]
+  },
+  {
+   "text": "Speed is measured by the distance covered divided by the elapsed time.",
+   "atoms": [
+    "HasProperty(speed, measured_by_distance)"
+   ]
+  },
+  {
+   "text": "Therefore speed is measured by the distance covered divided by the elapsed time.",
+   "atoms": [
+    "HasProperty(speed, measured_by_distance)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore speed is measured by the distance covered divided by the elapsed time.",
+ "answer_atom": "HasProperty(speed, measured_by_distance)",
+ "raw_generation": "seconds can be used to measure time\nSpeed is measured by the distance covered divided by the elapsed time.\nTherefore speed is measured by the distance covered divided by the elapsed time.\n"
+}

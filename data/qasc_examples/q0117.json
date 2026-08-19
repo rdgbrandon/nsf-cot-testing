@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3LYA37P8IQMHPNG8MFA2X6DP4P8BKD",
+ "question": "Where are enzymes located?",
+ "gold": "in the small intestine",
+ "choices": [
+  {
+   "label": "A",
+   "text": "in the small intestine"
+  },
+  {
+   "label": "B",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "C",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "D",
+   "text": "tissue made of chondrocytes"
+  },
+  {
+   "label": "E",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "F",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "G",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "H",
+   "text": "To survive in their environment"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Chemical digestion occurs mainly in the small intestine.",
+  "Enzymes are chemicals involved in digestion."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(enzymes, chemicals_involved_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Enzymes are chemicals involved in digestion.",
+   "atoms": [
+    "HasProperty(enzymes, chemicals_involved_in)"
+   ]
+  },
+  {
+   "text": "Chemical digestion occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore enzymes are located in the small intestine.",
+   "atoms": [
+    "AtLocation(enzymes, small_intestine)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore enzymes are located in the small intestine.",
+ "answer_atom": "AtLocation(enzymes, small_intestine)",
+ "raw_generation": "Enzymes are chemicals involved in digestion.\nChemical digestion occurs mainly in the small intestine.\nTherefore enzymes are located in the small intestine.\n"
+}

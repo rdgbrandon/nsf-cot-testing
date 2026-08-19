@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3M68NM076H6X6FC8G82RN2DBJJFR6T",
+ "question": "What leads to population growth?",
+ "gold": "Pregnancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens"
+  },
+  {
+   "label": "B",
+   "text": "infertility"
+  },
+  {
+   "label": "C",
+   "text": "pigmentation"
+  },
+  {
+   "label": "D",
+   "text": "isolation"
+  },
+  {
+   "label": "E",
+   "text": "antibodies"
+  },
+  {
+   "label": "F",
+   "text": "miscarriage"
+  },
+  {
+   "label": "G",
+   "text": "several genes"
+  },
+  {
+   "label": "H",
+   "text": "Pregnancy"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+  "Births are the main component of population growth."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(pregnancy, carrying_one)"
+  ],
+  [
+   "HasProperty(births, main_component_population)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+   "atoms": [
+    "HasProperty(pregnancy, carrying_one)"
+   ]
+  },
+  {
+   "text": "Births are the main component of population growth.",
+   "atoms": [
+    "HasProperty(births, main_component_population)"
+   ]
+  },
+  {
+   "text": "Therefore pregnancy is the main component of population growth.",
+   "atoms": [
+    "HasProperty(pregnancy, main_component_population)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore pregnancy is the main component of population growth.",
+ "answer_atom": "HasProperty(pregnancy, main_component_population)",
+ "raw_generation": "Pregnancy is the carrying of one or more offspring from fertilization until birth.\nBirths are the main component of population growth.\nTherefore pregnancy is the main component of population growth.\n"
+}

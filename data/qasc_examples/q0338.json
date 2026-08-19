@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DPNQGW4LLEQ59AA5W6EF921RHV46B",
+ "question": "How many sperm are deposited during sexual intercourse?",
+ "gold": "millions",
+ "choices": [
+  {
+   "label": "A",
+   "text": "millions"
+  },
+  {
+   "label": "B",
+   "text": "percents"
+  },
+  {
+   "label": "C",
+   "text": "hundreds"
+  },
+  {
+   "label": "D",
+   "text": "several"
+  },
+  {
+   "label": "E",
+   "text": "percentages"
+  },
+  {
+   "label": "F",
+   "text": "thousands"
+  },
+  {
+   "label": "G",
+   "text": "dozens"
+  },
+  {
+   "label": "H",
+   "text": "eight"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "During intercourse several hundred million sperm are released inside the vagina."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(during_intercourse_several, released_inside_vagina)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "During intercourse several hundred million sperm are released inside the vagina.",
+   "atoms": [
+    "HasProperty(during_intercourse_several, released_inside_vagina)"
+   ]
+  },
+  {
+   "text": "Therefore several hundred million sperm are deposited during sexual intercourse.",
+   "atoms": [
+    "HasProperty(several_hundred_million, deposited_during_sexual)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore several hundred million sperm are deposited during sexual intercourse.",
+ "answer_atom": "HasProperty(several_hundred_million, deposited_during_sexual)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nDuring intercourse several hundred million sperm are released inside the vagina.\nTherefore several hundred million sperm are deposited during sexual intercourse.\n"
+}

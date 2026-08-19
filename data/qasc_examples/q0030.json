@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TU5ZICBRD0KYSGWW8AP2QZXU648QP",
+ "question": "What is the most diverse and abundant life form on the Earth?",
+ "gold": "bacteria",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sponges"
+  },
+  {
+   "label": "B",
+   "text": "jellyfish"
+  },
+  {
+   "label": "C",
+   "text": "bacteria"
+  },
+  {
+   "label": "D",
+   "text": "sea anemones"
+  },
+  {
+   "label": "E",
+   "text": "hydrogen"
+  },
+  {
+   "label": "F",
+   "text": "paramecium"
+  },
+  {
+   "label": "G",
+   "text": "trees"
+  },
+  {
+   "label": "H",
+   "text": "water"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Bacteria are the most diverse and abundant group of organisms on Earth.",
+  "An organization is a life form."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bacteria, most_diverse)"
+  ],
+  [
+   "IsA(organization, life_form)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An organization is a life form.",
+   "atoms": [
+    "IsA(organization, life_form)"
+   ]
+  },
+  {
+   "text": "Bacteria are the most diverse and abundant life form on Earth.",
+   "atoms": [
+    "HasProperty(bacteria, most_diverse)"
+   ]
+  },
+  {
+   "text": "Therefore bacteria are the most diverse and abundant life form on Earth.",
+   "atoms": [
+    "HasProperty(bacteria, most_diverse)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bacteria are the most diverse and abundant life form on Earth.",
+ "answer_atom": "HasProperty(bacteria, most_diverse)",
+ "raw_generation": "An organization is a life form.\nBacteria are the most diverse and abundant life form on Earth.\nTherefore bacteria are the most diverse and abundant life form on Earth.\n"
+}

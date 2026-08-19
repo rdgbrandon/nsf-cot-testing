@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3DY46V3X3PHCIOEWEIFJSVUFV8W55Y",
+ "question": "What is needed for humans to grow and live?",
+ "gold": "Small intestine",
+ "choices": [
+  {
+   "label": "A",
+   "text": "amount of heat"
+  },
+  {
+   "label": "B",
+   "text": "recreation"
+  },
+  {
+   "label": "C",
+   "text": "antibodies"
+  },
+  {
+   "label": "D",
+   "text": "destruction"
+  },
+  {
+   "label": "E",
+   "text": "melanin amount"
+  },
+  {
+   "label": "F",
+   "text": "grapes"
+  },
+  {
+   "label": "G",
+   "text": "melanin content"
+  },
+  {
+   "label": "H",
+   "text": "Small intestine"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Absorption of nutrients occurs mainly in the small intestine.",
+  "Nutrients are elements needed for growth in all living plants and animals."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(nutrients, elements_needed_for)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nutrients are elements needed for growth in all living plants and animals.",
+   "atoms": [
+    "HasProperty(nutrients, elements_needed_for)"
+   ]
+  },
+  {
+   "text": "Therefore nutrients are needed for humans to grow and live.",
+   "atoms": [
+    "HasProperty(nutrients, needed_for_humans)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore nutrients are needed for humans to grow and live.",
+ "answer_atom": "HasProperty(nutrients, needed_for_humans)",
+ "raw_generation": "Nutrients are elements needed for growth in all living plants and animals.\nTherefore nutrients are needed for humans to grow and live.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "34Q075JO1XCEZZRCGP7V8AL721O10X",
+ "question": "growth is faster during infancy than what?",
+ "gold": "adolescence",
+ "choices": [
+  {
+   "label": "A",
+   "text": "adolescence"
+  },
+  {
+   "label": "B",
+   "text": "flagella"
+  },
+  {
+   "label": "C",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "D",
+   "text": "eukaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "offspring"
+  },
+  {
+   "label": "F",
+   "text": "meters"
+  },
+  {
+   "label": "G",
+   "text": "angiosperm"
+  },
+  {
+   "label": "H",
+   "text": "mass"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Growth is faster during infancy than it is during puberty.",
+  "For many, adolescence is synonymous with puberty."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(growth, faster_during_infancy)"
+  ],
+  [
+   "HasProperty(adolescence, synonymous_with_puberty)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Growth is faster during infancy than it is during puberty.",
+   "atoms": [
+    "HasProperty(growth, faster_during_infancy)"
+   ]
+  },
+  {
+   "text": "Therefore growth is faster during infancy than it is during puberty.",
+   "atoms": [
+    "HasProperty(growth, faster_during_infancy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore growth is faster during infancy than it is during puberty.",
+ "answer_atom": "HasProperty(growth, faster_during_infancy)",
+ "raw_generation": "Growth is faster during infancy than it is during puberty.\nTherefore growth is faster during infancy than it is during puberty.\n"
+}

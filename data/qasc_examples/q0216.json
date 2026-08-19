@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NAPMVF0ZWEZ6V9SKSSIS85Z5UR27J",
+ "question": "What can result in the formation of high mountains with well-rounded peaks?",
+ "gold": "earthquakes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "air pollution"
+  },
+  {
+   "label": "B",
+   "text": "heating"
+  },
+  {
+   "label": "C",
+   "text": "hurricanes"
+  },
+  {
+   "label": "D",
+   "text": "changes in size"
+  },
+  {
+   "label": "E",
+   "text": "permeable walls"
+  },
+  {
+   "label": "F",
+   "text": "tsunamis"
+  },
+  {
+   "label": "G",
+   "text": "earthquakes"
+  },
+  {
+   "label": "H",
+   "text": "thunder"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "high mountains with well-rounded peaks can be formed by collision of crustal plates",
+  "When plates collide, the earthquake is the result from the collision."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(high_mountains_with, formed_by_collision)"
+  ],
+  [
+   "Causes(collision, when_plates_collide)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When plates collide, the earthquake is the result from the collision.",
+   "atoms": [
+    "Causes(collision, when_plates_collide)"
+   ]
+  },
+  {
+   "text": "High mountains with well-rounded peaks can be formed by collision of crustal plates.",
+   "atoms": [
+    "CapableOf(high_mountains_with, formed_by_collision)"
+   ]
+  },
+  {
+   "text": "Therefore the earthquake is the result from the collision.",
+   "atoms": [
+    "Causes(collision, earthquake)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the earthquake is the result from the collision.",
+ "answer_atom": "Causes(collision, earthquake)",
+ "raw_generation": "When plates collide, the earthquake is the result from the collision.\nHigh mountains with well-rounded peaks can be formed by collision of crustal plates.\nTherefore the earthquake is the result from the collision.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3L6L49WXW0WUM5AW0DW9N3O18N254T",
+ "question": "what are sharks?",
+ "gold": "vertebrates",
+ "choices": [
+  {
+   "label": "A",
+   "text": "vertebrates"
+  },
+  {
+   "label": "B",
+   "text": "bears"
+  },
+  {
+   "label": "C",
+   "text": "cold blooded"
+  },
+  {
+   "label": "D",
+   "text": "reptile"
+  },
+  {
+   "label": "E",
+   "text": "whales"
+  },
+  {
+   "label": "F",
+   "text": "their young"
+  },
+  {
+   "label": "G",
+   "text": "coelenterates"
+  },
+  {
+   "label": "H",
+   "text": "saves lives"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Hagfish and sharks are both isosmotic with their saline environments."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "HasProperty(hagfish, both_isosmotic_with)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hagfish and sharks are both isosmotic with their saline environments.",
+   "atoms": [
+    "HasProperty(hagfish, both_isosmotic_with)"
+   ]
+  },
+  {
+   "text": "Hagfish and sharks are both vertebrates.",
+   "atoms": [
+    "HasProperty(hagfish, both_vertebrates)"
+   ]
+  },
+  {
+   "text": "Therefore hagfish and sharks are both vertebrates.",
+   "atoms": [
+    "HasProperty(hagfish, both_vertebrates)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hagfish and sharks are both vertebrates.",
+ "answer_atom": "HasProperty(hagfish, both_vertebrates)",
+ "raw_generation": "Hagfish and sharks are both isosmotic with their saline environments.\nHagfish and sharks are both vertebrates.\nTherefore hagfish and sharks are both vertebrates.\n"
+}

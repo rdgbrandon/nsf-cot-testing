@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3TUI152ZZBM2NSWBXN1ANGCPCV0Q1B",
+ "question": "What can be heard when it reaches our ears?",
+ "gold": "vibrations",
+ "choices": [
+  {
+   "label": "A",
+   "text": "feedback"
+  },
+  {
+   "label": "B",
+   "text": "vibrations"
+  },
+  {
+   "label": "C",
+   "text": "very complex"
+  },
+  {
+   "label": "D",
+   "text": "animals"
+  },
+  {
+   "label": "E",
+   "text": "amount of heat"
+  },
+  {
+   "label": "F",
+   "text": "movement"
+  },
+  {
+   "label": "G",
+   "text": "air pollution"
+  },
+  {
+   "label": "H",
+   "text": "Pacific"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "when sound reaches the ear , that sound can be heard",
+  "When the vibrations reach our ears, they are changed into sounds."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(when_sound_reaches, heard)"
+  ],
+  [
+   "HasProperty(they, changed_into_sounds)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When the vibrations reach our ears, they are changed into sounds.",
+   "atoms": [
+    "HasProperty(they, changed_into_sounds)"
+   ]
+  },
+  {
+   "text": "Therefore when the vibrations reach our ears, they can be heard.",
+   "atoms": [
+    "CapableOf(they, heard)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore when the vibrations reach our ears, they can be heard.",
+ "answer_atom": "CapableOf(they, heard)",
+ "raw_generation": "When the vibrations reach our ears, they are changed into sounds.\nTherefore when the vibrations reach our ears, they can be heard.\n"
+}

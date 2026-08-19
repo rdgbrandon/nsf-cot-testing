@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3WSELTNVR31B9W13AAOY3MGFGWCTA3",
+ "question": "what does a sick child need?",
+ "gold": "food",
+ "choices": [
+  {
+   "label": "A",
+   "text": "homes"
+  },
+  {
+   "label": "B",
+   "text": "bacteria"
+  },
+  {
+   "label": "C",
+   "text": "magma"
+  },
+  {
+   "label": "D",
+   "text": "people"
+  },
+  {
+   "label": "E",
+   "text": "soil"
+  },
+  {
+   "label": "F",
+   "text": "liver"
+  },
+  {
+   "label": "G",
+   "text": "light"
+  },
+  {
+   "label": "H",
+   "text": "food"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "medicine is used for curing people when they are sick",
+  "When a child is hungry or sick, food and medicine are needed."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(medicine, curing_people_when)"
+  ],
+  [
+   "HasProperty(when_child, hungry)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When a child is sick, food and medicine are needed.",
+   "atoms": [
+    "HasProperty(when_child, sick_food)"
+   ]
+  },
+  {
+   "text": "Therefore a sick child needs food and medicine.",
+   "atoms": [
+    "HasPrerequisite(sick_child, food)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a sick child needs food and medicine.",
+ "answer_atom": "HasPrerequisite(sick_child, food)",
+ "raw_generation": "When a child is sick, food and medicine are needed.\nTherefore a sick child needs food and medicine.\n"
+}

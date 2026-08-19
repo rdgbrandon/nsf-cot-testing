@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3QEMNNSB2XYM9578HHCZORW334S7DC",
+ "question": "What do oxpecker birds do?",
+ "gold": "help other species benefit",
+ "choices": [
+  {
+   "label": "A",
+   "text": "To survive in their environment"
+  },
+  {
+   "label": "B",
+   "text": "help other species benefit"
+  },
+  {
+   "label": "C",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "D",
+   "text": "animals with backbone"
+  },
+  {
+   "label": "E",
+   "text": "transportation"
+  },
+  {
+   "label": "F",
+   "text": "measure of motion"
+  },
+  {
+   "label": "G",
+   "text": "communication"
+  },
+  {
+   "label": "H",
+   "text": "change an ecosystem"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Males have individual territories Has mutually beneficial symbiotic relationship with oxpecker bird."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasA(males, individual_territories_has)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Males have individual territories.",
+   "atoms": [
+    "HasA(males, individual_territories)"
+   ]
+  },
+  {
+   "text": "Oxpecker birds have a mutually beneficial symbiotic relationship with males.",
+   "atoms": [
+    "HasA(oxpecker_birds, mutually_beneficial_symbiotic)"
+   ]
+  }
+ ],
+ "answer_text": "Oxpecker birds have a mutually beneficial symbiotic relationship with males.",
+ "answer_atom": "HasA(oxpecker_birds, mutually_beneficial_symbiotic)",
+ "raw_generation": "Males have individual territories.\nOxpecker birds have a mutually beneficial symbiotic relationship with males.\nOxpecker birds benefit from the territory of males.\n"
+}

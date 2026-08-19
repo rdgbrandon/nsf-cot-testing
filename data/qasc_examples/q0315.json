@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QFUFYSY9YEMO23L6P9I9FFEK3OF4P",
+ "question": "What do choanocytes have to trap the particles?",
+ "gold": "tiny hairs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "several genes"
+  },
+  {
+   "label": "B",
+   "text": "a large mouth"
+  },
+  {
+   "label": "C",
+   "text": "a hosta"
+  },
+  {
+   "label": "D",
+   "text": "a set of teeth"
+  },
+  {
+   "label": "E",
+   "text": "antibodies"
+  },
+  {
+   "label": "F",
+   "text": "melanin content"
+  },
+  {
+   "label": "G",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "H",
+   "text": "Protein"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Collar cells have tiny hairs that trap the particles.",
+  "Collar cells or choanocytes are the work horses."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(collar_cells, tiny_hairs_trap)"
+  ],
+  [
+   "HasProperty(collar_cells, work_horses)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Choanocytes have tiny hairs that trap the particles.",
+   "atoms": [
+    "HasA(choanocytes, tiny_hairs_trap)"
+   ]
+  },
+  {
+   "text": "Choanocytes are the work horses.",
+   "atoms": [
+    "HasProperty(choanocytes, work_horses)"
+   ]
+  },
+  {
+   "text": "Choanocytes trap the particles because they have tiny hairs.",
+   "atoms": [
+    "HasA(choanocytes_trap_particles, tiny_hairs)"
+   ]
+  }
+ ],
+ "answer_text": "Choanocytes trap the particles because they have tiny hairs.",
+ "answer_atom": "HasA(choanocytes_trap_particles, tiny_hairs)",
+ "raw_generation": "Choanocytes have tiny hairs that trap the particles.\nChoanocytes are the work horses.\nChoanocytes trap the particles because they have tiny hairs.\n"
+}

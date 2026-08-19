@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3URFVVM165HRAHO0M7U7PBTQZX1UZ2",
+ "question": "What unit of measurement is moisture measured in?",
+ "gold": "inches",
+ "choices": [
+  {
+   "label": "A",
+   "text": "barometer"
+  },
+  {
+   "label": "B",
+   "text": "water"
+  },
+  {
+   "label": "C",
+   "text": "liquids"
+  },
+  {
+   "label": "D",
+   "text": "inches"
+  },
+  {
+   "label": "E",
+   "text": "Honey"
+  },
+  {
+   "label": "F",
+   "text": "measures"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "osculum"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Precipitation increases moisture.",
+  "All precipitation amounts are in inches."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(precipitation, moisture)"
+  ],
+  [
+   "HasProperty(precipitation_amounts, in_inches)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All precipitation amounts are in inches.",
+   "atoms": [
+    "HasProperty(precipitation_amounts, in_inches)"
+   ]
+  },
+  {
+   "text": "Therefore precipitation amounts are in inches.",
+   "atoms": [
+    "HasProperty(precipitation_amounts, in_inches)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore precipitation amounts are in inches.",
+ "answer_atom": "HasProperty(precipitation_amounts, in_inches)",
+ "raw_generation": "Precipitation increases moisture.\nAll precipitation amounts are in inches.\nTherefore precipitation amounts are in inches.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3LO69W1SU3CO0A61N1EHDHH17KIGLD",
+ "question": "What are faster during infancy than during puberty?",
+ "gold": "changes in size",
+ "choices": [
+  {
+   "label": "A",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "B",
+   "text": "several genes"
+  },
+  {
+   "label": "C",
+   "text": "changes in size"
+  },
+  {
+   "label": "D",
+   "text": "changes in speed"
+  },
+  {
+   "label": "E",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "F",
+   "text": "changes in eating"
+  },
+  {
+   "label": "G",
+   "text": "changes in color"
+  },
+  {
+   "label": "H",
+   "text": "thermal expansion"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Growth is faster during infancy than it is during puberty.",
+  "Physiological stresses can relate to changes in growth size, for example."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(growth, faster_during_infancy)"
+  ],
+  [
+   "Causes(physiological_stresses_can, in_growth_size)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Physiological stresses can relate to changes in growth size.",
+   "atoms": [
+    "Causes(physiological_stresses_can, in_growth_size)"
+   ]
+  },
+  {
+   "text": "Therefore physiological stresses can relate to changes in growth size.",
+   "atoms": [
+    "Causes(physiological_stresses_can, in_growth_size)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore physiological stresses can relate to changes in growth size.",
+ "answer_atom": "Causes(physiological_stresses_can, in_growth_size)",
+ "raw_generation": "Physiological stresses can relate to changes in growth size.\nPhysiological stresses can relate to changes in growth size.\nTherefore physiological stresses can relate to changes in growth size.\n"
+}

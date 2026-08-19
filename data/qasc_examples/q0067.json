@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "39ASUFLU6X6LGQRZVPRHO8RC4NVEXL",
+ "question": "Sponges are asymmetrical and have what?",
+ "gold": "collar cells",
+ "choices": [
+  {
+   "label": "A",
+   "text": "well-rounded peaks"
+  },
+  {
+   "label": "B",
+   "text": "tissue"
+  },
+  {
+   "label": "C",
+   "text": "melanin content"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "several"
+  },
+  {
+   "label": "F",
+   "text": "coelenterates"
+  },
+  {
+   "label": "G",
+   "text": "moving plates"
+  },
+  {
+   "label": "H",
+   "text": "collar cells"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Sponges have specialized cells called collar cells.",
+  "Sponges are asymetrical and have many special types of cells."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(sponges, specialized_cells_called)"
+  ],
+  [
+   "HasA(sponges_asymetrical_and, special_types_cells)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges are asymmetrical and have many special types of cells.",
+   "atoms": [
+    "HasA(sponges_asymmetrical_and, special_types_cells)"
+   ]
+  },
+  {
+   "text": "Sponges have specialized cells called collar cells.",
+   "atoms": [
+    "HasA(sponges, specialized_cells_called)"
+   ]
+  },
+  {
+   "text": "Therefore sponges have specialized cells called collar cells.",
+   "atoms": [
+    "HasA(sponges, specialized_cells_called)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sponges have specialized cells called collar cells.",
+ "answer_atom": "HasA(sponges, specialized_cells_called)",
+ "raw_generation": "Sponges are asymmetrical and have many special types of cells.\nSponges have specialized cells called collar cells.\nTherefore sponges have specialized cells called collar cells.\n"
+}

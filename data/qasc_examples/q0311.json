@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "39L1G8WVWQQAGRQ9ZCPEA8JE5TA31S",
+ "question": "what is an unusual home?",
+ "gold": "dead snail shells",
+ "choices": [
+  {
+   "label": "A",
+   "text": "trees and flowers"
+  },
+  {
+   "label": "B",
+   "text": "a surface not sterilized"
+  },
+  {
+   "label": "C",
+   "text": "islets of Langerhans"
+  },
+  {
+   "label": "D",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "E",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "F",
+   "text": "changes in size"
+  },
+  {
+   "label": "G",
+   "text": "animals with backbone"
+  },
+  {
+   "label": "H",
+   "text": "dead snail shells"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Hermit crabs use the shells of dead snails for homes.",
+  "Hermit crabs have unusual homes."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasA(hermit_crabs, unusual_homes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hermit crabs use the shells of dead snails for homes.",
+   "atoms": []
+  },
+  {
+   "text": "Hermit crabs have unusual homes.",
+   "atoms": [
+    "HasA(hermit_crabs, unusual_homes)"
+   ]
+  },
+  {
+   "text": "Therefore the shells of dead snails are unusual homes.",
+   "atoms": [
+    "HasProperty(shells_dead_snails, unusual_homes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the shells of dead snails are unusual homes.",
+ "answer_atom": "HasProperty(shells_dead_snails, unusual_homes)",
+ "raw_generation": "Hermit crabs use the shells of dead snails for homes.\nHermit crabs have unusual homes.\nTherefore the shells of dead snails are unusual homes.\n"
+}

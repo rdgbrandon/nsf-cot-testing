@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3DL65MZB8DEXDSG44TVUAV624SKEC7",
+ "question": "An example of invertebrates are",
+ "gold": "anenomes and coral",
+ "choices": [
+  {
+   "label": "A",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "B",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "C",
+   "text": "anenomes and coral"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "the Atlantic"
+  },
+  {
+   "label": "F",
+   "text": "can be organic"
+  },
+  {
+   "label": "G",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "H",
+   "text": "antigens that cause allergy"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Cnidarians are invertebrates such as jellyfish and corals.",
+  "Cnidarians include jellyfish and anemones."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, invertebrates)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Cnidarians are invertebrates such as jellyfish and corals.",
+   "atoms": [
+    "HasProperty(cnidarians, invertebrates)"
+   ]
+  },
+  {
+   "text": "Therefore an example of invertebrates are jellyfish and corals.",
+   "atoms": [
+    "HasProperty(example_invertebrates, jellyfish)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore an example of invertebrates are jellyfish and corals.",
+ "answer_atom": "HasProperty(example_invertebrates, jellyfish)",
+ "raw_generation": "Cnidarians include jellyfish and anemones.\nCnidarians are invertebrates such as jellyfish and corals.\nTherefore an example of invertebrates are jellyfish and corals.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30LSNF239UUWVFQO3JWFJXV8T9MI2M",
+ "question": "What kind of creatures don't usually have to deal with extreme temperatures or wetness?",
+ "gold": "aquatic organisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "ecosystems"
+  },
+  {
+   "label": "B",
+   "text": "one-celled animals"
+  },
+  {
+   "label": "C",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "D",
+   "text": "dandelions"
+  },
+  {
+   "label": "E",
+   "text": "close relatives of coral"
+  },
+  {
+   "label": "F",
+   "text": "angiosperm"
+  },
+  {
+   "label": "G",
+   "text": "alligators"
+  },
+  {
+   "label": "H",
+   "text": "aquatic organisms"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+  "Wetting provides moisture to make brine."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(aquatic_organisms_do, deal_with_extremes)"
+  ],
+  [
+   "HasA(wetting, moisture_make_brine)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+   "atoms": [
+    "HasA(aquatic_organisms_do, deal_with_extremes)"
+   ]
+  },
+  {
+   "text": "Wetting provides moisture to make brine.",
+   "atoms": [
+    "HasA(wetting, moisture_make_brine)"
+   ]
+  },
+  {
+   "text": "Therefore most aquatic organisms don't usually have to deal with extremes of temperature or wetness.",
+   "atoms": [
+    "HasA(aquatic_organisms_don, deal_with_extremes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore most aquatic organisms don't usually have to deal with extremes of temperature or wetness.",
+ "answer_atom": "HasA(aquatic_organisms_don, deal_with_extremes)",
+ "raw_generation": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.\nWetting provides moisture to make brine.\nTherefore most aquatic organisms don't usually have to deal with extremes of temperature or wetness.\n"
+}

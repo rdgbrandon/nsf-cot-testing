@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3CFVK00FWLKM3HHVBO5V1Q4CCVDL6R",
+ "question": "A seismometer measures the what of the shaking of earthquakes?",
+ "gold": "intensity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "waves"
+  },
+  {
+   "label": "B",
+   "text": "intensity"
+  },
+  {
+   "label": "C",
+   "text": "shadows"
+  },
+  {
+   "label": "D",
+   "text": "molecules"
+  },
+  {
+   "label": "E",
+   "text": "visibility"
+  },
+  {
+   "label": "F",
+   "text": "Major effects"
+  },
+  {
+   "label": "G",
+   "text": "it increases"
+  },
+  {
+   "label": "H",
+   "text": "their speed"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a seismometer is used to measure the strength or magnitude of an earthquake",
+  "Intensity is a measure of the strength of shaking experienced in an earthquake."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismometer, measure_strength)"
+  ],
+  [
+   "IsA(intensity, measure_strength_shaking)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A seismometer is used to measure the strength or magnitude of an earthquake.",
+   "atoms": [
+    "UsedFor(seismometer, measure_strength)"
+   ]
+  },
+  {
+   "text": "Intensity is a measure of the strength of shaking experienced in an earthquake.",
+   "atoms": [
+    "IsA(intensity, measure_strength_shaking)"
+   ]
+  }
+ ],
+ "answer_text": "Intensity is a measure of the strength of shaking experienced in an earthquake.",
+ "answer_atom": "IsA(intensity, measure_strength_shaking)",
+ "raw_generation": "A seismometer is used to measure the strength or magnitude of an earthquake.\nIntensity is a measure of the strength of shaking experienced in an earthquake.\nTherefore a seismometer measures the strength or magnitude of an earthquake.\n"
+}

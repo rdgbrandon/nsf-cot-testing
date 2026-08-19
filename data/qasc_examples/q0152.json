@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3E1QT0TDFP87HUSDJ05GTO8BFQM8IL",
+ "question": "Differentiation is the process by which unspecialized basic units of life become what?",
+ "gold": "specialized",
+ "choices": [
+  {
+   "label": "A",
+   "text": "ecosystems"
+  },
+  {
+   "label": "B",
+   "text": "specialized"
+  },
+  {
+   "label": "C",
+   "text": "more similar"
+  },
+  {
+   "label": "D",
+   "text": "some prokaryotes"
+  },
+  {
+   "label": "E",
+   "text": "identical"
+  },
+  {
+   "label": "F",
+   "text": "humans"
+  },
+  {
+   "label": "G",
+   "text": "coelenterates"
+  },
+  {
+   "label": "H",
+   "text": "plants"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Differentiation is the process by which unspecialized cells become specialized.",
+  "Cells are the basic unit of life ."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(differentiation, unspecialized_cells_become)"
+  ],
+  [
+   "HasProperty(cells, basic_unit_life)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Differentiation is the process by which unspecialized basic units of life become specialized cells.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_basic_units)"
+   ]
+  },
+  {
+   "text": "Cells are the basic unit of life.",
+   "atoms": [
+    "HasProperty(cells, basic_unit_life)"
+   ]
+  },
+  {
+   "text": "Therefore differentiation is the process by which unspecialized basic units of life become specialized cells.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_basic_units)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore differentiation is the process by which unspecialized basic units of life become specialized cells.",
+ "answer_atom": "HasProperty(differentiation, unspecialized_basic_units)",
+ "raw_generation": "Differentiation is the process by which unspecialized basic units of life become specialized cells.\nCells are the basic unit of life.\nTherefore differentiation is the process by which unspecialized basic units of life become specialized cells.\n"
+}

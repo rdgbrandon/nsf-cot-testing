@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NG53N1RLVIZYGFHWVV02L9N2V8P8O",
+ "question": "What is done to a mineral to determine its place on the Moh's scale?",
+ "gold": "scratch",
+ "choices": [
+  {
+   "label": "A",
+   "text": "scratch"
+  },
+  {
+   "label": "B",
+   "text": "keratin"
+  },
+  {
+   "label": "C",
+   "text": "Laboratory"
+  },
+  {
+   "label": "D",
+   "text": "classified"
+  },
+  {
+   "label": "E",
+   "text": "treatment"
+  },
+  {
+   "label": "F",
+   "text": "surveyor"
+  },
+  {
+   "label": "G",
+   "text": "percents"
+  },
+  {
+   "label": "H",
+   "text": "as a base"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Moh's scale is used to describe a mineral's hardness."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "UsedFor(moh_s_scale, describe_mineral_s)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Moh's scale is used to describe a mineral's hardness.",
+   "atoms": [
+    "UsedFor(moh_s_scale, describe_mineral_s)"
+   ]
+  },
+  {
+   "text": "Therefore scratching the minerals is done to determine their place on the Moh's scale.",
+   "atoms": [
+    "HasProperty(scratching_minerals, done_determine_their)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore scratching the minerals is done to determine their place on the Moh's scale.",
+ "answer_atom": "HasProperty(scratching_minerals, done_determine_their)",
+ "raw_generation": "Measuring the hardness of minerals requires scratching those materials.\nMoh's scale is used to describe a mineral's hardness.\nTherefore scratching the minerals is done to determine their place on the Moh's scale.\n"
+}

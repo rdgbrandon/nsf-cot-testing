@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3IHR8NYAM70YFFSFKS5NL9TIOGH4P3",
+ "question": "What are the most diverse and abundant group of organisms on Earth?",
+ "gold": "prokaryotic cells",
+ "choices": [
+  {
+   "label": "A",
+   "text": "ecosystems"
+  },
+  {
+   "label": "B",
+   "text": "jellyfish"
+  },
+  {
+   "label": "C",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "D",
+   "text": "ribonucleic acid"
+  },
+  {
+   "label": "E",
+   "text": "coelenterates"
+  },
+  {
+   "label": "F",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "G",
+   "text": "arachnids"
+  },
+  {
+   "label": "H",
+   "text": "angiosperm"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Bacteria are the most diverse and abundant group of organisms on Earth.",
+  "Bacteria and blue-green bacteria are prokaryotic cells."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bacteria, most_diverse)"
+  ],
+  [
+   "HasProperty(bacteria, prokaryotic_cells)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bacteria are the most diverse and abundant group of organisms on Earth.",
+   "atoms": [
+    "HasProperty(bacteria, most_diverse)"
+   ]
+  },
+  {
+   "text": "Bacteria and blue-green bacteria are prokaryotic cells.",
+   "atoms": [
+    "HasProperty(bacteria, prokaryotic_cells)"
+   ]
+  },
+  {
+   "text": "Therefore bacteria and blue-green bacteria are prokaryotic cells.",
+   "atoms": [
+    "HasProperty(bacteria, prokaryotic_cells)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bacteria and blue-green bacteria are prokaryotic cells.",
+ "answer_atom": "HasProperty(bacteria, prokaryotic_cells)",
+ "raw_generation": "Bacteria are the most diverse and abundant group of organisms on Earth.\nBacteria and blue-green bacteria are prokaryotic cells.\nTherefore bacteria and blue-green bacteria are prokaryotic cells.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KIBXJ1WD5T18H5HQKFO3QDOD2WOKT",
+ "question": "What is a way to categorize paramecium?",
+ "gold": "how they move",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the smell"
+  },
+  {
+   "label": "B",
+   "text": "coliform"
+  },
+  {
+   "label": "C",
+   "text": "the taste"
+  },
+  {
+   "label": "D",
+   "text": "canis lupus"
+  },
+  {
+   "label": "E",
+   "text": "how they move"
+  },
+  {
+   "label": "F",
+   "text": "the length"
+  },
+  {
+   "label": "G",
+   "text": "skin color"
+  },
+  {
+   "label": "H",
+   "text": "coelenterates"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Protozoa can be classified on the basis of how they move.",
+  "Paramecium are protozoa, single celled animals."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(protozoa, classified_on_basis)"
+  ],
+  [
+   "HasProperty(paramecium, protozoa_single_celled)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Protozoa can be classified on the basis of how they move.",
+   "atoms": [
+    "CapableOf(protozoa, classified_on_basis)"
+   ]
+  },
+  {
+   "text": "Protozoa are single celled animals.",
+   "atoms": [
+    "HasProperty(protozoa, single_celled_animals)"
+   ]
+  },
+  {
+   "text": "Therefore paramecium are protozoa.",
+   "atoms": [
+    "HasProperty(paramecium, protozoa)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore paramecium are protozoa.",
+ "answer_atom": "HasProperty(paramecium, protozoa)",
+ "raw_generation": "Protozoa can be classified on the basis of how they move.\nProtozoa are single celled animals.\nTherefore paramecium are protozoa.\n"
+}

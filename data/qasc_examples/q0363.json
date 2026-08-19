@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3W92K5RLWUGTGITBK9XWWTOECXG5VT",
+ "question": "What is used to point to the magnetic poles?",
+ "gold": "Natural magnetism",
+ "choices": [
+  {
+   "label": "A",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "B",
+   "text": "Poles"
+  },
+  {
+   "label": "C",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "D",
+   "text": "Chemicals"
+  },
+  {
+   "label": "E",
+   "text": "Natural magnetism"
+  },
+  {
+   "label": "F",
+   "text": "Pole dancers"
+  },
+  {
+   "label": "G",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "H",
+   "text": "Photos of the north pole"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "natural magnetism is used for pointing north by a compass",
+  "Compasses point to the Magnetic Poles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(natural_magnetism, pointing_north_by)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Natural magnetism is used for pointing north by a compass.",
+   "atoms": [
+    "UsedFor(natural_magnetism, pointing_north_by)"
+   ]
+  },
+  {
+   "text": "Therefore natural magnetism is used to point to the Magnetic Poles.",
+   "atoms": [
+    "UsedFor(natural_magnetism, point_magnetic_poles)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore natural magnetism is used to point to the Magnetic Poles.",
+ "answer_atom": "UsedFor(natural_magnetism, point_magnetic_poles)",
+ "raw_generation": "Compasses point to the Magnetic Poles.\nNatural magnetism is used for pointing north by a compass.\nTherefore natural magnetism is used to point to the Magnetic Poles.\n"
+}

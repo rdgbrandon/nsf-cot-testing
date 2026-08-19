@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34S6N1K2ZVI2061C77WZYHT2ZJGHL9",
+ "question": "Loss of triatomic oxygen has created what over Antarctica?",
+ "gold": "a triatomic oxygen hole",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a triatomic oxygen hole"
+  },
+  {
+   "label": "B",
+   "text": "around 5 to 27 degrees Celsius"
+  },
+  {
+   "label": "C",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "D",
+   "text": "extremely dangerous storms"
+  },
+  {
+   "label": "E",
+   "text": "air pollution"
+  },
+  {
+   "label": "F",
+   "text": "a surface not sterilized"
+  },
+  {
+   "label": "G",
+   "text": "Major effects"
+  },
+  {
+   "label": "H",
+   "text": "destroyed crops"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone is triatomic oxygen, O3."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "HasProperty(ozone, triatomic_oxygen_o3)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Loss of ozone has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, created_ozone_hole)"
+   ]
+  },
+  {
+   "text": "Ozone is triatomic oxygen, O3.",
+   "atoms": [
+    "HasProperty(ozone, triatomic_oxygen_o3)"
+   ]
+  },
+  {
+   "text": "Therefore an ozone hole has been created over Antarctica.",
+   "atoms": [
+    "HasA(ozone_hole, created_over_antarctica)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore an ozone hole has been created over Antarctica.",
+ "answer_atom": "HasA(ozone_hole, created_over_antarctica)",
+ "raw_generation": "Loss of ozone has created an ozone hole over Antarctica.\nOzone is triatomic oxygen, O3.\nTherefore an ozone hole has been created over Antarctica.\n"
+}

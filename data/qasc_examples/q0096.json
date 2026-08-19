@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WETL7AQWT7949RS0ZRQDYWVGEQ53W",
+ "question": "When might a hurricane drop on the Saffir-Simpson scale?",
+ "gold": "moving over land",
+ "choices": [
+  {
+   "label": "A",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "B",
+   "text": "stormy weather"
+  },
+  {
+   "label": "C",
+   "text": "precipitation"
+  },
+  {
+   "label": "D",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "E",
+   "text": "moving over land"
+  },
+  {
+   "label": "F",
+   "text": "when it gains strength"
+  },
+  {
+   "label": "G",
+   "text": "when it gets named"
+  },
+  {
+   "label": "H",
+   "text": "strengthening"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "when a hurricane moves over land , that hurricane will decrease in strength",
+  "Hurricanes are divided into five categories of strength based on the Saffir-Simpson scale ."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(when_hurricane_moves, in_strength)"
+  ],
+  [
+   "HasProperty(hurricanes, divided_into_five)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hurricanes are divided into five categories of strength based on the Saffir-Simpson scale.",
+   "atoms": [
+    "HasProperty(hurricanes, divided_into_five)"
+   ]
+  },
+  {
+   "text": "When a hurricane moves over land, that hurricane will decrease in strength.",
+   "atoms": [
+    "not Causes(when_hurricane_moves, in_strength)"
+   ]
+  },
+  {
+   "text": "Therefore a hurricane that moves over land will decrease in strength.",
+   "atoms": [
+    "not Causes(hurricane_moves_over, in_strength)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a hurricane that moves over land will decrease in strength.",
+ "answer_atom": "not Causes(hurricane_moves_over, in_strength)",
+ "raw_generation": "Hurricanes are divided into five categories of strength based on the Saffir-Simpson scale.\nWhen a hurricane moves over land, that hurricane will decrease in strength.\nTherefore a hurricane that moves over land will decrease in strength.\n"
+}

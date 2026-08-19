@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WMOAN2SRBWX67ZHO9TIQAO027MNVK",
+ "question": "Which animal provides little care to their young?",
+ "gold": "alligators",
+ "choices": [
+  {
+   "label": "A",
+   "text": "canis lupus"
+  },
+  {
+   "label": "B",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "C",
+   "text": "humans"
+  },
+  {
+   "label": "D",
+   "text": "wild canines"
+  },
+  {
+   "label": "E",
+   "text": "penguins"
+  },
+  {
+   "label": "F",
+   "text": "apes"
+  },
+  {
+   "label": "G",
+   "text": "other members"
+  },
+  {
+   "label": "H",
+   "text": "alligators"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Reptile parents provide little if any care to their young.",
+  "Alligators and crocodiles are the largest living reptiles."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(reptile_parents, little_if_care)"
+  ],
+  [
+   "HasProperty(alligators, largest_living_reptiles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Alligators and crocodiles are the largest living reptiles.",
+   "atoms": [
+    "HasProperty(alligators, largest_living_reptiles)"
+   ]
+  },
+  {
+   "text": "Reptile parents provide little if any care to their young.",
+   "atoms": [
+    "HasA(reptile_parents, little_if_care)"
+   ]
+  },
+  {
+   "text": "Therefore alligators and crocodiles provide little if any care to their young.",
+   "atoms": [
+    "HasA(alligators, little_if_care)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore alligators and crocodiles provide little if any care to their young.",
+ "answer_atom": "HasA(alligators, little_if_care)",
+ "raw_generation": "Alligators and crocodiles are the largest living reptiles.\nReptile parents provide little if any care to their young.\nTherefore alligators and crocodiles provide little if any care to their young.\n"
+}

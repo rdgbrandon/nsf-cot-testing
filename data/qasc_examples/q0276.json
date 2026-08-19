@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3NPFYT4IZC3J04NQ1KH5OBCOIQNGXS",
+ "question": "What can be used to smooth tables?",
+ "gold": "sandpaper",
+ "choices": [
+  {
+   "label": "A",
+   "text": "backbones"
+  },
+  {
+   "label": "B",
+   "text": "keratin"
+  },
+  {
+   "label": "C",
+   "text": "sandpaper"
+  },
+  {
+   "label": "D",
+   "text": "sand dollar"
+  },
+  {
+   "label": "E",
+   "text": "lamphreys"
+  },
+  {
+   "label": "F",
+   "text": "wax paper"
+  },
+  {
+   "label": "G",
+   "text": "sponges"
+  },
+  {
+   "label": "H",
+   "text": "aluminum foil"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "For the casual look, try using a wooden picnic table."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper can be used to smooth tables.",
+   "atoms": [
+    "CapableOf(sandpaper, used_smooth_tables)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper can be used to smooth tables.",
+ "answer_atom": "CapableOf(sandpaper, used_smooth_tables)",
+ "raw_generation": "For the casual look, try using a wooden picnic table.\nSandpaper is used to smooth wooden objects.\nTherefore sandpaper can be used to smooth tables.\n"
+}

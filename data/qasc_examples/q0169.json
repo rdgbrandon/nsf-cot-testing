@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3OVR4I9USPIJFRTUK5KCLEJSVGFQ42",
+ "question": "what is used to warn other wolves by wolves?",
+ "gold": "reverberating noise",
+ "choices": [
+  {
+   "label": "A",
+   "text": "speed at which sound moves"
+  },
+  {
+   "label": "B",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "C",
+   "text": "discreet shouting"
+  },
+  {
+   "label": "D",
+   "text": "soft whispering"
+  },
+  {
+   "label": "E",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "F",
+   "text": "Two or more sets of alleles"
+  },
+  {
+   "label": "G",
+   "text": "loud talking"
+  },
+  {
+   "label": "H",
+   "text": "reverberating noise"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "howling is used to warn other wolves by wolves",
+  "Soon a chorus of howling coyotes join in and the whole area reverberates with noise."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(howling, warn_other_wolves)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "howling is used to warn other wolves by wolves",
+   "atoms": [
+    "UsedFor(howling, warn_other_wolves)"
+   ]
+  },
+  {
+   "text": "Therefore howling is used to warn other wolves by wolves.",
+   "atoms": [
+    "UsedFor(howling, warn_other_wolves)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore howling is used to warn other wolves by wolves.",
+ "answer_atom": "UsedFor(howling, warn_other_wolves)",
+ "raw_generation": "howling is used to warn other wolves by wolves\nTherefore howling is used to warn other wolves by wolves.\n"
+}

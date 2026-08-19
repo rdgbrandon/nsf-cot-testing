@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3LJ7UR74RHCYCUG24DSVHKONL0KN4P",
+ "question": "What does a seismometer do to seismic waves?",
+ "gold": "measures",
+ "choices": [
+  {
+   "label": "A",
+   "text": "it increases"
+  },
+  {
+   "label": "B",
+   "text": "measures"
+  },
+  {
+   "label": "C",
+   "text": "stops"
+  },
+  {
+   "label": "D",
+   "text": "their speed"
+  },
+  {
+   "label": "E",
+   "text": "grounds"
+  },
+  {
+   "label": "F",
+   "text": "counterop"
+  },
+  {
+   "label": "G",
+   "text": "waves at"
+  },
+  {
+   "label": "H",
+   "text": "visibility"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a seismometer is used to measure the strength or magnitude of an earthquake",
+  "Seismic waves are produced by earthquakes."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismometer, measure_strength)"
+  ],
+  [
+   "Causes(earthquakes, seismic_waves)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a seismometer is used to measure the strength or magnitude of an earthquake",
+   "atoms": [
+    "UsedFor(seismometer, measure_strength)"
+   ]
+  },
+  {
+   "text": "Seismic waves are produced by earthquakes.",
+   "atoms": [
+    "Causes(earthquakes, seismic_waves)"
+   ]
+  }
+ ],
+ "answer_text": "Seismic waves are produced by earthquakes.",
+ "answer_atom": "Causes(earthquakes, seismic_waves)",
+ "raw_generation": "a seismometer is used to measure the strength or magnitude of an earthquake\nSeismic waves are produced by earthquakes.\nTherefore a seismometer measures the strength or magnitude of an earthquake.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3B837J3LDOV2TDA5NL5UO7930LLRSD",
+ "question": "What can be used to stop trucks?",
+ "gold": "friction",
+ "choices": [
+  {
+   "label": "A",
+   "text": "water"
+  },
+  {
+   "label": "B",
+   "text": "noise"
+  },
+  {
+   "label": "C",
+   "text": "friction"
+  },
+  {
+   "label": "D",
+   "text": "vibration"
+  },
+  {
+   "label": "E",
+   "text": "magic"
+  },
+  {
+   "label": "F",
+   "text": "fluid"
+  },
+  {
+   "label": "G",
+   "text": "fire"
+  },
+  {
+   "label": "H",
+   "text": "Chemicals"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "friction is used for stopping a vehicle by brakes",
+  "Brakes are applied to the rear wheels on No. 2 truck."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(friction, stopping_vehicle_by)"
+  ],
+  [
+   "HasProperty(brakes, applied_rear_wheels)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  },
+  {
+   "text": "Brakes are applied to the rear wheels on No. 2 truck.",
+   "atoms": [
+    "HasProperty(brakes, applied_rear_wheels)"
+   ]
+  },
+  {
+   "text": "Therefore friction can be used to stop trucks.",
+   "atoms": [
+    "not Causes(friction_can_used, trucks)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore friction can be used to stop trucks.",
+ "answer_atom": "not Causes(friction_can_used, trucks)",
+ "raw_generation": "Friction is used for stopping a vehicle by brakes.\nBrakes are applied to the rear wheels on No. 2 truck.\nTherefore friction can be used to stop trucks.\n"
+}

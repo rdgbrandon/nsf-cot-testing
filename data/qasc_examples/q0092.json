@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3P1L2B7AD1OCSNNZBKRPIQQ3B4OLOT",
+ "question": "Measuring the hardness of calcite requires what?",
+ "gold": "scratching those materials",
+ "choices": [
+  {
+   "label": "A",
+   "text": "melting those materials"
+  },
+  {
+   "label": "B",
+   "text": "hardened backbone"
+  },
+  {
+   "label": "C",
+   "text": "amount of heat"
+  },
+  {
+   "label": "D",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "E",
+   "text": "cutting those materials"
+  },
+  {
+   "label": "F",
+   "text": "scratching yourself"
+  },
+  {
+   "label": "G",
+   "text": "thermal expansion"
+  },
+  {
+   "label": "H",
+   "text": "scratching those materials"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Calcite is a very common mineral."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "IsA(calcite, very_common_mineral)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Measuring the hardness of calcite requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_calcite, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Calcite is a very common mineral.",
+   "atoms": [
+    "IsA(calcite, very_common_mineral)"
+   ]
+  },
+  {
+   "text": "Therefore measuring the hardness of calcite requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_calcite, scratching_materials)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring the hardness of calcite requires scratching those materials.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_calcite, scratching_materials)",
+ "raw_generation": "Measuring the hardness of calcite requires scratching those materials.\nCalcite is a very common mineral.\nTherefore measuring the hardness of calcite requires scratching those materials.\n"
+}

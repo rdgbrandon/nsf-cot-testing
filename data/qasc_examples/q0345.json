@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32RIADZISS3VS787C99HGEYT8H94SZ",
+ "question": "What device gives similar information to a speedometer?",
+ "gold": "radar gun",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tire size"
+  },
+  {
+   "label": "B",
+   "text": "Seisometers"
+  },
+  {
+   "label": "C",
+   "text": "radar gun"
+  },
+  {
+   "label": "D",
+   "text": "calibrated"
+  },
+  {
+   "label": "E",
+   "text": "fuel gauge"
+  },
+  {
+   "label": "F",
+   "text": "odometer"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a speedometer is used for giving a driver feedback on the speed of their vehicle",
+  "Vehicle speed is checked by radar."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(speedometer, giving_driver_feedback)"
+  ],
+  [
+   "HasProperty(vehicle_speed, checked_by_radar)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a speedometer is used for giving a driver feedback on the speed of their vehicle",
+   "atoms": [
+    "UsedFor(speedometer, giving_driver_feedback)"
+   ]
+  },
+  {
+   "text": "Vehicle speed is checked by radar.",
+   "atoms": [
+    "HasProperty(vehicle_speed, checked_by_radar)"
+   ]
+  },
+  {
+   "text": "Therefore a radar is used for giving a driver feedback on the speed of their vehicle.",
+   "atoms": [
+    "UsedFor(radar, giving_driver_feedback)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a radar is used for giving a driver feedback on the speed of their vehicle.",
+ "answer_atom": "UsedFor(radar, giving_driver_feedback)",
+ "raw_generation": "a speedometer is used for giving a driver feedback on the speed of their vehicle\nVehicle speed is checked by radar.\nTherefore a radar is used for giving a driver feedback on the speed of their vehicle.\n"
+}

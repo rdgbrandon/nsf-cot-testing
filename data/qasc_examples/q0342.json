@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3S96KQ6I9M39734FUKF0TNOLO7JDT2",
+ "question": "What does cow milk have that makes it nutritious?",
+ "gold": "Vitamin D",
+ "choices": [
+  {
+   "label": "A",
+   "text": "antigens"
+  },
+  {
+   "label": "B",
+   "text": "Chocolate"
+  },
+  {
+   "label": "C",
+   "text": "grams"
+  },
+  {
+   "label": "D",
+   "text": "as a base"
+  },
+  {
+   "label": "E",
+   "text": "Beef"
+  },
+  {
+   "label": "F",
+   "text": "Bacteria"
+  },
+  {
+   "label": "G",
+   "text": "enzymes"
+  },
+  {
+   "label": "H",
+   "text": "Vitamin D"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Milk is a nutritious fluid.",
+  "Fluid milk is fortified with vitamin D and rich in calcium."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(milk, nutritious_fluid)"
+  ],
+  [
+   "HasProperty(fluid_milk, fortified_with_vitamin)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Milk is a nutritious fluid.",
+   "atoms": [
+    "IsA(milk, nutritious_fluid)"
+   ]
+  },
+  {
+   "text": "Milk is fortified with vitamin D and rich in calcium.",
+   "atoms": [
+    "HasProperty(milk, fortified_with_vitamin)"
+   ]
+  },
+  {
+   "text": "Therefore cow milk has vitamin D and calcium.",
+   "atoms": [
+    "HasA(cow_milk, vitamin_d)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cow milk has vitamin D and calcium.",
+ "answer_atom": "HasA(cow_milk, vitamin_d)",
+ "raw_generation": "Milk is a nutritious fluid.\nMilk is fortified with vitamin D and rich in calcium.\nTherefore cow milk has vitamin D and calcium.\n"
+}

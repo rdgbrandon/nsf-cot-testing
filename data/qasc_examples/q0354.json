@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3H7Z272LX76UDNZ0QK447QVT8X0LPP",
+ "question": "Collar cells have tiny hairs that trap very tiny pieces of what?",
+ "gold": "matter",
+ "choices": [
+  {
+   "label": "A",
+   "text": "matter"
+  },
+  {
+   "label": "B",
+   "text": "keratin"
+  },
+  {
+   "label": "C",
+   "text": "pigment"
+  },
+  {
+   "label": "D",
+   "text": "allergen"
+  },
+  {
+   "label": "E",
+   "text": "RNA"
+  },
+  {
+   "label": "F",
+   "text": "protozoa"
+  },
+  {
+   "label": "G",
+   "text": "Chemicals"
+  },
+  {
+   "label": "H",
+   "text": "fish"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Collar cells have tiny hairs that trap the particles.",
+  "Particles A particle is simply a very tiny piece of matter."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(collar_cells, tiny_hairs_trap)"
+  ],
+  [
+   "HasProperty(particles_particle, simply_very_tiny)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Collar cells have tiny hairs that trap very tiny pieces of what?",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  },
+  {
+   "text": "Particles A particle is simply a very tiny piece of matter.",
+   "atoms": [
+    "HasProperty(particles_particle, simply_very_tiny)"
+   ]
+  },
+  {
+   "text": "Therefore collar cells have tiny hairs that trap very tiny pieces of what?",
+   "atoms": [
+    "HasA(collar_cells, tiny_hairs_trap)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore collar cells have tiny hairs that trap very tiny pieces of what?",
+ "answer_atom": "HasA(collar_cells, tiny_hairs_trap)",
+ "raw_generation": "Collar cells have tiny hairs that trap very tiny pieces of what?\nParticles A particle is simply a very tiny piece of matter.\nTherefore collar cells have tiny hairs that trap very tiny pieces of what?\n"
+}

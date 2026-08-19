@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3GM6G9ZBKNWCBXAS7DE3CDBFUFHMTK",
+ "question": "What does a barometer measure?",
+ "gold": "the weight of the air",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the air temperature"
+  },
+  {
+   "label": "B",
+   "text": "the weight of the air"
+  },
+  {
+   "label": "C",
+   "text": "the wind speed"
+  },
+  {
+   "label": "D",
+   "text": "Differences in speed"
+  },
+  {
+   "label": "E",
+   "text": "nutritious fluid"
+  },
+  {
+   "label": "F",
+   "text": "homeostasis"
+  },
+  {
+   "label": "G",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "H",
+   "text": "Warmer temperatures"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a barometer is used to measure air pressure",
+  "Air pressure is a measure of the weight of the air."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(barometer, measure_air_pressure)"
+  ],
+  [
+   "IsA(air_pressure, measure_weight_air)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A barometer is used to measure air pressure.",
+   "atoms": [
+    "UsedFor(barometer, measure_air_pressure)"
+   ]
+  },
+  {
+   "text": "Air pressure is a measure of the weight of the air.",
+   "atoms": [
+    "IsA(air_pressure, measure_weight_air)"
+   ]
+  }
+ ],
+ "answer_text": "Air pressure is a measure of the weight of the air.",
+ "answer_atom": "IsA(air_pressure, measure_weight_air)",
+ "raw_generation": "A barometer is used to measure air pressure.\nAir pressure is a measure of the weight of the air.\nTherefore a barometer measures the weight of the air.\n"
+}

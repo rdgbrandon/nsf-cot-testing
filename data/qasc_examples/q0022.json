@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3GGAI1SQEVXVPG8HLRJDN3BB9YJCM6",
+ "question": "What are flagellates?",
+ "gold": "protozoa",
+ "choices": [
+  {
+   "label": "A",
+   "text": "fish"
+  },
+  {
+   "label": "B",
+   "text": "bacteria"
+  },
+  {
+   "label": "C",
+   "text": "anemones"
+  },
+  {
+   "label": "D",
+   "text": "frogs"
+  },
+  {
+   "label": "E",
+   "text": "coliform"
+  },
+  {
+   "label": "F",
+   "text": "protozoa"
+  },
+  {
+   "label": "G",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "H",
+   "text": "a producer"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Protozoa can be classified on the basis of how they move.",
+  "Flagellates are the smallest of the protozoa and use a few whip like flagella to move."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(protozoa, classified_on_basis)"
+  ],
+  [
+   "HasProperty(flagellates, smallest_protozoa)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Flagellates are the smallest of the protozoa and use a few whip like flagella to move.",
+   "atoms": [
+    "HasProperty(flagellates, smallest_protozoa)"
+   ]
+  },
+  {
+   "text": "Protozoa can be classified on the basis of how they move.",
+   "atoms": [
+    "CapableOf(protozoa, classified_on_basis)"
+   ]
+  },
+  {
+   "text": "Therefore flagellates are the smallest of the protozoa and use a few whip like flagella to move.",
+   "atoms": [
+    "HasProperty(flagellates, smallest_protozoa)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore flagellates are the smallest of the protozoa and use a few whip like flagella to move.",
+ "answer_atom": "HasProperty(flagellates, smallest_protozoa)",
+ "raw_generation": "Flagellates are the smallest of the protozoa and use a few whip like flagella to move.\nProtozoa can be classified on the basis of how they move.\nFlagellates are the smallest of the protozoa and use a few whip like flagella to move.\nTherefore flagellates are the smallest of the protozoa and use a few whip like flagella to move.\n"
+}

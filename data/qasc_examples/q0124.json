@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3OVHNO1VE605TFDE0C4IFBP26UOZD2",
+ "question": "Measuring hardness of minerals requires a harder what?",
+ "gold": "mineral",
+ "choices": [
+  {
+   "label": "A",
+   "text": "calcium"
+  },
+  {
+   "label": "B",
+   "text": "as a base"
+  },
+  {
+   "label": "C",
+   "text": "cartilage"
+  },
+  {
+   "label": "D",
+   "text": "mineral"
+  },
+  {
+   "label": "E",
+   "text": "stoma"
+  },
+  {
+   "label": "F",
+   "text": "osculum"
+  },
+  {
+   "label": "G",
+   "text": "the same"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Harder minerals can scratch softer minerals."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "CapableOf(harder_minerals, scratch_softer_minerals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Harder minerals can scratch softer minerals.",
+   "atoms": [
+    "CapableOf(harder_minerals, scratch_softer_minerals)"
+   ]
+  },
+  {
+   "text": "Measuring hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Therefore measuring hardness of minerals requires a harder material.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, harder_material)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring hardness of minerals requires a harder material.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_minerals, harder_material)",
+ "raw_generation": "Harder minerals can scratch softer minerals.\nMeasuring hardness of minerals requires scratching those materials.\nTherefore measuring hardness of minerals requires a harder material.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3X87C8JFV6A2HCV5A6GUJHZY4Z2SQW",
+ "question": "Why does it get colder when volcanic ash is in the air?",
+ "gold": "It blocks the sun",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the rate of travel"
+  },
+  {
+   "label": "B",
+   "text": "With feedback loops"
+  },
+  {
+   "label": "C",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "D",
+   "text": "negative feedback"
+  },
+  {
+   "label": "E",
+   "text": "It blocks the sun"
+  },
+  {
+   "label": "F",
+   "text": "Volcanos are cold"
+  },
+  {
+   "label": "G",
+   "text": "It makes it rain"
+  },
+  {
+   "label": "H",
+   "text": "It helps the sun shine"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Volcanic ash spewed into the atmosphere can block part of the sun's radiation, cooling the air."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "not Causes(volcanic_ash_spewed, part_sun_s)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere can block part of the sun's radiation, cooling the air.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, part_sun_s)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere can block part of the sun's radiation, cooling the air.",
+ "answer_atom": "not Causes(volcanic_ash_in, part_sun_s)",
+ "raw_generation": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.\nTherefore volcanic ash in the atmosphere can block part of the sun's radiation, cooling the air.\n"
+}

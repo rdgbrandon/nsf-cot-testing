@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30JNVC0OR9JDR3HPZC4VF3SW9MTQHR",
+ "question": "Forefathers of what kind of fish are thought to be the earliest vertebrates?",
+ "gold": "hagfish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hagfish"
+  },
+  {
+   "label": "B",
+   "text": "Pelycosaur"
+  },
+  {
+   "label": "C",
+   "text": "fish"
+  },
+  {
+   "label": "D",
+   "text": "angiosperm"
+  },
+  {
+   "label": "E",
+   "text": "adult"
+  },
+  {
+   "label": "F",
+   "text": "Therapsids"
+  },
+  {
+   "label": "G",
+   "text": "marine"
+  },
+  {
+   "label": "H",
+   "text": "aquatic"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Property of ancestors and forefathers can only be legally inherited by sons."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "CapableOf(property_ancestors, legally_inherited_by)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Property of ancestors and forefathers can only be legally inherited by sons.",
+   "atoms": [
+    "CapableOf(property_ancestors, legally_inherited_by)"
+   ]
+  },
+  {
+   "text": "Therefore forefathers of hagfish are thought to be the earliest vertebrates.",
+   "atoms": [
+    "HasProperty(forefathers_hagfish, thought_earliest_vertebrates)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore forefathers of hagfish are thought to be the earliest vertebrates.",
+ "answer_atom": "HasProperty(forefathers_hagfish, thought_earliest_vertebrates)",
+ "raw_generation": "Ancestors of hagfish are thought to have been the earliest vertebrates.\nProperty of ancestors and forefathers can only be legally inherited by sons.\nTherefore forefathers of hagfish are thought to be the earliest vertebrates.\n"
+}

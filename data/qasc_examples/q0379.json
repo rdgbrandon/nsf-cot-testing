@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LYA37P8IQMHPNG8MFA2X6DPFLOKB5",
+ "question": "What can change a forest drastically?",
+ "gold": "wildfire",
+ "choices": [
+  {
+   "label": "A",
+   "text": "light snow"
+  },
+  {
+   "label": "B",
+   "text": "erosion"
+  },
+  {
+   "label": "C",
+   "text": "destruction"
+  },
+  {
+   "label": "D",
+   "text": "wildfire"
+  },
+  {
+   "label": "E",
+   "text": "birds"
+  },
+  {
+   "label": "F",
+   "text": "fires"
+  },
+  {
+   "label": "G",
+   "text": "oak tree"
+  },
+  {
+   "label": "H",
+   "text": "rain"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Forest ecosystems are dynamic and ever changing."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "HasProperty(forest_ecosystems, dynamic)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a wildfire changes an ecosystem drastically",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Forest ecosystems are dynamic and ever changing.",
+   "atoms": [
+    "HasProperty(forest_ecosystems, dynamic)"
+   ]
+  },
+  {
+   "text": "Therefore a wildfire can change an ecosystem drastically.",
+   "atoms": [
+    "Causes(wildfire_can, ecosystem_drastically)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a wildfire can change an ecosystem drastically.",
+ "answer_atom": "Causes(wildfire_can, ecosystem_drastically)",
+ "raw_generation": "a wildfire changes an ecosystem drastically\nForest ecosystems are dynamic and ever changing.\nTherefore a wildfire can change an ecosystem drastically.\n"
+}

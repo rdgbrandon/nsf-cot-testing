@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3X65QVEQI0MBJYQWLFIYNQWMNBVLCT",
+ "question": "What is a fluid that leaks out of the connection of arteries to veins?",
+ "gold": "lymph",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Type O"
+  },
+  {
+   "label": "B",
+   "text": "gas"
+  },
+  {
+   "label": "C",
+   "text": "liquids"
+  },
+  {
+   "label": "D",
+   "text": "weater"
+  },
+  {
+   "label": "E",
+   "text": "oxygen"
+  },
+  {
+   "label": "F",
+   "text": "lymph"
+  },
+  {
+   "label": "G",
+   "text": "water"
+  },
+  {
+   "label": "H",
+   "text": "red"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+  "Capillaries connect arteries to veins ."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(lymph, fluid_leaks_out)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Lymph is a fluid that leaks out of the connection of arteries to veins.",
+   "atoms": [
+    "IsA(lymph, fluid_leaks_out)"
+   ]
+  },
+  {
+   "text": "Therefore lymph is a fluid that leaks out of the connection of arteries to veins.",
+   "atoms": [
+    "IsA(lymph, fluid_leaks_out)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lymph is a fluid that leaks out of the connection of arteries to veins.",
+ "answer_atom": "IsA(lymph, fluid_leaks_out)",
+ "raw_generation": "Lymph is a fluid that leaks out of the connection of arteries to veins.\nCapillaries connect arteries to veins.\nTherefore lymph is a fluid that leaks out of the connection of arteries to veins.\n"
+}

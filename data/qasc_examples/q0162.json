@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "33F859I566CQNXF0GU75KEXX9WFBHT",
+ "question": "What happens when a hurricane formed in warm tropical thunder reach ground?",
+ "gold": "decrease strength",
+ "choices": [
+  {
+   "label": "A",
+   "text": "increase acelleration"
+  },
+  {
+   "label": "B",
+   "text": "amount of heat"
+  },
+  {
+   "label": "C",
+   "text": "divide and intensify"
+  },
+  {
+   "label": "D",
+   "text": "Extremes of temperature"
+  },
+  {
+   "label": "E",
+   "text": "decrease strength"
+  },
+  {
+   "label": "F",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "G",
+   "text": "gas spreads in the air"
+  },
+  {
+   "label": "H",
+   "text": "occurs over a wide range"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "when a hurricane moves over land , that hurricane will decrease in strength",
+  "Hurricanes form over the warm tropical water in ocean and die down when they move over land."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(when_hurricane_moves, in_strength)"
+  ],
+  [
+   "CapableOf(hurricanes_form_over, over_land)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When a hurricane moves over land , that hurricane will decrease in strength.",
+   "atoms": [
+    "not Causes(when_hurricane_moves, in_strength)"
+   ]
+  },
+  {
+   "text": "Therefore, when a hurricane moves over land , that hurricane will die down.",
+   "atoms": [
+    "CapableOf(when_hurricane, over_land_hurricane)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore, when a hurricane moves over land , that hurricane will die down.",
+ "answer_atom": "CapableOf(when_hurricane, over_land_hurricane)",
+ "raw_generation": "When a hurricane moves over land , that hurricane will decrease in strength.\nTherefore, when a hurricane moves over land , that hurricane will die down.\n"
+}

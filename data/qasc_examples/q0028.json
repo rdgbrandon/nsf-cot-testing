@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3R6BYFZZP7BDM4RVQ0BN6QCCA8WXF6",
+ "question": "What can cause a forest fire?",
+ "gold": "static electricity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "trailers and boats"
+  },
+  {
+   "label": "B",
+   "text": "static electricity"
+  },
+  {
+   "label": "C",
+   "text": "plasma and formed elements"
+  },
+  {
+   "label": "D",
+   "text": "Being over land"
+  },
+  {
+   "label": "E",
+   "text": "thermal expansion"
+  },
+  {
+   "label": "F",
+   "text": "a surface not sterilized"
+  },
+  {
+   "label": "G",
+   "text": "microbes and mussels"
+  },
+  {
+   "label": "H",
+   "text": "Two or more sets of alleles"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Static electricity is the cause of lightning."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "Causes(static_electricity, lightning)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Static electricity is the cause of lightning.",
+   "atoms": [
+    "Causes(static_electricity, lightning)"
+   ]
+  },
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Therefore static electricity can cause a forest fire.",
+   "atoms": [
+    "Causes(static_electricity_can, forest_fire)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore static electricity can cause a forest fire.",
+ "answer_atom": "Causes(static_electricity_can, forest_fire)",
+ "raw_generation": "Static electricity is the cause of lightning.\nLightning can cause a forest fire.\nTherefore static electricity can cause a forest fire.\n"
+}

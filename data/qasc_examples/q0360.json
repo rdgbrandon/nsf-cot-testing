@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3K2755HG5S2ZOYMEZ0ABCJ9KX0EFD3",
+ "question": "what has a loss of the natural component in the atmosphere done?",
+ "gold": "created hole over Antarctica",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "B",
+   "text": "regulated temperature"
+  },
+  {
+   "label": "C",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "D",
+   "text": "hydrogen expansion"
+  },
+  {
+   "label": "E",
+   "text": "created hole over Antarctica"
+  },
+  {
+   "label": "F",
+   "text": "when it passes over a continent"
+  },
+  {
+   "label": "G",
+   "text": "a surface not sterilized"
+  },
+  {
+   "label": "H",
+   "text": "weathering"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone Ozone is a natural component of the atmosphere."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "IsA(ozone_ozone, natural_component_atmosphere)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Loss of ozone has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, created_ozone_hole)"
+   ]
+  },
+  {
+   "text": "Ozone is a natural component of the atmosphere.",
+   "atoms": [
+    "IsA(ozone, natural_component_atmosphere)"
+   ]
+  },
+  {
+   "text": "Therefore a loss of ozone has caused an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(loss_ozone, caused_ozone_hole)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a loss of ozone has caused an ozone hole over Antarctica.",
+ "answer_atom": "HasA(loss_ozone, caused_ozone_hole)",
+ "raw_generation": "Loss of ozone has created an ozone hole over Antarctica.\nOzone is a natural component of the atmosphere.\nTherefore a loss of ozone has caused an ozone hole over Antarctica.\n"
+}

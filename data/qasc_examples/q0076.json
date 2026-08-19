@@ -1,0 +1,78 @@
+{
+ "dataset": "QASC",
+ "qid": "3NPFYT4IZC3J04NQ1KH5OBCOH4MXGZ",
+ "question": "What is a liquid connective tissue?",
+ "gold": "blood",
+ "choices": [
+  {
+   "label": "A",
+   "text": "solid"
+  },
+  {
+   "label": "B",
+   "text": "cells"
+  },
+  {
+   "label": "C",
+   "text": "blood"
+  },
+  {
+   "label": "D",
+   "text": "mucus"
+  },
+  {
+   "label": "E",
+   "text": "a hosta"
+  },
+  {
+   "label": "F",
+   "text": "weater"
+  },
+  {
+   "label": "G",
+   "text": "Type O"
+  },
+  {
+   "label": "H",
+   "text": "osculum"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Blood is a fluid connective tissue.",
+  "Liquids A fluid is any substance that flows, and liquids are examples of fluids."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(blood, fluid_connective_tissue)"
+  ],
+  [
+   "HasProperty(liquids_fluid, substance_flows)",
+   "HasProperty(liquids, examples_fluids)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Liquids A fluid is any substance that flows, and liquids are examples of fluids.",
+   "atoms": [
+    "HasProperty(liquids_fluid, substance_flows)",
+    "HasProperty(liquids, examples_fluids)"
+   ]
+  },
+  {
+   "text": "Blood is a fluid connective tissue.",
+   "atoms": [
+    "IsA(blood, fluid_connective_tissue)"
+   ]
+  },
+  {
+   "text": "Therefore blood is a liquid connective tissue.",
+   "atoms": [
+    "IsA(blood, liquid_connective_tissue)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood is a liquid connective tissue.",
+ "answer_atom": "IsA(blood, liquid_connective_tissue)",
+ "raw_generation": "Liquids A fluid is any substance that flows, and liquids are examples of fluids.\nBlood is a fluid connective tissue.\nTherefore blood is a liquid connective tissue.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3FPRZHYEPY6Q23676Q93HWQUSPW3VE",
+ "question": "what uses friction to stop using brakes?",
+ "gold": "trucks and cars",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Thunderstorms"
+  },
+  {
+   "label": "B",
+   "text": "moving over land"
+  },
+  {
+   "label": "C",
+   "text": "With feedback loops"
+  },
+  {
+   "label": "D",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "E",
+   "text": "thunder storms"
+  },
+  {
+   "label": "F",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "G",
+   "text": "aquatic organisms"
+  },
+  {
+   "label": "H",
+   "text": "Car accidents"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "friction is used for stopping a vehicle by brakes",
+  "Trucks and cars are vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(friction, stopping_vehicle_by)"
+  ],
+  [
+   "HasProperty(trucks, vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  },
+  {
+   "text": "Trucks and cars are vehicles.",
+   "atoms": [
+    "HasProperty(trucks, vehicles)"
+   ]
+  },
+  {
+   "text": "Therefore friction is used for stopping a vehicle by brakes.",
+   "atoms": [
+    "UsedFor(friction, stopping_vehicle_by)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore friction is used for stopping a vehicle by brakes.",
+ "answer_atom": "UsedFor(friction, stopping_vehicle_by)",
+ "raw_generation": "Friction is used for stopping a vehicle by brakes.\nTrucks and cars are vehicles.\nTherefore friction is used for stopping a vehicle by brakes.\n"
+}

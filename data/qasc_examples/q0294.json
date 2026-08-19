@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32SVAV9L3F86AF39VVI7L9CH64J3AE",
+ "question": "What can help prevent death?",
+ "gold": "Seat belts",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hormones"
+  },
+  {
+   "label": "B",
+   "text": "Backseat driving"
+  },
+  {
+   "label": "C",
+   "text": "Seat belts"
+  },
+  {
+   "label": "D",
+   "text": "homeostasis"
+  },
+  {
+   "label": "E",
+   "text": "melanin content"
+  },
+  {
+   "label": "F",
+   "text": "Distracted driving"
+  },
+  {
+   "label": "G",
+   "text": "antibodies"
+  },
+  {
+   "label": "H",
+   "text": "Careless driving"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "seat belts are used for preventing injuries to passengers in cars",
+  "Car accidents are a leading cause of death for children today."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seat_belts, preventing_injuries_passengers)"
+  ],
+  [
+   "Causes(car_accidents_leading, death_for_children)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Car accidents are a leading cause of death for children today.",
+   "atoms": [
+    "Causes(car_accidents_leading, death_for_children)"
+   ]
+  },
+  {
+   "text": "Seat belts are used for preventing injuries to passengers in cars.",
+   "atoms": [
+    "UsedFor(seat_belts, preventing_injuries_passengers)"
+   ]
+  },
+  {
+   "text": "Therefore seat belts can help prevent death.",
+   "atoms": [
+    "not Causes(seat_belts_can, death)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore seat belts can help prevent death.",
+ "answer_atom": "not Causes(seat_belts_can, death)",
+ "raw_generation": "Car accidents are a leading cause of death for children today.\nSeat belts are used for preventing injuries to passengers in cars.\nTherefore seat belts can help prevent death.\n"
+}

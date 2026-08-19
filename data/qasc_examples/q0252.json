@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3SKEMFQBZ34YNPI1J3QS64NOUUU8K2",
+ "question": "What do flowers contain?",
+ "gold": "pigments",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cells"
+  },
+  {
+   "label": "B",
+   "text": "melanin"
+  },
+  {
+   "label": "C",
+   "text": "skin"
+  },
+  {
+   "label": "D",
+   "text": "keratin"
+  },
+  {
+   "label": "E",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "F",
+   "text": "flagella"
+  },
+  {
+   "label": "G",
+   "text": "epidermis"
+  },
+  {
+   "label": "H",
+   "text": "pigments"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Chromoplasts make and store pigments.",
+  "Chromoplasts are found in many flower petals and fruits."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "AtLocation(chromoplasts, flower_petals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Chromoplasts make and store pigments.",
+   "atoms": []
+  },
+  {
+   "text": "Chromoplasts are found in many flower petals and fruits.",
+   "atoms": [
+    "AtLocation(chromoplasts, flower_petals)"
+   ]
+  },
+  {
+   "text": "Therefore flowers contain chromoplasts.",
+   "atoms": [
+    "HasA(flowers, chromoplasts)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore flowers contain chromoplasts.",
+ "answer_atom": "HasA(flowers, chromoplasts)",
+ "raw_generation": "Chromoplasts make and store pigments.\nChromoplasts are found in many flower petals and fruits.\nTherefore flowers contain chromoplasts.\n"
+}

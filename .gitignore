@@ -1,0 +1,8 @@
+*.pdf
+__pycache__/
+*.pyc
+*.log
+*.partial.jsonl
+.parse_cache.json
+.parse_cache.tmp
+figures/

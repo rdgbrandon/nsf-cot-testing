@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "33PPUNGG384ZUPWJIDZ2K066QXAZRC",
+ "question": "Your polygenic traits determine:",
+ "gold": "if you are white or brown",
+ "choices": [
+  {
+   "label": "A",
+   "text": "inherited antigens + antibody"
+  },
+  {
+   "label": "B",
+   "text": "color of non relatives"
+  },
+  {
+   "label": "C",
+   "text": "if you are white or brown"
+  },
+  {
+   "label": "D",
+   "text": "building blocks of organisms"
+  },
+  {
+   "label": "E",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "F",
+   "text": "career choice"
+  },
+  {
+   "label": "G",
+   "text": "who you will be friends with"
+  },
+  {
+   "label": "H",
+   "text": "Male gametes."
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Skin color varies from grey to brown."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is determined by many genes.",
+   "atoms": [
+    "HasProperty(skin_color, determined_by_many)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is determined by many genes.",
+ "answer_atom": "HasProperty(skin_color, determined_by_many)",
+ "raw_generation": "Skin color is a polygenic trait.\nSkin color varies from grey to brown.\nTherefore skin color is determined by many genes.\n"
+}

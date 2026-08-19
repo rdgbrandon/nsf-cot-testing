@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TE3O8573079OET7T6QOXPWZ13NR2Y",
+ "question": "If weather is stormy then there is a greater chance of",
+ "gold": "erosion",
+ "choices": [
+  {
+   "label": "A",
+   "text": "friction"
+  },
+  {
+   "label": "B",
+   "text": "erosion"
+  },
+  {
+   "label": "C",
+   "text": "whiplash"
+  },
+  {
+   "label": "D",
+   "text": "Pacific"
+  },
+  {
+   "label": "E",
+   "text": "damaging"
+  },
+  {
+   "label": "F",
+   "text": "winter"
+  },
+  {
+   "label": "G",
+   "text": "vehicle"
+  },
+  {
+   "label": "H",
+   "text": "navigation"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Erosion is loss of soil caused by rain and wind."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "Causes(rain, erosion_loss_soil)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "If weather is stormy then there is a greater chance of rain.",
+   "atoms": [
+    "IsA(if_weather_stormy, greater_chance_rain)"
+   ]
+  },
+  {
+   "text": "Erosion is loss of soil caused by rain and wind.",
+   "atoms": [
+    "Causes(rain, erosion_loss_soil)"
+   ]
+  },
+  {
+   "text": "Therefore erosion is greater when weather is stormy.",
+   "atoms": [
+    "HasProperty(erosion, greater_when_weather)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore erosion is greater when weather is stormy.",
+ "answer_atom": "HasProperty(erosion, greater_when_weather)",
+ "raw_generation": "If weather is stormy then there is a greater chance of rain.\nErosion is loss of soil caused by rain and wind.\nTherefore erosion is greater when weather is stormy.\n"
+}

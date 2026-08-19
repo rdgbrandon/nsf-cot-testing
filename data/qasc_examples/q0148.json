@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3VD82FOHKQNJPJTTY7YQF70G77FCON",
+ "question": "What does carrying offspring from fertilization until birth result in?",
+ "gold": "a baby",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Flowers"
+  },
+  {
+   "label": "B",
+   "text": "DNA"
+  },
+  {
+   "label": "C",
+   "text": "a zygote"
+  },
+  {
+   "label": "D",
+   "text": "a baby"
+  },
+  {
+   "label": "E",
+   "text": "a quark"
+  },
+  {
+   "label": "F",
+   "text": "Growth"
+  },
+  {
+   "label": "G",
+   "text": "Sperm"
+  },
+  {
+   "label": "H",
+   "text": "hormones"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+  "Most pregnancies end happily with the birth of a healthy baby."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(pregnancy, carrying_one)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+   "atoms": [
+    "HasProperty(pregnancy, carrying_one)"
+   ]
+  },
+  {
+   "text": "Therefore carrying offspring from fertilization until birth results in a happy pregnancy.",
+   "atoms": [
+    "HasEffect(carrying_offspring_from, happy_pregnancy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore carrying offspring from fertilization until birth results in a happy pregnancy.",
+ "answer_atom": "HasEffect(carrying_offspring_from, happy_pregnancy)",
+ "raw_generation": "Pregnancy is the carrying of one or more offspring from fertilization until birth.\nTherefore carrying offspring from fertilization until birth results in a happy pregnancy.\n"
+}

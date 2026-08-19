@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JMSRU9HQITTC1M4VAQZ0NURLWJEVF",
+ "question": "most what are regulated by necessarily controlling uncertainty?",
+ "gold": "hormones",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hormones"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "stoma"
+  },
+  {
+   "label": "D",
+   "text": "cars"
+  },
+  {
+   "label": "E",
+   "text": "animals"
+  },
+  {
+   "label": "F",
+   "text": "motorcycles"
+  },
+  {
+   "label": "G",
+   "text": "navigation"
+  },
+  {
+   "label": "H",
+   "text": "safe driving"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Most hormones are regulated by feedback mechanisms.",
+  "Feedback mechanisms are necessary to control uncertainty."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hormones, regulated_by_feedback)"
+  ],
+  [
+   "HasProperty(feedback_mechanisms, necessary_control_uncertainty)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most hormones are regulated by feedback mechanisms.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_feedback)"
+   ]
+  },
+  {
+   "text": "Feedback mechanisms are necessary to control uncertainty.",
+   "atoms": [
+    "HasProperty(feedback_mechanisms, necessary_control_uncertainty)"
+   ]
+  },
+  {
+   "text": "Therefore feedback mechanisms are necessary to control uncertainty.",
+   "atoms": [
+    "HasProperty(feedback_mechanisms, necessary_control_uncertainty)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore feedback mechanisms are necessary to control uncertainty.",
+ "answer_atom": "HasProperty(feedback_mechanisms, necessary_control_uncertainty)",
+ "raw_generation": "Most hormones are regulated by feedback mechanisms.\nFeedback mechanisms are necessary to control uncertainty.\nTherefore feedback mechanisms are necessary to control uncertainty.\n"
+}

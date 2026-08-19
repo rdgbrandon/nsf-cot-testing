@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3MX2NQ3YC9TLK7Y6KOYEKELZQ835X9",
+ "question": "what involved in digestion occur mainly in the small intestine?",
+ "gold": "enzymes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "corn"
+  },
+  {
+   "label": "B",
+   "text": "nutrients"
+  },
+  {
+   "label": "C",
+   "text": "cells"
+  },
+  {
+   "label": "D",
+   "text": "foods"
+  },
+  {
+   "label": "E",
+   "text": "fish"
+  },
+  {
+   "label": "F",
+   "text": "enzymes"
+  },
+  {
+   "label": "G",
+   "text": "fats"
+  },
+  {
+   "label": "H",
+   "text": "vorticella"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Chemical digestion occurs mainly in the small intestine.",
+  "Enzymes are chemicals involved in digestion."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(enzymes, chemicals_involved_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Enzymes are chemicals involved in digestion.",
+   "atoms": [
+    "HasProperty(enzymes, chemicals_involved_in)"
+   ]
+  },
+  {
+   "text": "Chemical digestion occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore enzymes are involved in chemical digestion.",
+   "atoms": [
+    "HasProperty(enzymes, involved_in_chemical)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore enzymes are involved in chemical digestion.",
+ "answer_atom": "HasProperty(enzymes, involved_in_chemical)",
+ "raw_generation": "Enzymes are chemicals involved in digestion.\nChemical digestion occurs mainly in the small intestine.\nTherefore enzymes are involved in chemical digestion.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JV9LGBJWTDW6V9Y0TU95YLV0Y8GOV",
+ "question": "Which of the following can lower the temperature of the Earth?",
+ "gold": "cone volcanoes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "flying satellites"
+  },
+  {
+   "label": "B",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "C",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "D",
+   "text": "the richter scale"
+  },
+  {
+   "label": "E",
+   "text": "cone volcanoes"
+  },
+  {
+   "label": "F",
+   "text": "very complex"
+  },
+  {
+   "label": "G",
+   "text": "magnesium"
+  },
+  {
+   "label": "H",
+   "text": "moving plates"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Cone volcanoes are associated with thick lava and much ash."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "HasProperty(cone_volcanoes, associated_with_thick)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Cone volcanoes are associated with thick lava and much ash.",
+   "atoms": [
+    "HasProperty(cone_volcanoes, associated_with_thick)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+ "answer_atom": "not Causes(volcanic_ash_in, temperature_by_blocking)",
+ "raw_generation": "- volcanic ash in the atmosphere decreases the temperature by blocking the sun\n- Cone volcanoes are associated with thick lava and much ash.\nTherefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.\n"
+}

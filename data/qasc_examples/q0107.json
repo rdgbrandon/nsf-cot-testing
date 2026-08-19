@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Y5140Z9DXFSNMRU5H7RFA31SNFPID",
+ "question": "What is any surface that has not been sterilized likely to be covered with?",
+ "gold": "microscopic organisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "microscopic organisms"
+  },
+  {
+   "label": "B",
+   "text": "rocks"
+  },
+  {
+   "label": "C",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "D",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "E",
+   "text": "dermal & vascular tissue"
+  },
+  {
+   "label": "F",
+   "text": "water"
+  },
+  {
+   "label": "G",
+   "text": "tooth enamel"
+  },
+  {
+   "label": "H",
+   "text": "ice"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "Bacteria are the smallest of microscopic organisms."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  [
+   "HasProperty(bacteria, smallest_microscopic_organisms)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  },
+  {
+   "text": "Bacteria are the smallest of microscopic organisms.",
+   "atoms": [
+    "HasProperty(bacteria, smallest_microscopic_organisms)"
+   ]
+  },
+  {
+   "text": "Therefore any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore any surface that has not been sterilized is likely to be covered with bacteria.",
+ "answer_atom": "HasA(surface, not_sterilized_likely)",
+ "raw_generation": "Any surface that has not been sterilized is likely to be covered with bacteria.\nBacteria are the smallest of microscopic organisms.\nTherefore any surface that has not been sterilized is likely to be covered with bacteria.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3OE22WJIGINIWPN9ZBBUYIHM4F9QUD",
+ "question": "What is used to smooth drum sticks?",
+ "gold": "sandpaper",
+ "choices": [
+  {
+   "label": "A",
+   "text": "scratching it"
+  },
+  {
+   "label": "B",
+   "text": "keratin"
+  },
+  {
+   "label": "C",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "D",
+   "text": "hard tissue"
+  },
+  {
+   "label": "E",
+   "text": "drums"
+  },
+  {
+   "label": "F",
+   "text": "sandpaper"
+  },
+  {
+   "label": "G",
+   "text": "ice"
+  },
+  {
+   "label": "H",
+   "text": "dirt"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "Drum sticks are of wooden cane."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  [
+   "HasProperty(drum_sticks, wooden_cane)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Drum sticks are of wooden cane.",
+   "atoms": [
+    "HasProperty(drum_sticks, wooden_cane)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper is used to smooth drum sticks.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_drum_sticks)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper is used to smooth drum sticks.",
+ "answer_atom": "UsedFor(sandpaper, smooth_drum_sticks)",
+ "raw_generation": "Sandpaper is used to smooth wooden objects.\nDrum sticks are of wooden cane.\nTherefore sandpaper is used to smooth drum sticks.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DHE4R9OCWAIZOKTDVWCYLISEYO2GC",
+ "question": "How does volcanic ash in the air around the earth decrease the temperature?",
+ "gold": "blocking the sun",
+ "choices": [
+  {
+   "label": "A",
+   "text": "mild heating process"
+  },
+  {
+   "label": "B",
+   "text": "blocking the sun"
+  },
+  {
+   "label": "C",
+   "text": "magnifying the light"
+  },
+  {
+   "label": "D",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "E",
+   "text": "friction"
+  },
+  {
+   "label": "F",
+   "text": "after the snow melts"
+  },
+  {
+   "label": "G",
+   "text": "leaving the atmosphere"
+  },
+  {
+   "label": "H",
+   "text": "solidifying in the air"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "volcanic ash in the atmosphere decreases the temperature by blocking the sun",
+  "Atmosphere is the air around an object in space."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(volcanic_ash_in, temperature_by_blocking)"
+  ],
+  [
+   "HasProperty(atmosphere, air_around_object)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  },
+  {
+   "text": "Atmosphere is the air around an object in space.",
+   "atoms": [
+    "HasProperty(atmosphere, air_around_object)"
+   ]
+  },
+  {
+   "text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+   "atoms": [
+    "not Causes(volcanic_ash_in, temperature_by_blocking)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.",
+ "answer_atom": "not Causes(volcanic_ash_in, temperature_by_blocking)",
+ "raw_generation": "Volcanic ash in the atmosphere decreases the temperature by blocking the sun.\nAtmosphere is the air around an object in space.\nTherefore volcanic ash in the atmosphere decreases the temperature by blocking the sun.\n"
+}

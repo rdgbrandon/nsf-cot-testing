@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "39GAF6DQWRZUS0SSJMVKT3BXADX1VV",
+ "question": "Forest fires change what drastically?",
+ "gold": "ecosystems",
+ "choices": [
+  {
+   "label": "A",
+   "text": "danger"
+  },
+  {
+   "label": "B",
+   "text": "ecosystems"
+  },
+  {
+   "label": "C",
+   "text": "movement"
+  },
+  {
+   "label": "D",
+   "text": "water"
+  },
+  {
+   "label": "E",
+   "text": "destruction"
+  },
+  {
+   "label": "F",
+   "text": "road bends"
+  },
+  {
+   "label": "G",
+   "text": "fire"
+  },
+  {
+   "label": "H",
+   "text": "thunder"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Forest fires are examples of wildfires."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "HasProperty(forest_fires, examples_wildfires)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Forest fires are examples of wildfires.",
+   "atoms": [
+    "HasProperty(forest_fires, examples_wildfires)"
+   ]
+  },
+  {
+   "text": "Wildfires change an ecosystem drastically.",
+   "atoms": [
+    "Causes(wildfires, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Therefore forest fires change ecosystems drastically.",
+   "atoms": [
+    "Causes(forest_fires, ecosystems_drastically)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore forest fires change ecosystems drastically.",
+ "answer_atom": "Causes(forest_fires, ecosystems_drastically)",
+ "raw_generation": "Forest fires are examples of wildfires.\nWildfires change an ecosystem drastically.\nTherefore forest fires change ecosystems drastically.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3FE7TXL1LIM9CDE7GR1OSZMU74J2QI",
+ "question": "What can butter lead to?",
+ "gold": "Heart disease",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Heart disease"
+  },
+  {
+   "label": "B",
+   "text": "air pollution"
+  },
+  {
+   "label": "C",
+   "text": "reproduction"
+  },
+  {
+   "label": "D",
+   "text": "destruction"
+  },
+  {
+   "label": "E",
+   "text": "religion"
+  },
+  {
+   "label": "F",
+   "text": "trees"
+  },
+  {
+   "label": "G",
+   "text": "heating"
+  },
+  {
+   "label": "H",
+   "text": "Tooth pain"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "Some fats are more likely to cause heart disease."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  [
+   "Causes(fats_more_likely, heart_disease)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Some fats are more likely to cause heart disease.",
+   "atoms": [
+    "Causes(fats_more_likely, heart_disease)"
+   ]
+  },
+  {
+   "text": "Therefore butter can lead to heart disease.",
+   "atoms": [
+    "Causes(butter, heart_disease)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter can lead to heart disease.",
+ "answer_atom": "Causes(butter, heart_disease)",
+ "raw_generation": "Butter is a fat that is a solid at room temperature.\nSome fats are more likely to cause heart disease.\nTherefore butter can lead to heart disease.\n"
+}

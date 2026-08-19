@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3RJSC4XJ10TDNHSVHC97B0YOR6G05S",
+ "question": "what control hormones?",
+ "gold": "enzymes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "ibuprofen"
+  },
+  {
+   "label": "B",
+   "text": "cells"
+  },
+  {
+   "label": "C",
+   "text": "kinase"
+  },
+  {
+   "label": "D",
+   "text": "sunlight"
+  },
+  {
+   "label": "E",
+   "text": "enzymes"
+  },
+  {
+   "label": "F",
+   "text": "animals"
+  },
+  {
+   "label": "G",
+   "text": "blood"
+  },
+  {
+   "label": "H",
+   "text": "mammals"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Most hormones are regulated by feedback mechanisms.",
+  "Hormonal production is regulated by enzymes."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hormones, regulated_by_feedback)"
+  ],
+  [
+   "HasProperty(hormonal_production, regulated_by_enzymes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hormonal production is regulated by enzymes.",
+   "atoms": [
+    "HasProperty(hormonal_production, regulated_by_enzymes)"
+   ]
+  },
+  {
+   "text": "Enzymes are proteins that regulate hormones.",
+   "atoms": [
+    "HasProperty(enzymes, proteins_regulate_hormones)"
+   ]
+  },
+  {
+   "text": "Therefore hormones are regulated by proteins.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_proteins)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hormones are regulated by proteins.",
+ "answer_atom": "HasProperty(hormones, regulated_by_proteins)",
+ "raw_generation": "Hormonal production is regulated by enzymes.\nEnzymes are proteins that regulate hormones.\nTherefore hormones are regulated by proteins.\n"
+}

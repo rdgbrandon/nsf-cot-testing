@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "39PAAFCODMZV1K41L5FUZ9US1OATV1",
+ "question": "What can destroy towns?",
+ "gold": "Lightning",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Lightning"
+  },
+  {
+   "label": "B",
+   "text": "erosion"
+  },
+  {
+   "label": "C",
+   "text": "libraries"
+  },
+  {
+   "label": "D",
+   "text": "trucks"
+  },
+  {
+   "label": "E",
+   "text": "An airplane."
+  },
+  {
+   "label": "F",
+   "text": "planes"
+  },
+  {
+   "label": "G",
+   "text": "priests"
+  },
+  {
+   "label": "H",
+   "text": "Car accidents"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Until the town was destroyed by the forest fire."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Until the town was destroyed by the forest fire.",
+   "atoms": []
+  },
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Therefore lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lightning can cause a forest fire.",
+ "answer_atom": "Causes(lightning_can, forest_fire)",
+ "raw_generation": "Until the town was destroyed by the forest fire.\nLightning can cause a forest fire.\nTherefore lightning can cause a forest fire.\n"
+}

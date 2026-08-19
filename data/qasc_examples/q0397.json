@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z7ISHFUH0UTCKHNJ4T2TJB104M8Z7",
+ "question": "When is growth faster?",
+ "gold": "infancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "adulthood"
+  },
+  {
+   "label": "B",
+   "text": "sponges"
+  },
+  {
+   "label": "C",
+   "text": "when breasts develop"
+  },
+  {
+   "label": "D",
+   "text": "86400"
+  },
+  {
+   "label": "E",
+   "text": "angiosperm"
+  },
+  {
+   "label": "F",
+   "text": "when menstruation stops"
+  },
+  {
+   "label": "G",
+   "text": "corn"
+  },
+  {
+   "label": "H",
+   "text": "infancy"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Growth is faster during infancy than it is during puberty.",
+  "Breasts develop during puberty ."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(growth, faster_during_infancy)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Growth is faster during infancy than it is during puberty.",
+   "atoms": [
+    "HasProperty(growth, faster_during_infancy)"
+   ]
+  },
+  {
+   "text": "Therefore growth is faster during infancy than it is during puberty.",
+   "atoms": [
+    "HasProperty(growth, faster_during_infancy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore growth is faster during infancy than it is during puberty.",
+ "answer_atom": "HasProperty(growth, faster_during_infancy)",
+ "raw_generation": "Growth is faster during infancy than it is during puberty.\nBreasts develop during puberty.\nTherefore growth is faster during infancy than it is during puberty.\n"
+}

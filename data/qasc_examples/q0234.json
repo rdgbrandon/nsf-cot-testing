@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3A4NIXBJ76YOSK2NY4CCQM1YHNHLMP",
+ "question": "What causes refraction of sound waves?",
+ "gold": "Differences in speed",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Decreasing the volume"
+  },
+  {
+   "label": "B",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "C",
+   "text": "islets of Langerhans"
+  },
+  {
+   "label": "D",
+   "text": "a surface not sterilized"
+  },
+  {
+   "label": "E",
+   "text": "Differences in speed"
+  },
+  {
+   "label": "F",
+   "text": "Speed of light not constant"
+  },
+  {
+   "label": "G",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "H",
+   "text": "Natural magnetism"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "the type of material through which sound passes changes the speed at which sound travels",
+  "Refraction is the effect on a wave when there are changes in a medium."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(type_material_through, speed_at_which)"
+  ],
+  [
+   "Causes(refraction_effect_on, in_medium)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "The type of material through which sound passes changes the speed at which sound travels.",
+   "atoms": [
+    "Causes(type_material_through, speed_at_which)"
+   ]
+  },
+  {
+   "text": "Refraction is the effect on a wave when there are changes in a medium.",
+   "atoms": [
+    "Causes(refraction_effect_on, in_medium)"
+   ]
+  },
+  {
+   "text": "Therefore the type of material through which sound passes changes the speed at which sound travels.",
+   "atoms": [
+    "Causes(type_material_through, speed_at_which)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the type of material through which sound passes changes the speed at which sound travels.",
+ "answer_atom": "Causes(type_material_through, speed_at_which)",
+ "raw_generation": "The type of material through which sound passes changes the speed at which sound travels.\nRefraction is the effect on a wave when there are changes in a medium.\nTherefore the type of material through which sound passes changes the speed at which sound travels.\n"
+}

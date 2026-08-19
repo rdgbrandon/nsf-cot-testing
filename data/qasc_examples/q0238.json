@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "35GCEFQ6I5N7BNBH7NY6223QJQT3ZO",
+ "question": "What are produced to fight allergens?",
+ "gold": "antibodies",
+ "choices": [
+  {
+   "label": "A",
+   "text": "oxidizers"
+  },
+  {
+   "label": "B",
+   "text": "bacteria"
+  },
+  {
+   "label": "C",
+   "text": "flagella"
+  },
+  {
+   "label": "D",
+   "text": "antibodies"
+  },
+  {
+   "label": "E",
+   "text": "red blood cells"
+  },
+  {
+   "label": "F",
+   "text": "enzymes"
+  },
+  {
+   "label": "G",
+   "text": "hormones"
+  },
+  {
+   "label": "H",
+   "text": "orange"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Any antigen that causes an allergy is called an allergen.",
+  "Antibodies are produced to fight antigens."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(antigen, allergy_called_allergen)"
+  ],
+  [
+   "HasProperty(antibodies, produced_fight_antigens)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Antibodies are produced to fight allergens.",
+   "atoms": [
+    "HasProperty(antibodies, produced_fight_allergens)"
+   ]
+  },
+  {
+   "text": "Antigens are produced to cause allergies.",
+   "atoms": [
+    "Causes(antigens_produced, allergies)"
+   ]
+  },
+  {
+   "text": "Therefore antibodies are produced to fight antigens.",
+   "atoms": [
+    "HasProperty(antibodies, produced_fight_antigens)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore antibodies are produced to fight antigens.",
+ "answer_atom": "HasProperty(antibodies, produced_fight_antigens)",
+ "raw_generation": "Antibodies are produced to fight allergens.\nAntigens are produced to cause allergies.\nTherefore antibodies are produced to fight antigens.\n"
+}

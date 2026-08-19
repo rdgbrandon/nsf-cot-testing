@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LS2AMNW5FPNJK3C3PZLZCPX73AQOU",
+ "question": "What can measure pounds?",
+ "gold": "a scale",
+ "choices": [
+  {
+   "label": "A",
+   "text": "animals"
+  },
+  {
+   "label": "B",
+   "text": "lamphreys"
+  },
+  {
+   "label": "C",
+   "text": "a mouse"
+  },
+  {
+   "label": "D",
+   "text": "a ruler"
+  },
+  {
+   "label": "E",
+   "text": "humans"
+  },
+  {
+   "label": "F",
+   "text": "surveyor"
+  },
+  {
+   "label": "G",
+   "text": "a scale"
+  },
+  {
+   "label": "H",
+   "text": "a microscope"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a scale is used for measuring weight",
+  "Dimensions are in inches, weights in pounds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(scale, measuring_weight)"
+  ],
+  [
+   "HasProperty(dimensions, in_inches_weights)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a scale is used for measuring weight",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  },
+  {
+   "text": "Dimensions are in inches, weights in pounds.",
+   "atoms": [
+    "HasProperty(dimensions, in_inches_weights)"
+   ]
+  },
+  {
+   "text": "Therefore a scale is used for measuring weight.",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a scale is used for measuring weight.",
+ "answer_atom": "UsedFor(scale, measuring_weight)",
+ "raw_generation": "a scale is used for measuring weight\nDimensions are in inches, weights in pounds.\nTherefore a scale is used for measuring weight.\n"
+}

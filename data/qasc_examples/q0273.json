@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NXNZ5RS1AWA6FUR517X2VDD8RL79F",
+ "question": "What determines skin color?",
+ "gold": "Two or more sets of alleles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Preference"
+  },
+  {
+   "label": "B",
+   "text": "Two or more sets of alleles"
+  },
+  {
+   "label": "C",
+   "text": "specialized cells"
+  },
+  {
+   "label": "D",
+   "text": "single cell microorganisms"
+  },
+  {
+   "label": "E",
+   "text": "Location of birth"
+  },
+  {
+   "label": "F",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "G",
+   "text": "Only one allele"
+  },
+  {
+   "label": "H",
+   "text": "tissue made of chondrocytes"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Polygenic inheritance occurs when one trait is governed by two or more sets of alleles."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(polygenic_inheritance_occurs, governed_by_two)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Polygenic inheritance occurs when one trait is governed by two or more sets of alleles.",
+   "atoms": [
+    "HasProperty(polygenic_inheritance_occurs, governed_by_two)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is governed by two or more sets of alleles.",
+   "atoms": [
+    "HasProperty(skin_color, governed_by_two)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is governed by two or more sets of alleles.",
+ "answer_atom": "HasProperty(skin_color, governed_by_two)",
+ "raw_generation": "Skin color is a polygenic trait.\nPolygenic inheritance occurs when one trait is governed by two or more sets of alleles.\nTherefore skin color is governed by two or more sets of alleles.\n"
+}

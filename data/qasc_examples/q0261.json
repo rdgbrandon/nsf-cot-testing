@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "31T4R4OBOSFC4D1UHLHO4LELEWXC7E",
+ "question": "What is controlled by two or more genes?",
+ "gold": "skin color",
+ "choices": [
+  {
+   "label": "A",
+   "text": "humans"
+  },
+  {
+   "label": "B",
+   "text": "black widows"
+  },
+  {
+   "label": "C",
+   "text": "insects"
+  },
+  {
+   "label": "D",
+   "text": "chin fissure"
+  },
+  {
+   "label": "E",
+   "text": "wild canines"
+  },
+  {
+   "label": "F",
+   "text": "flagella"
+  },
+  {
+   "label": "G",
+   "text": "enzymes"
+  },
+  {
+   "label": "H",
+   "text": "skin color"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Polygenic traits are controled by two or more genes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(polygenic_traits, controled_by_two)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Polygenic traits are controled by two or more genes.",
+   "atoms": [
+    "HasProperty(polygenic_traits, controled_by_two)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is controled by two or more genes.",
+   "atoms": [
+    "HasProperty(skin_color, controled_by_two)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is controled by two or more genes.",
+ "answer_atom": "HasProperty(skin_color, controled_by_two)",
+ "raw_generation": "Skin color is a polygenic trait.\nPolygenic traits are controled by two or more genes.\nTherefore skin color is controled by two or more genes.\n"
+}

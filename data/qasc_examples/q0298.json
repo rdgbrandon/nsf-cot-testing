@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3LO69W1SU3CO0A61N1EHDHH1BA4LGO",
+ "question": "what are used for transportation?",
+ "gold": "motorcycles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "weathering"
+  },
+  {
+   "label": "B",
+   "text": "motorcycles"
+  },
+  {
+   "label": "C",
+   "text": "lamphreys"
+  },
+  {
+   "label": "D",
+   "text": "the sun"
+  },
+  {
+   "label": "E",
+   "text": "backbones"
+  },
+  {
+   "label": "F",
+   "text": "clouds"
+  },
+  {
+   "label": "G",
+   "text": "Chemicals"
+  },
+  {
+   "label": "H",
+   "text": "aquatic animals"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a vehicle is used for transportation",
+  "Motorcycles are, for the most part, single occupant vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, transportation)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a vehicle is used for transportation",
+   "atoms": [
+    "UsedFor(vehicle, transportation)"
+   ]
+  },
+  {
+   "text": "Motorcycles are, for the most part, single occupant vehicles.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore motorcycles are used for transportation.",
+   "atoms": [
+    "UsedFor(motorcycles, transportation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore motorcycles are used for transportation.",
+ "answer_atom": "UsedFor(motorcycles, transportation)",
+ "raw_generation": "a vehicle is used for transportation\nMotorcycles are, for the most part, single occupant vehicles.\nTherefore motorcycles are used for transportation.\n"
+}

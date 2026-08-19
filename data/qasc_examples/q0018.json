@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "384PI804XS0ETJQ6T8MF4B8GQ76S0N",
+ "question": "What causes a greater chance of rain?",
+ "gold": "Low pressure",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Low humidity"
+  },
+  {
+   "label": "B",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "C",
+   "text": "trees and flowers"
+  },
+  {
+   "label": "D",
+   "text": "Drought"
+  },
+  {
+   "label": "E",
+   "text": "Being over land"
+  },
+  {
+   "label": "F",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "G",
+   "text": "Low pressure"
+  },
+  {
+   "label": "H",
+   "text": "road bends"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Low pressure is generally associated with cloudy or stormy weather."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "HasProperty(low_pressure, associated_with_cloudy)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Low pressure is generally associated with cloudy or stormy weather.",
+   "atoms": [
+    "HasProperty(low_pressure, associated_with_cloudy)"
+   ]
+  },
+  {
+   "text": "Therefore low pressure causes cloudy or stormy weather.",
+   "atoms": [
+    "Causes(low_pressure, cloudy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore low pressure causes cloudy or stormy weather.",
+ "answer_atom": "Causes(low_pressure, cloudy)",
+ "raw_generation": "Low pressure is generally associated with cloudy or stormy weather.\nTherefore low pressure causes cloudy or stormy weather.\n"
+}

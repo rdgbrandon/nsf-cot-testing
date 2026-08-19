@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3MD9PLUKKIDEFR4RP6ILBG1W01AZNQ",
+ "question": "What can be used to smooth a table?",
+ "gold": "Sandpaper",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Wax paper"
+  },
+  {
+   "label": "B",
+   "text": "Sponge"
+  },
+  {
+   "label": "C",
+   "text": "lamphreys"
+  },
+  {
+   "label": "D",
+   "text": "Tissue"
+  },
+  {
+   "label": "E",
+   "text": "Sandpaper"
+  },
+  {
+   "label": "F",
+   "text": "scratching it"
+  },
+  {
+   "label": "G",
+   "text": "keratin"
+  },
+  {
+   "label": "H",
+   "text": "tiny hairs"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "All objects, even wooden tables, are made up of molecules which vibrate to create their mass."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  [
+   "HasProperty(objects_even_wooden, made_up_molecules)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All objects, even wooden tables, are made up of molecules which vibrate to create their mass.",
+   "atoms": [
+    "HasProperty(objects_even_wooden, made_up_molecules)"
+   ]
+  },
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper can be used to smooth wooden objects.",
+   "atoms": [
+    "CapableOf(sandpaper, used_smooth_wooden)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper can be used to smooth wooden objects.",
+ "answer_atom": "CapableOf(sandpaper, used_smooth_wooden)",
+ "raw_generation": "All objects, even wooden tables, are made up of molecules which vibrate to create their mass.\nSandpaper is used to smooth wooden objects.\nTherefore sandpaper can be used to smooth wooden objects.\n"
+}

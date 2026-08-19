@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3A1PQ49WVHGPAZX8EXEGE2KOSV31H6",
+ "question": "What causes metal surface to become orange?",
+ "gold": "water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "storms"
+  },
+  {
+   "label": "B",
+   "text": "heat"
+  },
+  {
+   "label": "C",
+   "text": "fires"
+  },
+  {
+   "label": "D",
+   "text": "wind"
+  },
+  {
+   "label": "E",
+   "text": "antigen"
+  },
+  {
+   "label": "F",
+   "text": "pigment"
+  },
+  {
+   "label": "G",
+   "text": "water"
+  },
+  {
+   "label": "H",
+   "text": "light"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "when a metal rusts , that metal becomes orange on the surface",
+  "Water cause parts to rust, and even a very small amount of rust can damage injectors."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "Causes(water, parts_rust)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When a metal rusts , that metal becomes orange on the surface.",
+   "atoms": []
+  },
+  {
+   "text": "Water cause parts to rust, and even a very small amount of rust can damage injectors.",
+   "atoms": [
+    "Causes(water, parts_rust)"
+   ]
+  },
+  {
+   "text": "Therefore water causes parts to rust, and even a very small amount of rust can damage injectors.",
+   "atoms": [
+    "Causes(water, parts_rust)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore water causes parts to rust, and even a very small amount of rust can damage injectors.",
+ "answer_atom": "Causes(water, parts_rust)",
+ "raw_generation": "When a metal rusts , that metal becomes orange on the surface.\nWater cause parts to rust, and even a very small amount of rust can damage injectors.\nTherefore water causes parts to rust, and even a very small amount of rust can damage injectors.\n"
+}

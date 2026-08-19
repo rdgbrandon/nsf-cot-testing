@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "39GHHAVOMFQ2T4PHPF03OD76QJ2J4O",
+ "question": "how many cm in a meter?",
+ "gold": "100",
+ "choices": [
+  {
+   "label": "A",
+   "text": "feet"
+  },
+  {
+   "label": "B",
+   "text": "16"
+  },
+  {
+   "label": "C",
+   "text": "17"
+  },
+  {
+   "label": "D",
+   "text": "100"
+  },
+  {
+   "label": "E",
+   "text": "hole"
+  },
+  {
+   "label": "F",
+   "text": "inches"
+  },
+  {
+   "label": "G",
+   "text": "bar"
+  },
+  {
+   "label": "H",
+   "text": "weight"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "Meter stick is 100 cm."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(meter_stick, 100_cm)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a meter stick is used to measure distance",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "Meter stick is 100 cm.",
+   "atoms": [
+    "HasProperty(meter_stick, 100_cm)"
+   ]
+  }
+ ],
+ "answer_text": "Meter stick is 100 cm.",
+ "answer_atom": "HasProperty(meter_stick, 100_cm)",
+ "raw_generation": "a meter stick is used to measure distance\nMeter stick is 100 cm.\nTherefore 100 cm in a meter.\n"
+}

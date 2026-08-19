@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3T111IHZ5EPKOYE6EF537C4DMZN9RT",
+ "question": "The West experiences drastic changes to its what",
+ "gold": "ecosystem",
+ "choices": [
+  {
+   "label": "A",
+   "text": "interior"
+  },
+  {
+   "label": "B",
+   "text": "backbones"
+  },
+  {
+   "label": "C",
+   "text": "homeostasis"
+  },
+  {
+   "label": "D",
+   "text": "tissue"
+  },
+  {
+   "label": "E",
+   "text": "moving plates"
+  },
+  {
+   "label": "F",
+   "text": "communication"
+  },
+  {
+   "label": "G",
+   "text": "ecosystem"
+  },
+  {
+   "label": "H",
+   "text": "Phylogeny"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Wildfires scorch the West."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a wildfire changes an ecosystem drastically",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Therefore the West experiences drastic changes to its ecosystem.",
+   "atoms": [
+    "Causes(west_experiences_drastic, its_ecosystem)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the West experiences drastic changes to its ecosystem.",
+ "answer_atom": "Causes(west_experiences_drastic, its_ecosystem)",
+ "raw_generation": "a wildfire changes an ecosystem drastically\nTherefore the West experiences drastic changes to its ecosystem.\n"
+}

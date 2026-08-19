@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LO69W1SU3CO0A61N1EHDHH1KWYGLU",
+ "question": "Managing the body's stress is regulated by what?",
+ "gold": "feedback mechanisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "small computers"
+  },
+  {
+   "label": "B",
+   "text": "Two or more sets of alleles"
+  },
+  {
+   "label": "C",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "several genes"
+  },
+  {
+   "label": "F",
+   "text": "little pills"
+  },
+  {
+   "label": "G",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "H",
+   "text": "daily medication"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Most hormones are regulated by feedback mechanisms.",
+  "Hormones help the body manage stress."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hormones, regulated_by_feedback)"
+  ],
+  [
+   "Causes(hormones, body_manage_stress)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most hormones are regulated by feedback mechanisms.",
+   "atoms": [
+    "HasProperty(hormones, regulated_by_feedback)"
+   ]
+  },
+  {
+   "text": "Hormones help the body manage stress.",
+   "atoms": [
+    "Causes(hormones, body_manage_stress)"
+   ]
+  },
+  {
+   "text": "Therefore hormones help the body manage stress.",
+   "atoms": [
+    "Causes(hormones, body_manage_stress)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hormones help the body manage stress.",
+ "answer_atom": "Causes(hormones, body_manage_stress)",
+ "raw_generation": "Most hormones are regulated by feedback mechanisms.\nHormones help the body manage stress.\nTherefore hormones help the body manage stress.\n"
+}

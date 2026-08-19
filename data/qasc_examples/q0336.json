@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3S06PH7KSR38YJS6S1VQNH5QXOD1D3",
+ "question": "Where does skin color come from?",
+ "gold": "It's inherited from genes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tissue made of chondrocytes"
+  },
+  {
+   "label": "B",
+   "text": "Nobody knows"
+  },
+  {
+   "label": "C",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "D",
+   "text": "It's a choice"
+  },
+  {
+   "label": "E",
+   "text": "Exposure to oxygen and water"
+  },
+  {
+   "label": "F",
+   "text": "It's randomized"
+  },
+  {
+   "label": "G",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "H",
+   "text": "last stage before adulthood"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Polygenic inheritance Polygenic traits are controlled by an unknown number of genes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(polygenic_inheritance_polygenic, controlled_by_unknown)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Polygenic inheritance Polygenic traits are controlled by an unknown number of genes.",
+   "atoms": [
+    "HasProperty(polygenic_inheritance_polygenic, controlled_by_unknown)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is controlled by an unknown number of genes.",
+   "atoms": [
+    "HasProperty(skin_color, controlled_by_unknown)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is controlled by an unknown number of genes.",
+ "answer_atom": "HasProperty(skin_color, controlled_by_unknown)",
+ "raw_generation": "Skin color is a polygenic trait.\nPolygenic inheritance Polygenic traits are controlled by an unknown number of genes.\nTherefore skin color is controlled by an unknown number of genes.\n"
+}

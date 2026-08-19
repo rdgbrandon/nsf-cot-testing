@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3M0NZ3JDP1XAP2YLL6MZHZ1AVDMZ5S",
+ "question": "What is used to keep time?",
+ "gold": "watch",
+ "choices": [
+  {
+   "label": "A",
+   "text": "compass"
+  },
+  {
+   "label": "B",
+   "text": "rain gauge"
+  },
+  {
+   "label": "C",
+   "text": "insulin"
+  },
+  {
+   "label": "D",
+   "text": "log"
+  },
+  {
+   "label": "E",
+   "text": "a scale"
+  },
+  {
+   "label": "F",
+   "text": "watch"
+  },
+  {
+   "label": "G",
+   "text": "CPU"
+  },
+  {
+   "label": "H",
+   "text": "barometer"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a stopwatch is used to measure time",
+  "Time can be measured with a clock or watch."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(stopwatch, measure_time)"
+  ],
+  [
+   "CapableOf(time, measured_with_clock)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a stopwatch is used to measure time",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  },
+  {
+   "text": "Time can be measured with a clock or watch.",
+   "atoms": [
+    "CapableOf(time, measured_with_clock)"
+   ]
+  },
+  {
+   "text": "Therefore a clock or watch is used to keep time.",
+   "atoms": [
+    "UsedFor(clock, keep_time)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a clock or watch is used to keep time.",
+ "answer_atom": "UsedFor(clock, keep_time)",
+ "raw_generation": "a stopwatch is used to measure time\nTime can be measured with a clock or watch.\nTherefore a clock or watch is used to keep time.\n"
+}

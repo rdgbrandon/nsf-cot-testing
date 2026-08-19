@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JPSL1DZ5SYDEJWJDE2MUNANG6PANR",
+ "question": "Sperm are deposited in the vagina during what?",
+ "gold": "procreation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "procrastination"
+  },
+  {
+   "label": "B",
+   "text": "deviation"
+  },
+  {
+   "label": "C",
+   "text": "adolescence"
+  },
+  {
+   "label": "D",
+   "text": "amount of heat"
+  },
+  {
+   "label": "E",
+   "text": "minutes"
+  },
+  {
+   "label": "F",
+   "text": "coelenterates"
+  },
+  {
+   "label": "G",
+   "text": "union"
+  },
+  {
+   "label": "H",
+   "text": "procreation"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "Sexual union is for pleasure and closeness and for procreation."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(sexual_union, for_pleasure)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "Sexual union is for pleasure and closeness and for procreation.",
+   "atoms": [
+    "HasProperty(sexual_union, for_pleasure)"
+   ]
+  },
+  {
+   "text": "Therefore sexual union is for pleasure and closeness and for procreation.",
+   "atoms": [
+    "HasProperty(sexual_union, for_pleasure)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sexual union is for pleasure and closeness and for procreation.",
+ "answer_atom": "HasProperty(sexual_union, for_pleasure)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nSexual union is for pleasure and closeness and for procreation.\nTherefore sexual union is for pleasure and closeness and for procreation.\n"
+}

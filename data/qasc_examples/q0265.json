@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3V0Z7YWSIYZ1HLAO2QVYYML2OL9V2U",
+ "question": "What are aquatic animals?",
+ "gold": "jellyfish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Pelycosaur"
+  },
+  {
+   "label": "B",
+   "text": "candy"
+  },
+  {
+   "label": "C",
+   "text": "water"
+  },
+  {
+   "label": "D",
+   "text": "angiosperm"
+  },
+  {
+   "label": "E",
+   "text": "weater"
+  },
+  {
+   "label": "F",
+   "text": "jellyfish"
+  },
+  {
+   "label": "G",
+   "text": "arachnids"
+  },
+  {
+   "label": "H",
+   "text": "cookies"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "All cnidarians are aquatic.",
+  "Cnidarians include jellyfish and anemones."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, aquatic)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "All cnidarians are aquatic.",
+   "atoms": [
+    "HasProperty(cnidarians, aquatic)"
+   ]
+  },
+  {
+   "text": "Therefore all cnidarians are aquatic.",
+   "atoms": [
+    "HasProperty(cnidarians, aquatic)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore all cnidarians are aquatic.",
+ "answer_atom": "HasProperty(cnidarians, aquatic)",
+ "raw_generation": "All cnidarians are aquatic.\nCnidarians include jellyfish and anemones.\nTherefore all cnidarians are aquatic.\n"
+}

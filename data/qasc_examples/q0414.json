@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3XC1O3LBOSLS5FS771DOC0WQBYKLT3",
+ "question": "What is necessary to measure the hardness of materials?",
+ "gold": "scratching",
+ "choices": [
+  {
+   "label": "A",
+   "text": "treatment"
+  },
+  {
+   "label": "B",
+   "text": "tapping"
+  },
+  {
+   "label": "C",
+   "text": "rubbing"
+  },
+  {
+   "label": "D",
+   "text": "tasting"
+  },
+  {
+   "label": "E",
+   "text": "lamphreys"
+  },
+  {
+   "label": "F",
+   "text": "scratching"
+  },
+  {
+   "label": "G",
+   "text": "strength"
+  },
+  {
+   "label": "H",
+   "text": "potassium"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Travel is required as necessary."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "HasProperty(travel, required_as_necessary)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Travel is required as necessary.",
+   "atoms": [
+    "HasProperty(travel, required_as_necessary)"
+   ]
+  },
+  {
+   "text": "Measuring the hardness of materials requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_materials, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Therefore measuring the hardness of materials requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_materials, scratching_materials)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring the hardness of materials requires scratching those materials.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_materials, scratching_materials)",
+ "raw_generation": "Travel is required as necessary.\nMeasuring the hardness of materials requires scratching those materials.\nTherefore measuring the hardness of materials requires scratching those materials.\n"
+}

@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3NAPMVF0ZWEZ6V9SKSSIS85Z0PF72X",
+ "question": "When people look around everyday, they require what?",
+ "gold": "light",
+ "choices": [
+  {
+   "label": "A",
+   "text": "heat"
+  },
+  {
+   "label": "B",
+   "text": "paranoia"
+  },
+  {
+   "label": "C",
+   "text": "pigment"
+  },
+  {
+   "label": "D",
+   "text": "music"
+  },
+  {
+   "label": "E",
+   "text": "light"
+  },
+  {
+   "label": "F",
+   "text": "hue"
+  },
+  {
+   "label": "G",
+   "text": "water"
+  },
+  {
+   "label": "H",
+   "text": "friends"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "seeing requires light",
+  "When people look around everyday, they see color."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(seeing, light)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "When people look around everyday, they require light.",
+   "atoms": [
+    "HasPrerequisite(when_people_look, light)"
+   ]
+  },
+  {
+   "text": "Therefore people require light to see color.",
+   "atoms": [
+    "HasPrerequisite(people, light_see_color)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore people require light to see color.",
+ "answer_atom": "HasPrerequisite(people, light_see_color)",
+ "raw_generation": "When people look around everyday, they require light.\nWhen people look around everyday, they see color.\nTherefore people require light to see color.\n"
+}

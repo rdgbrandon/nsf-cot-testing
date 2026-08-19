@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZSY5X72NXANVLICG4OL42Z23NGORT",
+ "question": "Seat belts are used for what in during crashes for passengers?",
+ "gold": "avoiding injuries",
+ "choices": [
+  {
+   "label": "A",
+   "text": "filing lawsuits"
+  },
+  {
+   "label": "B",
+   "text": "creating injuries"
+  },
+  {
+   "label": "C",
+   "text": "medical reasons"
+  },
+  {
+   "label": "D",
+   "text": "safe driving"
+  },
+  {
+   "label": "E",
+   "text": "getting arrested"
+  },
+  {
+   "label": "F",
+   "text": "safe operation"
+  },
+  {
+   "label": "G",
+   "text": "avoiding injuries"
+  },
+  {
+   "label": "H",
+   "text": "how they move"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "seat belts are used for preventing injuries to passengers in cars",
+  "Many injuries in crashes are caused by unbelted passengers colliding with other people in the car."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seat_belts, preventing_injuries_passengers)"
+  ],
+  [
+   "Causes(unbelted_passengers_colliding, injuries_in_crashes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Seat belts are used for preventing injuries to passengers in cars.",
+   "atoms": [
+    "UsedFor(seat_belts, preventing_injuries_passengers)"
+   ]
+  },
+  {
+   "text": "Seat belts are used to prevent injuries to passengers in cars.",
+   "atoms": [
+    "not Causes(seat_belts_used, injuries_passengers_in)"
+   ]
+  },
+  {
+   "text": "Therefore seat belts are used to prevent injuries to passengers in cars.",
+   "atoms": [
+    "not Causes(seat_belts_used, injuries_passengers_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore seat belts are used to prevent injuries to passengers in cars.",
+ "answer_atom": "not Causes(seat_belts_used, injuries_passengers_in)",
+ "raw_generation": "Seat belts are used for preventing injuries to passengers in cars.\nSeat belts are used to prevent injuries to passengers in cars.\nTherefore seat belts are used to prevent injuries to passengers in cars.\n"
+}

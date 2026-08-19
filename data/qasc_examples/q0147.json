@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "373ERPL3YO738DNKCLAKYC5P6GZTRW",
+ "question": "What does a wildfire change drastically?",
+ "gold": "A neighborhood in nature.",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "B",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "C",
+   "text": "Fire"
+  },
+  {
+   "label": "D",
+   "text": "Rocks"
+  },
+  {
+   "label": "E",
+   "text": "A neighborhood in nature."
+  },
+  {
+   "label": "F",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "G",
+   "text": "Change"
+  },
+  {
+   "label": "H",
+   "text": "single cell microorganisms"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "An ecosystem is like a neighborhood in nature."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "HasProperty(ecosystem, like_neighborhood_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An ecosystem is like a neighborhood in nature.",
+   "atoms": [
+    "HasProperty(ecosystem, like_neighborhood_in)"
+   ]
+  },
+  {
+   "text": "A wildfire changes an ecosystem drastically.",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Therefore a wildfire changes an ecosystem drastically.",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a wildfire changes an ecosystem drastically.",
+ "answer_atom": "Causes(wildfire, ecosystem_drastically)",
+ "raw_generation": "An ecosystem is like a neighborhood in nature.\nA wildfire changes an ecosystem drastically.\nTherefore a wildfire changes an ecosystem drastically.\n"
+}

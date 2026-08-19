@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3SB5N7Y3O33B3EHFY8SYFXPD6DPG06",
+ "question": "What are released into the surrounding water through the osculum?",
+ "gold": "male gametes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "B",
+   "text": "precipitation"
+  },
+  {
+   "label": "C",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "D",
+   "text": "water vapor"
+  },
+  {
+   "label": "E",
+   "text": "melanin content"
+  },
+  {
+   "label": "F",
+   "text": "male gametes"
+  },
+  {
+   "label": "G",
+   "text": "irritants"
+  },
+  {
+   "label": "H",
+   "text": "flagella"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Sperm are released into the surrounding water through the osculum.",
+  "Male gametes are sperm."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, released_into_surrounding)"
+  ],
+  [
+   "HasProperty(male_gametes, sperm)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are released into the surrounding water through the osculum.",
+   "atoms": [
+    "HasProperty(sperm, released_into_surrounding)"
+   ]
+  },
+  {
+   "text": "Male gametes are sperm.",
+   "atoms": [
+    "HasProperty(male_gametes, sperm)"
+   ]
+  },
+  {
+   "text": "Therefore sperm are released into the surrounding water through the osculum.",
+   "atoms": [
+    "HasProperty(sperm, released_into_surrounding)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sperm are released into the surrounding water through the osculum.",
+ "answer_atom": "HasProperty(sperm, released_into_surrounding)",
+ "raw_generation": "Sperm are released into the surrounding water through the osculum.\nMale gametes are sperm.\nTherefore sperm are released into the surrounding water through the osculum.\n"
+}

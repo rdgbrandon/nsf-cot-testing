@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "336YQZE83VDAQVZ26HW59X51FSCM57",
+ "question": "What can be used to show decimal fractions?",
+ "gold": "Circle graphs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "heating"
+  },
+  {
+   "label": "B",
+   "text": "expression"
+  },
+  {
+   "label": "C",
+   "text": "Cladistics"
+  },
+  {
+   "label": "D",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "E",
+   "text": "as a base"
+  },
+  {
+   "label": "F",
+   "text": "With feedback loops"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "Circle graphs"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Percents are decimal fractions."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  [
+   "HasProperty(percents, decimal_fractions)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Percents are decimal fractions.",
+   "atoms": [
+    "HasProperty(percents, decimal_fractions)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display decimal fractions.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_decimal)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display decimal fractions.",
+ "answer_atom": "CapableOf(circle_graph, used_display_decimal)",
+ "raw_generation": "a circle graph can be used to display percents\nPercents are decimal fractions.\nTherefore a circle graph can be used to display decimal fractions.\n"
+}

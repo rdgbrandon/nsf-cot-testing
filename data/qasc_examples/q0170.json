@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "35DR22AR5DJI6SB265AL5HNFAOCX3X",
+ "question": "elements that are not metal or metalloid are far what in number?",
+ "gold": "fewer",
+ "choices": [
+  {
+   "label": "A",
+   "text": "DNA"
+  },
+  {
+   "label": "B",
+   "text": "Type O"
+  },
+  {
+   "label": "C",
+   "text": "Mohs"
+  },
+  {
+   "label": "D",
+   "text": "fewer"
+  },
+  {
+   "label": "E",
+   "text": "eight"
+  },
+  {
+   "label": "F",
+   "text": "Unsafe"
+  },
+  {
+   "label": "G",
+   "text": "86400"
+  },
+  {
+   "label": "H",
+   "text": "distal"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Each element is either a metal, nonmetal, or metalloid."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(each_element, either_metal_nonmetal)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Each element is either a metal, nonmetal, or metalloid.",
+   "atoms": [
+    "HasProperty(each_element, either_metal_nonmetal)"
+   ]
+  },
+  {
+   "text": "Therefore nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore nonmetal elements are far fewer in number.",
+ "answer_atom": "HasProperty(nonmetal_elements, far_fewer_in)",
+ "raw_generation": "Nonmetal elements are far fewer in number.\nEach element is either a metal, nonmetal, or metalloid.\nTherefore nonmetal elements are far fewer in number.\n"
+}

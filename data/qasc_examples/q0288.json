@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34V1S5K3GS0R2FGMMR25WHDHBM496V",
+ "question": "What forms a mountain?",
+ "gold": "rocks",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rocks"
+  },
+  {
+   "label": "B",
+   "text": "poles"
+  },
+  {
+   "label": "C",
+   "text": "weater"
+  },
+  {
+   "label": "D",
+   "text": "pitches"
+  },
+  {
+   "label": "E",
+   "text": "winter"
+  },
+  {
+   "label": "F",
+   "text": "weight"
+  },
+  {
+   "label": "G",
+   "text": "Cold"
+  },
+  {
+   "label": "H",
+   "text": "Growth"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "Here the rocks have been uplifted along earthquake faults to make a mountain."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  [
+   "HasA(here_rocks, uplifted_along_earthquake)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  },
+  {
+   "text": "Here the rocks have been uplifted along earthquake faults to make a mountain.",
+   "atoms": [
+    "HasA(here_rocks, uplifted_along_earthquake)"
+   ]
+  },
+  {
+   "text": "Therefore mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore mountains are formed by earthquakes.",
+ "answer_atom": "HasProperty(mountains, formed_by_earthquakes)",
+ "raw_generation": "Mountains are formed by earthquakes.\nHere the rocks have been uplifted along earthquake faults to make a mountain.\nTherefore mountains are formed by earthquakes.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3X4JMASXCM8FCX94IM0KEMYGMLZ0BD",
+ "question": "What can be used to find your way if you're lost in the dark?",
+ "gold": "The north star",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lamphreys"
+  },
+  {
+   "label": "B",
+   "text": "Ultraviolet shielding"
+  },
+  {
+   "label": "C",
+   "text": "Light shining into it"
+  },
+  {
+   "label": "D",
+   "text": "the speed of hearing"
+  },
+  {
+   "label": "E",
+   "text": "The north star"
+  },
+  {
+   "label": "F",
+   "text": "How to check the temperature"
+  },
+  {
+   "label": "G",
+   "text": "Observing tidal waves"
+  },
+  {
+   "label": "H",
+   "text": "osculum"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "Explorers have used the North Star for navigational purposes for centuries."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "HasA(explorers, used_north_star)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Explorers have used the North Star for navigational purposes for centuries.",
+   "atoms": [
+    "HasA(explorers, used_north_star)"
+   ]
+  },
+  {
+   "text": "Knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  },
+  {
+   "text": "Therefore knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore knowledge of the stars can be used to navigate.",
+ "answer_atom": "CapableOf(knowledge_stars, used_navigate)",
+ "raw_generation": "Explorers have used the North Star for navigational purposes for centuries.\nKnowledge of the stars can be used to navigate.\nTherefore knowledge of the stars can be used to navigate.\n"
+}

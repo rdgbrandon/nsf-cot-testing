@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3RWE2M8QWH9HD6Y1LC5T5HYA2W4N0N",
+ "question": "What does fluoride do?",
+ "gold": "decrease the destruction of tooth enamel",
+ "choices": [
+  {
+   "label": "A",
+   "text": "reduce acidity of food"
+  },
+  {
+   "label": "B",
+   "text": "stop mouth pain"
+  },
+  {
+   "label": "C",
+   "text": "Extensive bone growth"
+  },
+  {
+   "label": "D",
+   "text": "make tooth enamel grow"
+  },
+  {
+   "label": "E",
+   "text": "protect eyes in the lab"
+  },
+  {
+   "label": "F",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "G",
+   "text": "gas spreads in the air"
+  },
+  {
+   "label": "H",
+   "text": "decrease the destruction of tooth enamel"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "fluoride decreases tooth decay",
+  "Tooth decay is a destruction of the tooth enamel."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fluoride, tooth_decay)"
+  ],
+  [
+   "IsA(tooth_decay, destruction_tooth_enamel)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  },
+  {
+   "text": "Tooth decay is a destruction of the tooth enamel.",
+   "atoms": [
+    "IsA(tooth_decay, destruction_tooth_enamel)"
+   ]
+  },
+  {
+   "text": "Therefore fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fluoride decreases tooth decay.",
+ "answer_atom": "not Causes(fluoride, tooth_decay)",
+ "raw_generation": "Fluoride decreases tooth decay.\nTooth decay is a destruction of the tooth enamel.\nTherefore fluoride decreases tooth decay.\n"
+}

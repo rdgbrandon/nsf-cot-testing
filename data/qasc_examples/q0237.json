@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "33CID57104SN6YUDSM7XUNSS5AAL3Z",
+ "question": "Where does absorption of fat and protein mainly occur?",
+ "gold": "small intestine",
+ "choices": [
+  {
+   "label": "A",
+   "text": "after the snow melts"
+  },
+  {
+   "label": "B",
+   "text": "movement"
+  },
+  {
+   "label": "C",
+   "text": "Extensive bone growth"
+  },
+  {
+   "label": "D",
+   "text": "transportation"
+  },
+  {
+   "label": "E",
+   "text": "vitamin content"
+  },
+  {
+   "label": "F",
+   "text": "The Alps"
+  },
+  {
+   "label": "G",
+   "text": "intestinal"
+  },
+  {
+   "label": "H",
+   "text": "small intestine"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Absorption of nutrients occurs mainly in the small intestine.",
+  "Fat, like protein, is a nutrient."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "IsA(fat_like_protein, nutrient)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Absorption of nutrients occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Fat, like protein, is a nutrient.",
+   "atoms": [
+    "IsA(fat_like_protein, nutrient)"
+   ]
+  },
+  {
+   "text": "Therefore absorption of fat and protein mainly occurs in the small intestine.",
+   "atoms": [
+    "AtLocation(absorption_fat, small_intestine)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore absorption of fat and protein mainly occurs in the small intestine.",
+ "answer_atom": "AtLocation(absorption_fat, small_intestine)",
+ "raw_generation": "Absorption of nutrients occurs mainly in the small intestine.\nFat, like protein, is a nutrient.\nTherefore absorption of fat and protein mainly occurs in the small intestine.\n"
+}

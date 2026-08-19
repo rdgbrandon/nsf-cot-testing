@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32RIADZISS3VS787C99HGEYT7KMS45",
+ "question": "what can be used to navigate?",
+ "gold": "constellations",
+ "choices": [
+  {
+   "label": "A",
+   "text": "constellations"
+  },
+  {
+   "label": "B",
+   "text": "sponges"
+  },
+  {
+   "label": "C",
+   "text": "aquatic organisms"
+  },
+  {
+   "label": "D",
+   "text": "knowledge of water"
+  },
+  {
+   "label": "E",
+   "text": "lamphreys"
+  },
+  {
+   "label": "F",
+   "text": "thermometers"
+  },
+  {
+   "label": "G",
+   "text": "ocean floor"
+  },
+  {
+   "label": "H",
+   "text": "feedback mechanisms"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "And every star there ever was is in a constellation."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "HasProperty(and_every_star, in_constellation)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  },
+  {
+   "text": "And every star there ever was is in a constellation.",
+   "atoms": [
+    "HasProperty(and_every_star, in_constellation)"
+   ]
+  },
+  {
+   "text": "Therefore knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore knowledge of the stars can be used to navigate.",
+ "answer_atom": "CapableOf(knowledge_stars, used_navigate)",
+ "raw_generation": "Knowledge of the stars can be used to navigate.\nAnd every star there ever was is in a constellation.\nTherefore knowledge of the stars can be used to navigate.\n"
+}

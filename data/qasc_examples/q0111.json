@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3AWETUDC92RM1QT0SQ5T685FZGOIZE",
+ "question": "A meter stick is used to measure what?",
+ "gold": "space between",
+ "choices": [
+  {
+   "label": "A",
+   "text": "minuscule details"
+  },
+  {
+   "label": "B",
+   "text": "between cells"
+  },
+  {
+   "label": "C",
+   "text": "as a base"
+  },
+  {
+   "label": "D",
+   "text": "well-rounded peaks"
+  },
+  {
+   "label": "E",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "F",
+   "text": "visibility"
+  },
+  {
+   "label": "G",
+   "text": "space between"
+  },
+  {
+   "label": "H",
+   "text": "microscopic items"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "Spacings are on center measurements, or the distance between each plant."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(spacings, on_center_measurements)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A meter stick is used to measure distance.",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "Spacings are on center measurements, or the distance between each plant.",
+   "atoms": [
+    "HasProperty(spacings, on_center_measurements)"
+   ]
+  },
+  {
+   "text": "Therefore spacings are on center measurements, or the distance between each plant.",
+   "atoms": [
+    "HasProperty(spacings, on_center_measurements)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore spacings are on center measurements, or the distance between each plant.",
+ "answer_atom": "HasProperty(spacings, on_center_measurements)",
+ "raw_generation": "A meter stick is used to measure distance.\nSpacings are on center measurements, or the distance between each plant.\nTherefore spacings are on center measurements, or the distance between each plant.\n"
+}

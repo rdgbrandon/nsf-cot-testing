@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NQL1CS15R7RI63VVB2T7QM74CNVYJ",
+ "question": "The interaction between coral and alga is an example of _.",
+ "gold": "mutualism",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Synchronous"
+  },
+  {
+   "label": "B",
+   "text": "communication"
+  },
+  {
+   "label": "C",
+   "text": "competition"
+  },
+  {
+   "label": "D",
+   "text": "coelenterates"
+  },
+  {
+   "label": "E",
+   "text": "predation"
+  },
+  {
+   "label": "F",
+   "text": "friction"
+  },
+  {
+   "label": "G",
+   "text": "damaging"
+  },
+  {
+   "label": "H",
+   "text": "mutualism"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Coral and alga have a symbiotic relationship."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasA(coral, symbiotic_relationship)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Coral and alga have a symbiotic relationship.",
+   "atoms": [
+    "HasA(coral, symbiotic_relationship)"
+   ]
+  },
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Therefore the interaction between coral and alga is an example of mutualism.",
+   "atoms": [
+    "IsA(interaction_between_coral, example_mutualism)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the interaction between coral and alga is an example of mutualism.",
+ "answer_atom": "IsA(interaction_between_coral, example_mutualism)",
+ "raw_generation": "Coral and alga have a symbiotic relationship.\nMutualism is a symbiotic relationship in which both species benefit.\nTherefore the interaction between coral and alga is an example of mutualism.\n"
+}

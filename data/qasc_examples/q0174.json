@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DY4FPOOA1NIL5R9HGAZZUTA4IPRVJ",
+ "question": "Climate is generally described in terms of temperature and what else?",
+ "gold": "Humidity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Ecology"
+  },
+  {
+   "label": "B",
+   "text": "Thermometer"
+  },
+  {
+   "label": "C",
+   "text": "calibrated"
+  },
+  {
+   "label": "D",
+   "text": "key element"
+  },
+  {
+   "label": "E",
+   "text": "Storms"
+  },
+  {
+   "label": "F",
+   "text": "Humidity"
+  },
+  {
+   "label": "G",
+   "text": "SI units"
+  },
+  {
+   "label": "H",
+   "text": "warmer air"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Climate is generally described in terms of temperature and moisture.",
+  "Humidity is moisture in the air."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(climate, temperature)"
+  ],
+  [
+   "HasProperty(humidity, moisture_in_air)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Climate is generally described in terms of temperature and moisture.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  },
+  {
+   "text": "Climate is generally described in terms of temperature and humidity.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  },
+  {
+   "text": "Therefore climate is generally described in terms of temperature and humidity.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore climate is generally described in terms of temperature and humidity.",
+ "answer_atom": "HasProperty(climate, temperature)",
+ "raw_generation": "Climate is generally described in terms of temperature and moisture.\nClimate is generally described in terms of temperature and humidity.\nTherefore climate is generally described in terms of temperature and humidity.\n"
+}

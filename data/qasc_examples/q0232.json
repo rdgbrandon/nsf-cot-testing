@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3XM0HYN6NKYG7HP89YH0UV590DJEP6",
+ "question": "When going from one place to another, what can be use to help one travel?",
+ "gold": "car",
+ "choices": [
+  {
+   "label": "A",
+   "text": "car"
+  },
+  {
+   "label": "B",
+   "text": "fish"
+  },
+  {
+   "label": "C",
+   "text": "bird feathers"
+  },
+  {
+   "label": "D",
+   "text": "food"
+  },
+  {
+   "label": "E",
+   "text": "clouds"
+  },
+  {
+   "label": "F",
+   "text": "RNA"
+  },
+  {
+   "label": "G",
+   "text": "dog"
+  },
+  {
+   "label": "H",
+   "text": "silk"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a vehicle is used for travel",
+  "Trucks and cars are vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, travel)"
+  ],
+  [
+   "HasProperty(trucks, vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a vehicle is used for travel",
+   "atoms": [
+    "UsedFor(vehicle, travel)"
+   ]
+  },
+  {
+   "text": "Trucks and cars are vehicles.",
+   "atoms": [
+    "HasProperty(trucks, vehicles)"
+   ]
+  },
+  {
+   "text": "Therefore a vehicle can be used to help travel.",
+   "atoms": [
+    "Causes(vehicle_can_used, travel)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a vehicle can be used to help travel.",
+ "answer_atom": "Causes(vehicle_can_used, travel)",
+ "raw_generation": "a vehicle is used for travel\nTrucks and cars are vehicles.\nTherefore a vehicle can be used to help travel.\n"
+}

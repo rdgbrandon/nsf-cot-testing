@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3TXMY6UCAENMAV69DKQU4CVGWRFCQP",
+ "question": "what removes paint?",
+ "gold": "sandpaper",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sandpaper"
+  },
+  {
+   "label": "B",
+   "text": "air pollution"
+  },
+  {
+   "label": "C",
+   "text": "heating"
+  },
+  {
+   "label": "D",
+   "text": "oil"
+  },
+  {
+   "label": "E",
+   "text": "cells"
+  },
+  {
+   "label": "F",
+   "text": "trucks"
+  },
+  {
+   "label": "G",
+   "text": "treatment"
+  },
+  {
+   "label": "H",
+   "text": "magma"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "To remove paint, use sandpaper."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "To remove paint, use sandpaper.",
+   "atoms": []
+  },
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper is used to smooth wooden objects.",
+ "answer_atom": "UsedFor(sandpaper, smooth_wooden_objects)",
+ "raw_generation": "To remove paint, use sandpaper.\nSandpaper is used to smooth wooden objects.\nTherefore sandpaper is used to smooth wooden objects.\n"
+}

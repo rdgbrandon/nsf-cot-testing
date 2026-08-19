@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3EJPLAJKEMF686YZQPW495FA58IZ67",
+ "question": "How can you get a measurement on the Moh's scale?",
+ "gold": "Scratching",
+ "choices": [
+  {
+   "label": "A",
+   "text": "strength"
+  },
+  {
+   "label": "B",
+   "text": "distance"
+  },
+  {
+   "label": "C",
+   "text": "Scratching"
+  },
+  {
+   "label": "D",
+   "text": "hair growth"
+  },
+  {
+   "label": "E",
+   "text": "Cladistics"
+  },
+  {
+   "label": "F",
+   "text": "inches"
+  },
+  {
+   "label": "G",
+   "text": "changes in size"
+  },
+  {
+   "label": "H",
+   "text": "miles per hour"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Moh's scale is used to describe a mineral's hardness."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "UsedFor(moh_s_scale, describe_mineral_s)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Moh's scale is used to describe a mineral's hardness.",
+   "atoms": [
+    "UsedFor(moh_s_scale, describe_mineral_s)"
+   ]
+  },
+  {
+   "text": "Therefore you can get a measurement on the Moh's scale by scratching the minerals.",
+   "atoms": [
+    "CapableOf(you, get_measurement_on)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore you can get a measurement on the Moh's scale by scratching the minerals.",
+ "answer_atom": "CapableOf(you, get_measurement_on)",
+ "raw_generation": "Measuring the hardness of minerals requires scratching those materials.\nMoh's scale is used to describe a mineral's hardness.\nTherefore you can get a measurement on the Moh's scale by scratching the minerals.\n"
+}

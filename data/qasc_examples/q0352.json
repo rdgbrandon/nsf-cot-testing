@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3G5F9DBFOPW5WBD6LBY5LQR4H2ZVHK",
+ "question": "What type of skeletons are less flexible than shark skeletons but stronger?",
+ "gold": "bone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "ice"
+  },
+  {
+   "label": "B",
+   "text": "smooth"
+  },
+  {
+   "label": "C",
+   "text": "adult"
+  },
+  {
+   "label": "D",
+   "text": "Fish"
+  },
+  {
+   "label": "E",
+   "text": "bone"
+  },
+  {
+   "label": "F",
+   "text": "muscle"
+  },
+  {
+   "label": "G",
+   "text": "Type O"
+  },
+  {
+   "label": "H",
+   "text": "marine"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Sharks have a cartilage skeleton."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "HasA(sharks, cartilage_skeleton)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage but stronger.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Sharks have a cartilage skeleton.",
+   "atoms": [
+    "HasA(sharks, cartilage_skeleton)"
+   ]
+  },
+  {
+   "text": "Therefore sharks have a cartilage skeleton.",
+   "atoms": [
+    "HasA(sharks, cartilage_skeleton)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sharks have a cartilage skeleton.",
+ "answer_atom": "HasA(sharks, cartilage_skeleton)",
+ "raw_generation": "Bone is less flexible than cartilage but stronger.\nSharks have a cartilage skeleton.\nTherefore sharks have a cartilage skeleton.\n"
+}

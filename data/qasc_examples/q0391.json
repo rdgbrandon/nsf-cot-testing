@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3WQ3B2KGE8FFJMUME54KSRHQQRRB14",
+ "question": "Bad weather decreases what aspect of driving?",
+ "gold": "safe operation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "protection"
+  },
+  {
+   "label": "B",
+   "text": "experience driving"
+  },
+  {
+   "label": "C",
+   "text": "windshield wiper use"
+  },
+  {
+   "label": "D",
+   "text": "driver's knowledge"
+  },
+  {
+   "label": "E",
+   "text": "safe operation"
+  },
+  {
+   "label": "F",
+   "text": "key element"
+  },
+  {
+   "label": "G",
+   "text": "Differences in speed"
+  },
+  {
+   "label": "H",
+   "text": "air pollution"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "bad weather decreases visibility while driving",
+  "More visibility means safe operation."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bad_weather, visibility_while_driving)"
+  ],
+  [
+   "IsA(more_visibility, safe_operation)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bad weather decreases visibility while driving.",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  },
+  {
+   "text": "More visibility means safe operation.",
+   "atoms": [
+    "IsA(more_visibility, safe_operation)"
+   ]
+  },
+  {
+   "text": "Therefore bad weather decreases safe operation.",
+   "atoms": [
+    "not Causes(bad_weather, safe_operation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bad weather decreases safe operation.",
+ "answer_atom": "not Causes(bad_weather, safe_operation)",
+ "raw_generation": "Bad weather decreases visibility while driving.\nMore visibility means safe operation.\nTherefore bad weather decreases safe operation.\n"
+}

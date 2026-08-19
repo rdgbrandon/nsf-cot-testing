@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "33OOO72IVHKZ2BY1UOKP9H636K2CTP",
+ "question": "What does a car driver get feedback of the speed of their car on?",
+ "gold": "speedometer",
+ "choices": [
+  {
+   "label": "A",
+   "text": "odometer"
+  },
+  {
+   "label": "B",
+   "text": "safe operation"
+  },
+  {
+   "label": "C",
+   "text": "Otoacoustic"
+  },
+  {
+   "label": "D",
+   "text": "speedometer"
+  },
+  {
+   "label": "E",
+   "text": "how they move"
+  },
+  {
+   "label": "F",
+   "text": "it increases"
+  },
+  {
+   "label": "G",
+   "text": "thermometer"
+  },
+  {
+   "label": "H",
+   "text": "lamphreys"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a speedometer is used for giving a driver feedback on the speed of their vehicle",
+  "Cars are vehicles and trucks are vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(speedometer, giving_driver_feedback)"
+  ],
+  [
+   "HasProperty(cars, vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Cars are vehicles and trucks are vehicles.",
+   "atoms": [
+    "HasProperty(cars, vehicles)"
+   ]
+  },
+  {
+   "text": "Cars are vehicles and they use speedometers.",
+   "atoms": [
+    "HasProperty(cars, vehicles)"
+   ]
+  }
+ ],
+ "answer_text": "Cars are vehicles and they use speedometers.",
+ "answer_atom": "HasProperty(cars, vehicles)",
+ "raw_generation": "Cars are vehicles and trucks are vehicles.\nCars are vehicles and they use speedometers.\nTherefore a car driver gets feedback of the speed of their car on a speedometer.\n"
+}

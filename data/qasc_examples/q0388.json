@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3U4J9857OEATU89O3LLTT183050B71",
+ "question": "What is described in terms of temperature and water in the air?",
+ "gold": "climate",
+ "choices": [
+  {
+   "label": "A",
+   "text": "storms"
+  },
+  {
+   "label": "B",
+   "text": "climate"
+  },
+  {
+   "label": "C",
+   "text": "mass"
+  },
+  {
+   "label": "D",
+   "text": "seasonal"
+  },
+  {
+   "label": "E",
+   "text": "winter"
+  },
+  {
+   "label": "F",
+   "text": "density"
+  },
+  {
+   "label": "G",
+   "text": "length"
+  },
+  {
+   "label": "H",
+   "text": "fluid"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Climate is generally described in terms of temperature and moisture.",
+  "Clouds are made of moisture and the moisture is from the water evaporating."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(climate, temperature)"
+  ],
+  [
+   "MadeOf(clouds, moisture)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Climate is generally described in terms of temperature and moisture.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  },
+  {
+   "text": "Clouds are made of moisture and the moisture is from the water evaporating.",
+   "atoms": [
+    "MadeOf(clouds, moisture)"
+   ]
+  },
+  {
+   "text": "Therefore clouds are made of water and the water is from the water evaporating.",
+   "atoms": [
+    "MadeOf(clouds, water)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore clouds are made of water and the water is from the water evaporating.",
+ "answer_atom": "MadeOf(clouds, water)",
+ "raw_generation": "Climate is generally described in terms of temperature and moisture.\nClouds are made of moisture and the moisture is from the water evaporating.\nTherefore clouds are made of water and the water is from the water evaporating.\n"
+}

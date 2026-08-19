@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "39LOEL67OS4SRRAUYXYTPI6MGCC38V",
+ "question": "What are busses used for?",
+ "gold": "Transporting humans",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Protective shelter"
+  },
+  {
+   "label": "B",
+   "text": "Transporting humans"
+  },
+  {
+   "label": "C",
+   "text": "help other species benefit"
+  },
+  {
+   "label": "D",
+   "text": "Transporting airplanes"
+  },
+  {
+   "label": "E",
+   "text": "A backbone"
+  },
+  {
+   "label": "F",
+   "text": "Communication"
+  },
+  {
+   "label": "G",
+   "text": "safe operation"
+  },
+  {
+   "label": "H",
+   "text": "safe driving"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a vehicle is used for transportation",
+  "Cars and busses are both examples of vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, transportation)"
+  ],
+  [
+   "HasProperty(cars, both_examples_vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Cars and busses are both examples of vehicles.",
+   "atoms": [
+    "HasProperty(cars, both_examples_vehicles)"
+   ]
+  },
+  {
+   "text": "Cars and busses are used for transportation.",
+   "atoms": [
+    "UsedFor(cars, transportation)"
+   ]
+  },
+  {
+   "text": "Therefore busses are used for transportation.",
+   "atoms": [
+    "UsedFor(busses, transportation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore busses are used for transportation.",
+ "answer_atom": "UsedFor(busses, transportation)",
+ "raw_generation": "Cars and busses are both examples of vehicles.\nCars and busses are used for transportation.\nTherefore busses are used for transportation.\n"
+}

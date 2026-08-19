@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "32AT8R96GL8U952MRF0ZTIWN6VLSUZ",
+ "question": "Astronomy can be used for what?",
+ "gold": "navigation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Communication"
+  },
+  {
+   "label": "B",
+   "text": "safe operation"
+  },
+  {
+   "label": "C",
+   "text": "vision"
+  },
+  {
+   "label": "D",
+   "text": "homeostasis"
+  },
+  {
+   "label": "E",
+   "text": "gardening"
+  },
+  {
+   "label": "F",
+   "text": "cooking"
+  },
+  {
+   "label": "G",
+   "text": "navigation"
+  },
+  {
+   "label": "H",
+   "text": "architecture"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "knowledge of the stars can be used to navigate",
+  "Astronomy is the study of the planets, stars, and universe."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(knowledge_stars, used_navigate)"
+  ],
+  [
+   "HasProperty(astronomy, study_planets_stars)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Astronomy is the study of the planets, stars, and universe.",
+   "atoms": [
+    "HasProperty(astronomy, study_planets_stars)"
+   ]
+  },
+  {
+   "text": "Knowledge of the stars can be used to navigate.",
+   "atoms": [
+    "CapableOf(knowledge_stars, used_navigate)"
+   ]
+  },
+  {
+   "text": "Therefore astronomy can be used for navigation.",
+   "atoms": [
+    "CapableOf(astronomy, used_for_navigation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore astronomy can be used for navigation.",
+ "answer_atom": "CapableOf(astronomy, used_for_navigation)",
+ "raw_generation": "Astronomy is the study of the planets, stars, and universe.\nKnowledge of the stars can be used to navigate.\nTherefore astronomy can be used for navigation.\n"
+}

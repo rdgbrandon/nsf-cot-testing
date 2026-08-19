@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3EF8EXOTT1UL15SY2XH1QF03EE81J3",
+ "question": "What is the period of most rapid growth after being born?",
+ "gold": "infancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "puberty"
+  },
+  {
+   "label": "B",
+   "text": "toddler years"
+  },
+  {
+   "label": "C",
+   "text": "pregnancy"
+  },
+  {
+   "label": "D",
+   "text": "adult"
+  },
+  {
+   "label": "E",
+   "text": "senior age"
+  },
+  {
+   "label": "F",
+   "text": "eight"
+  },
+  {
+   "label": "G",
+   "text": "teenage years"
+  },
+  {
+   "label": "H",
+   "text": "infancy"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Infancy is the period of most rapid growth after birth.",
+  "When a person is born, a birth certificate is written up to record their birth."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(infancy, period_most_rapid)"
+  ],
+  [
+   "HasProperty(when_person, born_birth_certificate)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "When a person is born, a birth certificate is written up to record their birth.",
+   "atoms": [
+    "HasProperty(when_person, born_birth_certificate)"
+   ]
+  },
+  {
+   "text": "Infancy is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  },
+  {
+   "text": "Therefore infancy is the period of most rapid growth after being born.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore infancy is the period of most rapid growth after being born.",
+ "answer_atom": "HasProperty(infancy, period_most_rapid)",
+ "raw_generation": "When a person is born, a birth certificate is written up to record their birth.\nInfancy is the period of most rapid growth after birth.\nTherefore infancy is the period of most rapid growth after being born.\n"
+}

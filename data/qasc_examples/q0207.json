@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3QXNC7EIPIUWO4U7K2MONG3QYJ5098",
+ "question": "What is occurring when when an anemometer shows a reading above 73 mph",
+ "gold": "A hurricane",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rainfall"
+  },
+  {
+   "label": "B",
+   "text": "A rainstorm"
+  },
+  {
+   "label": "C",
+   "text": "it increases"
+  },
+  {
+   "label": "D",
+   "text": "precipitation"
+  },
+  {
+   "label": "E",
+   "text": "winter"
+  },
+  {
+   "label": "F",
+   "text": "Low pressure"
+  },
+  {
+   "label": "G",
+   "text": "A drought"
+  },
+  {
+   "label": "H",
+   "text": "A hurricane"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "an anemometer is used to measure wind speed",
+  "If wind speeds exceeded 73 mph, the storm is upgraded to a hurricane."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(anemometer, measure_wind_speed)"
+  ],
+  [
+   "HasProperty(if_wind_speeds, upgraded_hurricane)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An anemometer is used to measure wind speed.",
+   "atoms": [
+    "UsedFor(anemometer, measure_wind_speed)"
+   ]
+  },
+  {
+   "text": "If wind speeds exceeded 73 mph, the storm is upgraded to a hurricane.",
+   "atoms": [
+    "HasProperty(if_wind_speeds, upgraded_hurricane)"
+   ]
+  }
+ ],
+ "answer_text": "If wind speeds exceeded 73 mph, the storm is upgraded to a hurricane.",
+ "answer_atom": "HasProperty(if_wind_speeds, upgraded_hurricane)",
+ "raw_generation": "An anemometer is used to measure wind speed.\nIf wind speeds exceeded 73 mph, the storm is upgraded to a hurricane.\nTherefore wind speeds exceed 73 mph.\n"
+}

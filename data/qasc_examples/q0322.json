@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3HYA4D452RICLOOY2BQUG0IGZU52F2",
+ "question": "What can pie charts be used to display?",
+ "gold": "percents",
+ "choices": [
+  {
+   "label": "A",
+   "text": "percents"
+  },
+  {
+   "label": "B",
+   "text": "Cladistics"
+  },
+  {
+   "label": "C",
+   "text": "film reels"
+  },
+  {
+   "label": "D",
+   "text": "antigens"
+  },
+  {
+   "label": "E",
+   "text": "Phylogeny"
+  },
+  {
+   "label": "F",
+   "text": "venn diagrams"
+  },
+  {
+   "label": "G",
+   "text": "several"
+  },
+  {
+   "label": "H",
+   "text": "chemistry"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Description Makes a circle graph, also known as a pie chart, of data in a list."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Description Makes a circle graph, also known as a pie chart, of data in a list.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore pie charts can be used to display percents.",
+   "atoms": [
+    "CapableOf(pie_charts, used_display_percents)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore pie charts can be used to display percents.",
+ "answer_atom": "CapableOf(pie_charts, used_display_percents)",
+ "raw_generation": "a circle graph can be used to display percents\nDescription Makes a circle graph, also known as a pie chart, of data in a list.\nTherefore pie charts can be used to display percents.\n"
+}

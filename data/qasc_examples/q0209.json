@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3X31TUMD7XLRWVGY5ITE6UDV6UNL15",
+ "question": "Any surface that has not been sterilized is likely to be covered with:",
+ "gold": "single cell microorganisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sticky stuff"
+  },
+  {
+   "label": "B",
+   "text": "dead snail shells"
+  },
+  {
+   "label": "C",
+   "text": "single cell microorganisms"
+  },
+  {
+   "label": "D",
+   "text": "large creatures"
+  },
+  {
+   "label": "E",
+   "text": "microbes and mussels"
+  },
+  {
+   "label": "F",
+   "text": "nutritious fluid"
+  },
+  {
+   "label": "G",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "H",
+   "text": "water"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "Bacteria are single cell microorganism."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  [
+   "HasProperty(bacteria, single_cell_microorganism)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  },
+  {
+   "text": "Bacteria are single cell microorganism.",
+   "atoms": [
+    "HasProperty(bacteria, single_cell_microorganism)"
+   ]
+  },
+  {
+   "text": "Therefore bacteria are likely to be on any surface that has not been sterilized.",
+   "atoms": [
+    "HasA(bacteria_likely_on, not_sterilized)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bacteria are likely to be on any surface that has not been sterilized.",
+ "answer_atom": "HasA(bacteria_likely_on, not_sterilized)",
+ "raw_generation": "Any surface that has not been sterilized is likely to be covered with bacteria.\nBacteria are single cell microorganism.\nTherefore bacteria are likely to be on any surface that has not been sterilized.\n"
+}

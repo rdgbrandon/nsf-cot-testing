@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3SITXWYCNV8N9NFFLYPRN0LRWP7XBM",
+ "question": "metal becomes orange on the surface as a result of",
+ "gold": "oxidation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "magnetism"
+  },
+  {
+   "label": "B",
+   "text": "friction"
+  },
+  {
+   "label": "C",
+   "text": "treatment"
+  },
+  {
+   "label": "D",
+   "text": "heating"
+  },
+  {
+   "label": "E",
+   "text": "Car accidents"
+  },
+  {
+   "label": "F",
+   "text": "oxidation"
+  },
+  {
+   "label": "G",
+   "text": "air pollution"
+  },
+  {
+   "label": "H",
+   "text": "condesation"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "when a metal rusts , that metal becomes orange on the surface",
+  "Rust stains are the result of oxidation."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(rust_stains, oxidation)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Metal rusts when it is exposed to oxygen.",
+   "atoms": [
+    "HasProperty(metal_rusts_when, exposed_oxygen)"
+   ]
+  },
+  {
+   "text": "Therefore metal rusts when it is exposed to oxygen.",
+   "atoms": [
+    "HasProperty(metal_rusts_when, exposed_oxygen)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore metal rusts when it is exposed to oxygen.",
+ "answer_atom": "HasProperty(metal_rusts_when, exposed_oxygen)",
+ "raw_generation": "Metal rusts when it is exposed to oxygen.\nMetal rusts when it is exposed to oxygen.\nTherefore metal rusts when it is exposed to oxygen.\n"
+}

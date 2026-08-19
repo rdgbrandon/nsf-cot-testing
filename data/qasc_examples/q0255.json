@@ -1,0 +1,64 @@
+{
+ "dataset": "QASC",
+ "qid": "3IKZ72A5B4F8AADROUOE8OLECZWFNS",
+ "question": "Where are nutrients absorbed in the body?",
+ "gold": "small intestine",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "B",
+   "text": "veins"
+  },
+  {
+   "label": "C",
+   "text": "transportation"
+  },
+  {
+   "label": "D",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "E",
+   "text": "rectum"
+  },
+  {
+   "label": "F",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "G",
+   "text": "small intestine"
+  },
+  {
+   "label": "H",
+   "text": "larynx"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Absorption of nutrients occurs mainly in the small intestine.",
+  "Absorption takes place in the small intestine."
+ ],
+ "fact_atoms": [
+  [],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Absorption of nutrients occurs mainly in the small intestine.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore nutrients are absorbed in the small intestine.",
+   "atoms": [
+    "HasProperty(nutrients, absorbed_in_small)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore nutrients are absorbed in the small intestine.",
+ "answer_atom": "HasProperty(nutrients, absorbed_in_small)",
+ "raw_generation": "Absorption of nutrients occurs mainly in the small intestine.\nAbsorption takes place in the small intestine.\nTherefore nutrients are absorbed in the small intestine.\n"
+}

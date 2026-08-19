@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3HFNH7HEMHDZR7MEF6MDU3GVI3JGQ7",
+ "question": "Any surface that has not been sterilized could result in what?",
+ "gold": "infection",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Major effects"
+  },
+  {
+   "label": "B",
+   "text": "diabetes"
+  },
+  {
+   "label": "C",
+   "text": "air pollution"
+  },
+  {
+   "label": "D",
+   "text": "erosion"
+  },
+  {
+   "label": "E",
+   "text": "disinfectant"
+  },
+  {
+   "label": "F",
+   "text": "infection"
+  },
+  {
+   "label": "G",
+   "text": "Car accidents"
+  },
+  {
+   "label": "H",
+   "text": "soap"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "Bacteria can cause infection."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  [
+   "Causes(bacteria_can, infection)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Any surface that has not been sterilized is likely to be covered with bacteria.",
+   "atoms": [
+    "HasA(surface, not_sterilized_likely)"
+   ]
+  },
+  {
+   "text": "Bacteria can cause infection.",
+   "atoms": [
+    "Causes(bacteria_can, infection)"
+   ]
+  },
+  {
+   "text": "Therefore any surface that has not been sterilized could result in infection.",
+   "atoms": [
+    "HasEffect(surface_has_not, infection)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore any surface that has not been sterilized could result in infection.",
+ "answer_atom": "HasEffect(surface_has_not, infection)",
+ "raw_generation": "Any surface that has not been sterilized is likely to be covered with bacteria.\nBacteria can cause infection.\nTherefore any surface that has not been sterilized could result in infection.\n"
+}

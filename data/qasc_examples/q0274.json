@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3O7L7BFSHEOOQV24W3RGLY4XGBBIEB",
+ "question": "Which has a mutualism relationship?",
+ "gold": "microbes and mussels",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sea anemones"
+  },
+  {
+   "label": "B",
+   "text": "close relatives of coral"
+  },
+  {
+   "label": "C",
+   "text": "non-bacterial prokaryotes"
+  },
+  {
+   "label": "D",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "E",
+   "text": "microbes and mussels"
+  },
+  {
+   "label": "F",
+   "text": "tetraceratops"
+  },
+  {
+   "label": "G",
+   "text": "eukaryotic cells"
+  },
+  {
+   "label": "H",
+   "text": "angiosperm"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Symbiotic microbes live in the mussels' gills."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "AtLocation(symbiotic_microbes, mussels_gills)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Symbiotic microbes live in the mussels' gills.",
+   "atoms": [
+    "AtLocation(symbiotic_microbes, mussels_gills)"
+   ]
+  }
+ ],
+ "answer_text": "Symbiotic microbes live in the mussels' gills.",
+ "answer_atom": "AtLocation(symbiotic_microbes, mussels_gills)",
+ "raw_generation": "Mutualism is a symbiotic relationship in which both species benefit.\nSymbiotic microbes live in the mussels' gills.\nTherefore the mussels benefit from the symbiotic microbes.\n"
+}

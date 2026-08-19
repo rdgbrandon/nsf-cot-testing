@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3E7TUJ2EGCLQNOV1WEAJ2NN97SUD9D",
+ "question": "the type of material through which sound passes changes the what?",
+ "gold": "sound vibrations",
+ "choices": [
+  {
+   "label": "A",
+   "text": "vibrating mass"
+  },
+  {
+   "label": "B",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "C",
+   "text": "passage of time"
+  },
+  {
+   "label": "D",
+   "text": "relationship"
+  },
+  {
+   "label": "E",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "F",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "G",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "H",
+   "text": "sound of silence"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "the type of material through which sound passes changes the speed at which sound travels",
+  "Sound vibrations travel at different speeds through different materials."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(type_material_through, speed_at_which)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "The type of material through which sound passes changes the speed at which sound travels.",
+   "atoms": [
+    "Causes(type_material_through, speed_at_which)"
+   ]
+  },
+  {
+   "text": "Therefore the type of material through which sound passes changes the speed at which sound travels.",
+   "atoms": [
+    "Causes(type_material_through, speed_at_which)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the type of material through which sound passes changes the speed at which sound travels.",
+ "answer_atom": "Causes(type_material_through, speed_at_which)",
+ "raw_generation": "The type of material through which sound passes changes the speed at which sound travels.\nSound vibrations travel at different speeds through different materials.\nTherefore the type of material through which sound passes changes the speed at which sound travels.\n"
+}

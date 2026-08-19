@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3YMU66OBIN7MEENBWGZJLPOUQNJGHK",
+ "question": "How do we know the lineage of therapsids?",
+ "gold": "fossil record",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Laboratory"
+  },
+  {
+   "label": "B",
+   "text": "dinosaurs"
+  },
+  {
+   "label": "C",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "D",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "E",
+   "text": "fossil record"
+  },
+  {
+   "label": "F",
+   "text": "oral tradition"
+  },
+  {
+   "label": "G",
+   "text": "polygenic"
+  },
+  {
+   "label": "H",
+   "text": "calibrated"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Some pelycosaurs gave rise to a group of animals called therapsids.",
+  "Pelycosaurs are an important lineage preserved in the fossil record."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "IsA(pelycosaurs, important_lineage_preserved)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Pelycosaurs are an important lineage preserved in the fossil record.",
+   "atoms": [
+    "IsA(pelycosaurs, important_lineage_preserved)"
+   ]
+  },
+  {
+   "text": "Therefore therapsids are an important lineage preserved in the fossil record.",
+   "atoms": [
+    "IsA(therapsids, important_lineage_preserved)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore therapsids are an important lineage preserved in the fossil record.",
+ "answer_atom": "IsA(therapsids, important_lineage_preserved)",
+ "raw_generation": "Pelycosaurs are an important lineage preserved in the fossil record.\nPelycosaurs gave rise to a group of animals called therapsids.\nTherefore therapsids are an important lineage preserved in the fossil record.\n"
+}

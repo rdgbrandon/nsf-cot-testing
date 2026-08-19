@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3E4GGUZ1T8QN1AGC3MHRWDAL5VGK2O",
+ "question": "what is a scale used to measure?",
+ "gold": "grams",
+ "choices": [
+  {
+   "label": "A",
+   "text": "inches"
+  },
+  {
+   "label": "B",
+   "text": "grams"
+  },
+  {
+   "label": "C",
+   "text": "waves"
+  },
+  {
+   "label": "D",
+   "text": "shaking"
+  },
+  {
+   "label": "E",
+   "text": "fat"
+  },
+  {
+   "label": "F",
+   "text": "size"
+  },
+  {
+   "label": "G",
+   "text": "Speed"
+  },
+  {
+   "label": "H",
+   "text": "trait"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a scale is used for measuring weight",
+  "Measure objects weight in grams."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(scale, measuring_weight)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a scale is used for measuring weight",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  },
+  {
+   "text": "Therefore a scale is used to measure weight.",
+   "atoms": [
+    "UsedFor(scale, measure_weight)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a scale is used to measure weight.",
+ "answer_atom": "UsedFor(scale, measure_weight)",
+ "raw_generation": "a scale is used for measuring weight\nMeasure objects weight in grams.\nTherefore a scale is used to measure weight.\n"
+}

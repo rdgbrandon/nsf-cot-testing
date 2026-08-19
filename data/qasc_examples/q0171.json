@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "33M4IA01QG0APUW4HVBHNFQVGNBXRQ",
+ "question": "Protozoa located where make humans sick",
+ "gold": "intestinal",
+ "choices": [
+  {
+   "label": "A",
+   "text": "intestinal"
+  },
+  {
+   "label": "B",
+   "text": "canis lupus"
+  },
+  {
+   "label": "C",
+   "text": "coliform"
+  },
+  {
+   "label": "D",
+   "text": "feet"
+  },
+  {
+   "label": "E",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "F",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "G",
+   "text": "sweat glands"
+  },
+  {
+   "label": "H",
+   "text": "flagella"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Protozoa make humans sick when they become human parasites.",
+  "Intestinal parasites and malaria are endemic."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(intestinal_parasites, endemic)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Protozoa located where make humans sick",
+   "atoms": []
+  },
+  {
+   "text": "Protozoa make humans sick when they become human parasites.",
+   "atoms": []
+  },
+  {
+   "text": "Protozoa are intestinal parasites.",
+   "atoms": [
+    "HasProperty(protozoa, intestinal_parasites)"
+   ]
+  },
+  {
+   "text": "Protozoa are endemic in Africa.",
+   "atoms": [
+    "HasProperty(protozoa, endemic_in_africa)"
+   ]
+  }
+ ],
+ "answer_text": "Protozoa are endemic in Africa.",
+ "answer_atom": "HasProperty(protozoa, endemic_in_africa)",
+ "raw_generation": "Protozoa located where make humans sick\nProtozoa make humans sick when they become human parasites.\nProtozoa are intestinal parasites.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa.\nProtozoa are endemic in Africa."
+}

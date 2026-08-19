@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3OE22WJIGINIWPN9ZBBUYIHMNPRUQ2",
+ "question": "When will a hurricane lose its strength?",
+ "gold": "when it passes over a continent",
+ "choices": [
+  {
+   "label": "A",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "B",
+   "text": "the rate of travel"
+  },
+  {
+   "label": "C",
+   "text": "gas spreads in the air"
+  },
+  {
+   "label": "D",
+   "text": "last stage before adulthood"
+  },
+  {
+   "label": "E",
+   "text": "when it goes over a lake"
+  },
+  {
+   "label": "F",
+   "text": "when it passes over a continent"
+  },
+  {
+   "label": "G",
+   "text": "when it goes over a stream"
+  },
+  {
+   "label": "H",
+   "text": "when it stalls in an ocean"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "when a hurricane moves over land , that hurricane will decrease in strength",
+  "Large bodies of land are called continents."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(when_hurricane_moves, in_strength)"
+  ],
+  [
+   "HasProperty(large_bodies_land, called_continents)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Large bodies of land are called continents.",
+   "atoms": [
+    "HasProperty(large_bodies_land, called_continents)"
+   ]
+  },
+  {
+   "text": "When a hurricane moves over land , that hurricane will decrease in strength.",
+   "atoms": [
+    "not Causes(when_hurricane_moves, in_strength)"
+   ]
+  }
+ ],
+ "answer_text": "When a hurricane moves over land , that hurricane will decrease in strength.",
+ "answer_atom": "not Causes(when_hurricane_moves, in_strength)",
+ "raw_generation": "Large bodies of land are called continents.\nWhen a hurricane moves over land , that hurricane will decrease in strength.\nTherefore a hurricane loses its strength when it moves over land.\n"
+}

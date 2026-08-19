@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3X73LLYYQ1DSO64XJKCEB9XRT3QNHU",
+ "question": "Protective plates over the ends of the fingers are made of what?",
+ "gold": "keratin",
+ "choices": [
+  {
+   "label": "A",
+   "text": "keratin"
+  },
+  {
+   "label": "B",
+   "text": "tissue"
+  },
+  {
+   "label": "C",
+   "text": "a metal"
+  },
+  {
+   "label": "D",
+   "text": "bone"
+  },
+  {
+   "label": "E",
+   "text": "iron oxide"
+  },
+  {
+   "label": "F",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "G",
+   "text": "antigens"
+  },
+  {
+   "label": "H",
+   "text": "Cartilage"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Fingernails prevent injury by forming protective plates over the ends of the fingers.",
+  "Fingernails are also made of keratin."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fingernails, injury_by_forming)"
+  ],
+  [
+   "HasProperty(fingernails, also_made_keratin)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fingernails are also made of keratin.",
+   "atoms": [
+    "HasProperty(fingernails, also_made_keratin)"
+   ]
+  },
+  {
+   "text": "Therefore protective plates over the ends of the fingers are made of keratin.",
+   "atoms": [
+    "MadeOf(protective_plates_over, keratin)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore protective plates over the ends of the fingers are made of keratin.",
+ "answer_atom": "MadeOf(protective_plates_over, keratin)",
+ "raw_generation": "Fingernails prevent injury by forming protective plates over the ends of the fingers.\nFingernails are also made of keratin.\nTherefore protective plates over the ends of the fingers are made of keratin.\n"
+}

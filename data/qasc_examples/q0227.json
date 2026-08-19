@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3PB5A5BD0V5PLPHZJ7D7UCZ0FB8G7O",
+ "question": "What don't cnidarians such as jellyfish and corals have?",
+ "gold": "backbones",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a hosta"
+  },
+  {
+   "label": "B",
+   "text": "backbones"
+  },
+  {
+   "label": "C",
+   "text": "space between"
+  },
+  {
+   "label": "D",
+   "text": "a marine habitat"
+  },
+  {
+   "label": "E",
+   "text": "flagella"
+  },
+  {
+   "label": "F",
+   "text": "sea anemones"
+  },
+  {
+   "label": "G",
+   "text": "cells"
+  },
+  {
+   "label": "H",
+   "text": "cartilage"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Cnidarians are invertebrates such as jellyfish and corals.",
+  "An invertebrate is an animal that has no spine, or backbone."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, invertebrates)"
+  ],
+  [
+   "HasA(invertebrate_animal, no_spine)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An invertebrate is an animal that has no spine, or backbone.",
+   "atoms": [
+    "HasA(invertebrate_animal, no_spine)"
+   ]
+  },
+  {
+   "text": "Cnidarians are invertebrates such as jellyfish and corals.",
+   "atoms": [
+    "HasProperty(cnidarians, invertebrates)"
+   ]
+  },
+  {
+   "text": "Therefore cnidarians such as jellyfish and corals have no spine, or backbone.",
+   "atoms": [
+    "HasA(cnidarians, no_spine)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cnidarians such as jellyfish and corals have no spine, or backbone.",
+ "answer_atom": "HasA(cnidarians, no_spine)",
+ "raw_generation": "An invertebrate is an animal that has no spine, or backbone.\nCnidarians are invertebrates such as jellyfish and corals.\nTherefore cnidarians such as jellyfish and corals have no spine, or backbone.\n"
+}

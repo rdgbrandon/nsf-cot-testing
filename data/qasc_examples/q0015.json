@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3A7Y0R2P2ONTR6DR9Q28LO44JUOJXG",
+ "question": "Sensory organs can be protected by what kind of goggles during experiments?",
+ "gold": "safety",
+ "choices": [
+  {
+   "label": "A",
+   "text": "broken"
+  },
+  {
+   "label": "B",
+   "text": "eyes"
+  },
+  {
+   "label": "C",
+   "text": "lensless"
+  },
+  {
+   "label": "D",
+   "text": "imaginary"
+  },
+  {
+   "label": "E",
+   "text": "Mohs"
+  },
+  {
+   "label": "F",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "G",
+   "text": "safety"
+  },
+  {
+   "label": "H",
+   "text": "skin"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "safety goggles are used for protecting the eyes during experiments",
+  "Eyes Eyes Eyes are probably the most important symbolic sensory organ."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(safety_goggles, protecting_eyes_during)"
+  ],
+  [
+   "HasProperty(eyes_eyes_eyes, probably_most_important)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  },
+  {
+   "text": "Eyes Eyes Eyes are probably the most important symbolic sensory organ.",
+   "atoms": [
+    "HasProperty(eyes_eyes_eyes, probably_most_important)"
+   ]
+  },
+  {
+   "text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+ "answer_atom": "UsedFor(safety_goggles, protecting_eyes_during)",
+ "raw_generation": "Safety goggles are used for protecting the eyes during experiments.\nEyes Eyes Eyes are probably the most important symbolic sensory organ.\nTherefore safety goggles are used for protecting the eyes during experiments.\n"
+}

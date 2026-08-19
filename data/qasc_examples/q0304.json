@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QL2OFSM96H17YTHXSYD0I0BFWINCN",
+ "question": "The number of nonmetal atomic material is what in comparison to the others?",
+ "gold": "far fewer in number",
+ "choices": [
+  {
+   "label": "A",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "B",
+   "text": "Seconds and minutes"
+  },
+  {
+   "label": "C",
+   "text": "to show percents"
+  },
+  {
+   "label": "D",
+   "text": "far fewer in number"
+  },
+  {
+   "label": "E",
+   "text": "percentages"
+  },
+  {
+   "label": "F",
+   "text": "about the same in number"
+  },
+  {
+   "label": "G",
+   "text": "Decimal fractions"
+  },
+  {
+   "label": "H",
+   "text": "occurs over a wide range"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Elements Elements are composed of atoms."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(elements_elements, composed_atoms)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Elements are composed of atoms.",
+   "atoms": [
+    "HasProperty(elements, composed_atoms)"
+   ]
+  },
+  {
+   "text": "Therefore the number of nonmetal atomic material is far fewer in number.",
+   "atoms": [
+    "HasProperty(number_nonmetal_atomic, far_fewer_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the number of nonmetal atomic material is far fewer in number.",
+ "answer_atom": "HasProperty(number_nonmetal_atomic, far_fewer_in)",
+ "raw_generation": "Nonmetal elements are far fewer in number.\nElements are composed of atoms.\nTherefore the number of nonmetal atomic material is far fewer in number.\n"
+}

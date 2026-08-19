@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3RGU30DZTA7IXUENVJ0ZA7O60HTMJU",
+ "question": "When is growth the fastest?",
+ "gold": "Ages 0 to 3",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Lymphocytes"
+  },
+  {
+   "label": "B",
+   "text": "eukaryotic cells"
+  },
+  {
+   "label": "C",
+   "text": "Ages 70-75"
+  },
+  {
+   "label": "D",
+   "text": "Ages 25-30"
+  },
+  {
+   "label": "E",
+   "text": "Ages 12-15"
+  },
+  {
+   "label": "F",
+   "text": "melanin content"
+  },
+  {
+   "label": "G",
+   "text": "Ages 0 to 3"
+  },
+  {
+   "label": "H",
+   "text": "angiosperm"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Growth is faster during infancy than it is during puberty.",
+  "Infancy ends with weaning, usually around year 3."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(growth, faster_during_infancy)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Growth is faster during infancy than it is during puberty.",
+   "atoms": [
+    "HasProperty(growth, faster_during_infancy)"
+   ]
+  },
+  {
+   "text": "Therefore growth is the fastest during infancy.",
+   "atoms": [
+    "HasProperty(growth, fastest_during_infancy)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore growth is the fastest during infancy.",
+ "answer_atom": "HasProperty(growth, fastest_during_infancy)",
+ "raw_generation": "Growth is faster during infancy than it is during puberty.\nInfancy ends with weaning, usually around year 3.\nTherefore growth is the fastest during infancy.\n"
+}

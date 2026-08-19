@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QY5DC2MXRJL50X0LV00MJD8LJRFUZ",
+ "question": "Which of the following can explain the evolutionary part of organism's environment?",
+ "gold": "Phylogeny",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Philosophy"
+  },
+  {
+   "label": "B",
+   "text": "seasonal"
+  },
+  {
+   "label": "C",
+   "text": "Climate"
+  },
+  {
+   "label": "D",
+   "text": "Communication"
+  },
+  {
+   "label": "E",
+   "text": "Galaxy"
+  },
+  {
+   "label": "F",
+   "text": "several"
+  },
+  {
+   "label": "G",
+   "text": "prokaryotes"
+  },
+  {
+   "label": "H",
+   "text": "Phylogeny"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Phylogeny is the evolutionary history of a group of related organisms.",
+  "An organism's behavior is related to the organism's environment."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(phylogeny, evolutionary_history_group)"
+  ],
+  [
+   "HasProperty(organism_s_behavior, related_organism_s)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An organism's behavior is related to the organism's environment.",
+   "atoms": [
+    "HasProperty(organism_s_behavior, related_organism_s)"
+   ]
+  },
+  {
+   "text": "Phylogeny is the evolutionary history of a group of related organisms.",
+   "atoms": [
+    "HasProperty(phylogeny, evolutionary_history_group)"
+   ]
+  },
+  {
+   "text": "Therefore phylogeny is the evolutionary history of a group of related organisms.",
+   "atoms": [
+    "HasProperty(phylogeny, evolutionary_history_group)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore phylogeny is the evolutionary history of a group of related organisms.",
+ "answer_atom": "HasProperty(phylogeny, evolutionary_history_group)",
+ "raw_generation": "An organism's behavior is related to the organism's environment.\nPhylogeny is the evolutionary history of a group of related organisms.\nTherefore phylogeny is the evolutionary history of a group of related organisms.\n"
+}

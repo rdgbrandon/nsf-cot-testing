@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "37WLF8U1WPPBJBZDQOTUMQRXQZN6KZ",
+ "question": "What usually happens after a child is born?",
+ "gold": "Parents take care of the child",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Parents get ultrasounds"
+  },
+  {
+   "label": "B",
+   "text": "Parents bury the child"
+  },
+  {
+   "label": "C",
+   "text": "ejaculate is carried"
+  },
+  {
+   "label": "D",
+   "text": "Parents take care of the child"
+  },
+  {
+   "label": "E",
+   "text": "last stage before adulthood"
+  },
+  {
+   "label": "F",
+   "text": "Parents abandon the child"
+  },
+  {
+   "label": "G",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "H",
+   "text": "sexually maturity"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Birth may be followed by a period of parental care of the offspring.",
+  "Each birth is as unique as the child that is born."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(each_birth, as_unique_as)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Each birth is as unique as the child that is born.",
+   "atoms": [
+    "HasProperty(each_birth, as_unique_as)"
+   ]
+  },
+  {
+   "text": "Therefore each birth is as unique as the child that is born.",
+   "atoms": [
+    "HasProperty(each_birth, as_unique_as)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore each birth is as unique as the child that is born.",
+ "answer_atom": "HasProperty(each_birth, as_unique_as)",
+ "raw_generation": "Each birth is as unique as the child that is born.\nTherefore each birth is as unique as the child that is born.\n"
+}

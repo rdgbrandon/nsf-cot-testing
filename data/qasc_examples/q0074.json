@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "35BLDD71I6WRNWD0RX4CLXV998WVZI",
+ "question": "What parents abandon their eggs?",
+ "gold": "reptile",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lamphreys"
+  },
+  {
+   "label": "B",
+   "text": "platypus"
+  },
+  {
+   "label": "C",
+   "text": "deer"
+  },
+  {
+   "label": "D",
+   "text": "Unsafe"
+  },
+  {
+   "label": "E",
+   "text": "mammal"
+  },
+  {
+   "label": "F",
+   "text": "vorticella"
+  },
+  {
+   "label": "G",
+   "text": "reptile"
+  },
+  {
+   "label": "H",
+   "text": "jellyfish"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Reptile parents provide little if any care to their young.",
+  "After spawning, they abandon their eggs and provide no parental care."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(reptile_parents, little_if_care)"
+  ],
+  [
+   "HasA(after_spawning_they, no_parental_care)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Reptile parents provide little if any care to their young.",
+   "atoms": [
+    "HasA(reptile_parents, little_if_care)"
+   ]
+  },
+  {
+   "text": "After spawning, they abandon their eggs and provide no parental care.",
+   "atoms": [
+    "HasA(after_spawning_they, no_parental_care)"
+   ]
+  }
+ ],
+ "answer_text": "After spawning, they abandon their eggs and provide no parental care.",
+ "answer_atom": "HasA(after_spawning_they, no_parental_care)",
+ "raw_generation": "Reptile parents provide little if any care to their young.\nAfter spawning, they abandon their eggs and provide no parental care.\nTherefore reptile parents abandon their eggs.\n"
+}

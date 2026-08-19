@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3NGI5ARFTT4HNGVWXAMLNBMFAWMP1O",
+ "question": "what exists between dogs and humans?",
+ "gold": "mutualism",
+ "choices": [
+  {
+   "label": "A",
+   "text": "mutualism"
+  },
+  {
+   "label": "B",
+   "text": "gravity"
+  },
+  {
+   "label": "C",
+   "text": "communication"
+  },
+  {
+   "label": "D",
+   "text": "antigens"
+  },
+  {
+   "label": "E",
+   "text": "several genes"
+  },
+  {
+   "label": "F",
+   "text": "space between"
+  },
+  {
+   "label": "G",
+   "text": "electrons"
+  },
+  {
+   "label": "H",
+   "text": "german shepherd"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Dogs and humans are symbiotic species."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasProperty(dogs, symbiotic_species)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Dogs and humans are symbiotic species.",
+   "atoms": [
+    "HasProperty(dogs, symbiotic_species)"
+   ]
+  },
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  }
+ ],
+ "answer_text": "Mutualism is a symbiotic relationship in which both species benefit.",
+ "answer_atom": "IsA(mutualism, symbiotic_relationship_in)",
+ "raw_generation": "Dogs and humans are symbiotic species.\nMutualism is a symbiotic relationship in which both species benefit.\nTherefore dogs and humans benefit from mutualism.\n"
+}

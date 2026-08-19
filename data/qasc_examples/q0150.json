@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3PW9OPU9PQJLV9UQVCB9RYEMZPO21E",
+ "question": "Kidney failure may be treated by the mechanical process of cleaning the what?",
+ "gold": "blood",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lymph"
+  },
+  {
+   "label": "B",
+   "text": "blood"
+  },
+  {
+   "label": "C",
+   "text": "cells"
+  },
+  {
+   "label": "D",
+   "text": "fluid"
+  },
+  {
+   "label": "E",
+   "text": "surface"
+  },
+  {
+   "label": "F",
+   "text": "damage"
+  },
+  {
+   "label": "G",
+   "text": "bone"
+  },
+  {
+   "label": "H",
+   "text": "liquids"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Kidney failure may be treated with dialysis.",
+  "Dialysis is the mechanical process of cleaning the blood."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(dialysis, mechanical_process_cleaning)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Dialysis is the mechanical process of cleaning the blood.",
+   "atoms": [
+    "HasProperty(dialysis, mechanical_process_cleaning)"
+   ]
+  },
+  {
+   "text": "Therefore dialysis is the mechanical process of cleaning the blood.",
+   "atoms": [
+    "HasProperty(dialysis, mechanical_process_cleaning)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore dialysis is the mechanical process of cleaning the blood.",
+ "answer_atom": "HasProperty(dialysis, mechanical_process_cleaning)",
+ "raw_generation": "Kidney failure may be treated by the mechanical process of cleaning the blood.\nDialysis is the mechanical process of cleaning the blood.\nTherefore dialysis is the mechanical process of cleaning the blood.\n"
+}

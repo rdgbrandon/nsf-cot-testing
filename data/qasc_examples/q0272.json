@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DY46V3X3PHCIOEWEIFJSVUF8GA555",
+ "question": "A 100 cm stick is used to measure what?",
+ "gold": "distance",
+ "choices": [
+  {
+   "label": "A",
+   "text": "friction"
+  },
+  {
+   "label": "B",
+   "text": "distance"
+  },
+  {
+   "label": "C",
+   "text": "sub-atomic distance"
+  },
+  {
+   "label": "D",
+   "text": "visibility"
+  },
+  {
+   "label": "E",
+   "text": "asynchronous distance"
+  },
+  {
+   "label": "F",
+   "text": "strength"
+  },
+  {
+   "label": "G",
+   "text": "rainfall"
+  },
+  {
+   "label": "H",
+   "text": "vibration"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "Meter stick is 100 cm."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(meter_stick, 100_cm)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A meter stick is used to measure distance.",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "A meter stick is 100 cm.",
+   "atoms": [
+    "HasProperty(meter_stick, 100_cm)"
+   ]
+  },
+  {
+   "text": "Therefore a meter stick is used to measure distance.",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a meter stick is used to measure distance.",
+ "answer_atom": "UsedFor(meter_stick, measure_distance)",
+ "raw_generation": "A meter stick is used to measure distance.\nA meter stick is 100 cm.\nTherefore a meter stick is used to measure distance.\n"
+}

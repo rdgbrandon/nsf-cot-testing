@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "33L7PJKHCGXXQ88ODC4K7VAKC4V8TB",
+ "question": "What are forms mountains?",
+ "gold": "moving plates",
+ "choices": [
+  {
+   "label": "A",
+   "text": "very complex"
+  },
+  {
+   "label": "B",
+   "text": "lamphreys"
+  },
+  {
+   "label": "C",
+   "text": "permanent"
+  },
+  {
+   "label": "D",
+   "text": "energy"
+  },
+  {
+   "label": "E",
+   "text": "horses"
+  },
+  {
+   "label": "F",
+   "text": "moving plates"
+  },
+  {
+   "label": "G",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "H",
+   "text": "life"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "Earthquakes Earthquakes are the results of moving plates."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  [
+   "HasProperty(earthquakes_earthquakes, results_moving_plates)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Earthquakes are the results of moving plates.",
+   "atoms": [
+    "HasProperty(earthquakes, results_moving_plates)"
+   ]
+  },
+  {
+   "text": "Therefore mountains are formed by earthquakes.",
+   "atoms": [
+    "HasProperty(mountains, formed_by_earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore mountains are formed by earthquakes.",
+ "answer_atom": "HasProperty(mountains, formed_by_earthquakes)",
+ "raw_generation": "Earthquakes are the results of moving plates.\nEarthquakes are the results of moving plates.\nTherefore mountains are formed by earthquakes.\n"
+}

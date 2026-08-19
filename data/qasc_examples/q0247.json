@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3L70J4KAZGL4S756OKOJYIYT0ILDA4",
+ "question": "Fluid that reduces the acidity of food is stored in",
+ "gold": "the gallbladder",
+ "choices": [
+  {
+   "label": "A",
+   "text": "the throat"
+  },
+  {
+   "label": "B",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "C",
+   "text": "the rectum"
+  },
+  {
+   "label": "D",
+   "text": "the gallbladder"
+  },
+  {
+   "label": "E",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "F",
+   "text": "the small intestine"
+  },
+  {
+   "label": "G",
+   "text": "holding nutrients"
+  },
+  {
+   "label": "H",
+   "text": "intestinal"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Bile reduces the acidity of food entering from the highly acidic stomach.",
+  "Bile, a fluid made by the liver, is stored in the gallbladder."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bile, acidity_food_entering)"
+  ],
+  [
+   "HasProperty(bile_fluid_made, stored_in_gallbladder)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bile, a fluid made by the liver, is stored in the gallbladder.",
+   "atoms": [
+    "HasProperty(bile_fluid_made, stored_in_gallbladder)"
+   ]
+  },
+  {
+   "text": "Therefore bile is stored in the gallbladder.",
+   "atoms": [
+    "HasProperty(bile, stored_in_gallbladder)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bile is stored in the gallbladder.",
+ "answer_atom": "HasProperty(bile, stored_in_gallbladder)",
+ "raw_generation": "Bile, a fluid made by the liver, is stored in the gallbladder.\nBile reduces the acidity of food.\nTherefore bile is stored in the gallbladder.\n"
+}

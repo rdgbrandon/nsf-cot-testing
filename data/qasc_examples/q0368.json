@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3CFJTT4SXTP3HGNU9VDAFOCGQHAI7A",
+ "question": "what decreases in strength as the move over land?",
+ "gold": "extremely dangerous storms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "clouds"
+  },
+  {
+   "label": "B",
+   "text": "trucks and cars"
+  },
+  {
+   "label": "C",
+   "text": "soil"
+  },
+  {
+   "label": "D",
+   "text": "single cell microorganisms"
+  },
+  {
+   "label": "E",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "F",
+   "text": "detritus and detrital organism"
+  },
+  {
+   "label": "G",
+   "text": "extremely dangerous storms"
+  },
+  {
+   "label": "H",
+   "text": "weathering"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "when a hurricane moves over land , that hurricane will decrease in strength",
+  "Hurricanes are extremely dangerous storms."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(when_hurricane_moves, in_strength)"
+  ],
+  [
+   "HasProperty(hurricanes, extremely_dangerous_storms)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Hurricanes are extremely dangerous storms.",
+   "atoms": [
+    "HasProperty(hurricanes, extremely_dangerous_storms)"
+   ]
+  },
+  {
+   "text": "When a hurricane moves over land, that hurricane will decrease in strength.",
+   "atoms": [
+    "not Causes(when_hurricane_moves, in_strength)"
+   ]
+  },
+  {
+   "text": "Therefore hurricanes are extremely dangerous storms when they move over land.",
+   "atoms": [
+    "CapableOf(hurricanes_extremely_dangerous, over_land)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hurricanes are extremely dangerous storms when they move over land.",
+ "answer_atom": "CapableOf(hurricanes_extremely_dangerous, over_land)",
+ "raw_generation": "Hurricanes are extremely dangerous storms.\nWhen a hurricane moves over land, that hurricane will decrease in strength.\nTherefore hurricanes are extremely dangerous storms when they move over land.\n"
+}

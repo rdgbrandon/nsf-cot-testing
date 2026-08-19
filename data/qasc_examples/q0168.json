@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "33IZTU6J810MQ9WHWKBMDPVR127XSG",
+ "question": "what takes visibility to near zero?",
+ "gold": "bad weather",
+ "choices": [
+  {
+   "label": "A",
+   "text": "moving plates"
+  },
+  {
+   "label": "B",
+   "text": "clear skies"
+  },
+  {
+   "label": "C",
+   "text": "a speedometer"
+  },
+  {
+   "label": "D",
+   "text": "road bends"
+  },
+  {
+   "label": "E",
+   "text": "Seisometers"
+  },
+  {
+   "label": "F",
+   "text": "bad weather"
+  },
+  {
+   "label": "G",
+   "text": "mountain air"
+  },
+  {
+   "label": "H",
+   "text": "lack of rain"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "bad weather decreases visibility while driving",
+  "While driving to the Small Boat Harbor tournament site, the fog had taken visibility to near zero."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bad_weather, visibility_while_driving)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "bad weather decreases visibility while driving",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  },
+  {
+   "text": "Therefore bad weather decreases visibility while driving",
+   "atoms": [
+    "not Causes(bad_weather, visibility_while_driving)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bad weather decreases visibility while driving",
+ "answer_atom": "not Causes(bad_weather, visibility_while_driving)",
+ "raw_generation": "bad weather decreases visibility while driving\nTherefore bad weather decreases visibility while driving\n"
+}

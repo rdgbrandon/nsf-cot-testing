@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3GS6S824SQWALWZMEJYECC7E4D2WN6",
+ "question": "Spring days can see what",
+ "gold": "rain weather",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rain weather"
+  },
+  {
+   "label": "B",
+   "text": "rivers freezing"
+  },
+  {
+   "label": "C",
+   "text": "changes in size"
+  },
+  {
+   "label": "D",
+   "text": "melting glaciers"
+  },
+  {
+   "label": "E",
+   "text": "deposits"
+  },
+  {
+   "label": "F",
+   "text": "Seisometers"
+  },
+  {
+   "label": "G",
+   "text": "shorter days"
+  },
+  {
+   "label": "H",
+   "text": "measure of motion"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "if weather is stormy then there is a greater chance of rain",
+  "Spring days can be stormy."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(if_weather_stormy, greater_chance_rain)"
+  ],
+  [
+   "CapableOf(spring_days, stormy)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "If weather is stormy then there is a greater chance of rain.",
+   "atoms": [
+    "IsA(if_weather_stormy, greater_chance_rain)"
+   ]
+  },
+  {
+   "text": "Therefore Spring days can see what.",
+   "atoms": [
+    "CapableOf(spring_days, see_what)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore Spring days can see what.",
+ "answer_atom": "CapableOf(spring_days, see_what)",
+ "raw_generation": "If weather is stormy then there is a greater chance of rain.\nTherefore Spring days can see what.\n"
+}

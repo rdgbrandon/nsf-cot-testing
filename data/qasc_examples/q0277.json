@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z7ISHFUH0UTCKHNJ4T2TJB1ZFU8Z0",
+ "question": "The amount of melanin pigment in skin is a",
+ "gold": "polygenic trait",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Synchronous"
+  },
+  {
+   "label": "B",
+   "text": "intensity"
+  },
+  {
+   "label": "C",
+   "text": "polygenic trait"
+  },
+  {
+   "label": "D",
+   "text": "measures"
+  },
+  {
+   "label": "E",
+   "text": "protect passengers"
+  },
+  {
+   "label": "F",
+   "text": "a producer"
+  },
+  {
+   "label": "G",
+   "text": "key element"
+  },
+  {
+   "label": "H",
+   "text": "a small molecule"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Skin color is determined by the melanin pigment in the skin cells."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(skin_color, determined_by_melanin)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is determined by the melanin pigment in the skin cells.",
+   "atoms": [
+    "HasProperty(skin_color, determined_by_melanin)"
+   ]
+  },
+  {
+   "text": "The amount of melanin pigment in skin is a polygenic trait.",
+   "atoms": [
+    "IsA(melanin_pigment_in, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Therefore the amount of melanin pigment in skin is determined by the",
+   "atoms": [
+    "HasProperty(melanin_pigment_in, determined_by)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the amount of melanin pigment in skin is determined by the",
+ "answer_atom": "HasProperty(melanin_pigment_in, determined_by)",
+ "raw_generation": "Skin color is determined by the melanin pigment in the skin cells.\nThe amount of melanin pigment in skin is a polygenic trait.\nTherefore the amount of melanin pigment in skin is determined by the\nmelanin pigment in the skin cells.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "38YMOXR4MUY2EBTUF2CXA1LS9L7W6M",
+ "question": "What can be used to measure seconds?",
+ "gold": "Watch",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Watch"
+  },
+  {
+   "label": "B",
+   "text": "seconds"
+  },
+  {
+   "label": "C",
+   "text": "fluid"
+  },
+  {
+   "label": "D",
+   "text": "Ruler"
+  },
+  {
+   "label": "E",
+   "text": "goggles"
+  },
+  {
+   "label": "F",
+   "text": "glasses"
+  },
+  {
+   "label": "G",
+   "text": "Drill"
+  },
+  {
+   "label": "H",
+   "text": "Scale"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a watch is used for measuring time",
+  "Times are measured in seconds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(watch, measuring_time)"
+  ],
+  [
+   "HasProperty(times, measured_in_seconds)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a watch is used for measuring time",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  },
+  {
+   "text": "Times are measured in seconds.",
+   "atoms": [
+    "HasProperty(times, measured_in_seconds)"
+   ]
+  },
+  {
+   "text": "Therefore a watch can be used to measure seconds.",
+   "atoms": [
+    "CapableOf(watch, used_measure_seconds)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a watch can be used to measure seconds.",
+ "answer_atom": "CapableOf(watch, used_measure_seconds)",
+ "raw_generation": "a watch is used for measuring time\nTimes are measured in seconds.\nTherefore a watch can be used to measure seconds.\n"
+}

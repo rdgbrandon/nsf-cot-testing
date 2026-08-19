@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "369J354OFD96HP3U0X8FOYZ4DM6G68",
+ "question": "What device is used to give ratings on the Richter scale",
+ "gold": "Seismometer",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Anemometer"
+  },
+  {
+   "label": "B",
+   "text": "weater"
+  },
+  {
+   "label": "C",
+   "text": "feedback"
+  },
+  {
+   "label": "D",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "E",
+   "text": "Hygrometer"
+  },
+  {
+   "label": "F",
+   "text": "Plate tectonics"
+  },
+  {
+   "label": "G",
+   "text": "Thermometer"
+  },
+  {
+   "label": "H",
+   "text": "Seismometer"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a seismometer is used to measure the strength or magnitude of an earthquake",
+  "The Richter scale provides information on the magnitude or inherent strength of the earthquake."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismometer, measure_strength)"
+  ],
+  [
+   "HasA(richter_scale, information_on_magnitude)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "The Richter scale provides information on the magnitude or inherent strength of the earthquake.",
+   "atoms": [
+    "HasA(richter_scale, information_on_magnitude)"
+   ]
+  },
+  {
+   "text": "The Richter scale is used to measure the strength or magnitude of an earthquake.",
+   "atoms": [
+    "UsedFor(richter_scale, measure_strength)"
+   ]
+  },
+  {
+   "text": "Therefore the Richter scale is used to measure the magnitude or inherent strength of an earthquake.",
+   "atoms": [
+    "UsedFor(richter_scale, measure_magnitude)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the Richter scale is used to measure the magnitude or inherent strength of an earthquake.",
+ "answer_atom": "UsedFor(richter_scale, measure_magnitude)",
+ "raw_generation": "The Richter scale provides information on the magnitude or inherent strength of the earthquake.\nThe Richter scale is used to measure the strength or magnitude of an earthquake.\nTherefore the Richter scale is used to measure the magnitude or inherent strength of an earthquake.\n"
+}

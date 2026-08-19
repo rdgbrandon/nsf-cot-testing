@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZAZR5XV01HVON700G97V57KRHLCZ4",
+ "question": "An important  factor for transplants is",
+ "gold": "blood type",
+ "choices": [
+  {
+   "label": "A",
+   "text": "eye color"
+  },
+  {
+   "label": "B",
+   "text": "safe operation"
+  },
+  {
+   "label": "C",
+   "text": "blood type"
+  },
+  {
+   "label": "D",
+   "text": "protection"
+  },
+  {
+   "label": "E",
+   "text": "saves lives"
+  },
+  {
+   "label": "F",
+   "text": "melanin content"
+  },
+  {
+   "label": "G",
+   "text": "skin color"
+  },
+  {
+   "label": "H",
+   "text": "bone structure"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Blood type is important for medical reasons.",
+  "Transplants are medical miracles."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(blood_type, important_for_medical)"
+  ],
+  [
+   "HasProperty(transplants, medical_miracles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Blood type is important for medical reasons.",
+   "atoms": [
+    "HasProperty(blood_type, important_for_medical)"
+   ]
+  },
+  {
+   "text": "Transplants are medical miracles.",
+   "atoms": [
+    "HasProperty(transplants, medical_miracles)"
+   ]
+  },
+  {
+   "text": "Therefore blood type is important for transplants.",
+   "atoms": [
+    "HasProperty(blood_type, important_for_transplants)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood type is important for transplants.",
+ "answer_atom": "HasProperty(blood_type, important_for_transplants)",
+ "raw_generation": "Blood type is important for medical reasons.\nTransplants are medical miracles.\nTherefore blood type is important for transplants.\n"
+}

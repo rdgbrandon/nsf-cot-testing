@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3IXQG4FA2TXX8RXHIIJD7XZ9QI6B90",
+ "question": "What does a speedometer measure when travelling in a vehicle?",
+ "gold": "velocity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "velocity"
+  },
+  {
+   "label": "B",
+   "text": "calibrated"
+  },
+  {
+   "label": "C",
+   "text": "mileage"
+  },
+  {
+   "label": "D",
+   "text": "Seisometers"
+  },
+  {
+   "label": "E",
+   "text": "direction"
+  },
+  {
+   "label": "F",
+   "text": "navigation"
+  },
+  {
+   "label": "G",
+   "text": "it increases"
+  },
+  {
+   "label": "H",
+   "text": "key element"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a speedometer is used for giving a driver feedback on the speed of their vehicle",
+  "Speed is the magnitude of velocity."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(speedometer, giving_driver_feedback)"
+  ],
+  [
+   "HasProperty(speed, magnitude_velocity)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a speedometer is used for giving a driver feedback on the speed of their vehicle",
+   "atoms": [
+    "UsedFor(speedometer, giving_driver_feedback)"
+   ]
+  },
+  {
+   "text": "Speed is the magnitude of velocity.",
+   "atoms": [
+    "HasProperty(speed, magnitude_velocity)"
+   ]
+  }
+ ],
+ "answer_text": "Speed is the magnitude of velocity.",
+ "answer_atom": "HasProperty(speed, magnitude_velocity)",
+ "raw_generation": "a speedometer is used for giving a driver feedback on the speed of their vehicle\nSpeed is the magnitude of velocity.\nTherefore a speedometer measures the magnitude of velocity.\n"
+}

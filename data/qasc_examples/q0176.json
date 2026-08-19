@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZSANO2JCF65QN5WWQ507IVKCJSSFO",
+ "question": "the Moh's scale of hardness is used by doing what to the materials",
+ "gold": "scratching",
+ "choices": [
+  {
+   "label": "A",
+   "text": "heating"
+  },
+  {
+   "label": "B",
+   "text": "tool extensions"
+  },
+  {
+   "label": "C",
+   "text": "protection"
+  },
+  {
+   "label": "D",
+   "text": "classified"
+  },
+  {
+   "label": "E",
+   "text": "scratching"
+  },
+  {
+   "label": "F",
+   "text": "as a base"
+  },
+  {
+   "label": "G",
+   "text": "how they move"
+  },
+  {
+   "label": "H",
+   "text": "Cladistics"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "To figure out the hardness of a mineral, the Moh's scale of hardness is used."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "HasProperty(figure_out_hardness, used)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "To figure out the hardness of a mineral, the Moh's scale of hardness is used.",
+   "atoms": [
+    "HasProperty(figure_out_hardness, used)"
+   ]
+  },
+  {
+   "text": "The Moh's scale of hardness is used by doing what to the materials.",
+   "atoms": [
+    "HasProperty(moh_s_scale, used_by_doing)"
+   ]
+  }
+ ],
+ "answer_text": "The Moh's scale of hardness is used by doing what to the materials.",
+ "answer_atom": "HasProperty(moh_s_scale, used_by_doing)",
+ "raw_generation": "To figure out the hardness of a mineral, the Moh's scale of hardness is used.\nThe Moh's scale of hardness is used by doing what to the materials.\n"
+}

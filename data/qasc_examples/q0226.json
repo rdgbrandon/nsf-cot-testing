@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3VA45EW49NMZ2GJVIA96YBHP3AQ1OO",
+ "question": "Food is easier to chew because it is moistened by saliva from glands found where?",
+ "gold": "in the mouth",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "B",
+   "text": "tooth enamel"
+  },
+  {
+   "label": "C",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "humans"
+  },
+  {
+   "label": "F",
+   "text": "in the sinus"
+  },
+  {
+   "label": "G",
+   "text": "in the stomach"
+  },
+  {
+   "label": "H",
+   "text": "in the mouth"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+  "Salivary glands are found in the mouth."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(food, easier_chew_because)"
+  ],
+  [
+   "AtLocation(salivary_glands, mouth)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Food is easier to chew because it is moistened by saliva from the salivary glands.",
+   "atoms": [
+    "HasProperty(food, easier_chew_because)"
+   ]
+  },
+  {
+   "text": "Salivary glands are found in the mouth.",
+   "atoms": [
+    "AtLocation(salivary_glands, mouth)"
+   ]
+  }
+ ],
+ "answer_text": "Salivary glands are found in the mouth.",
+ "answer_atom": "AtLocation(salivary_glands, mouth)",
+ "raw_generation": "Food is easier to chew because it is moistened by saliva from the salivary glands.\nSalivary glands are found in the mouth.\nTherefore the salivary glands moisten food.\n"
+}

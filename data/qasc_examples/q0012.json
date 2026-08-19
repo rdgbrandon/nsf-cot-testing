@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "31Q0U3WYDPESHARW1OS4NPVU8ND710",
+ "question": "What measures hours, seconds, and minutes?",
+ "gold": "A watch",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Laboratory"
+  },
+  {
+   "label": "B",
+   "text": "The sun"
+  },
+  {
+   "label": "C",
+   "text": "Pacific"
+  },
+  {
+   "label": "D",
+   "text": "A candle"
+  },
+  {
+   "label": "E",
+   "text": "weater"
+  },
+  {
+   "label": "F",
+   "text": "A watch"
+  },
+  {
+   "label": "G",
+   "text": "A metronome"
+  },
+  {
+   "label": "H",
+   "text": "a hosta"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a watch is used for measuring time",
+  "Time is measured using hours, seconds, and minutes."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(watch, measuring_time)"
+  ],
+  [
+   "HasProperty(time, measured_using_hours)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a watch is used for measuring time",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  },
+  {
+   "text": "Time is measured using hours, seconds, and minutes.",
+   "atoms": [
+    "HasProperty(time, measured_using_hours)"
+   ]
+  },
+  {
+   "text": "Therefore a watch is used for measuring time.",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a watch is used for measuring time.",
+ "answer_atom": "UsedFor(watch, measuring_time)",
+ "raw_generation": "a watch is used for measuring time\nTime is measured using hours, seconds, and minutes.\nTherefore a watch is used for measuring time.\n"
+}

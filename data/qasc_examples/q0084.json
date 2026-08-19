@@ -1,0 +1,74 @@
+{
+ "dataset": "QASC",
+ "qid": "39JEC7537U0EF32QZJK4AZUO2CMVC5",
+ "question": "What is a tetraceratops?",
+ "gold": "Pelycosaur",
+ "choices": [
+  {
+   "label": "A",
+   "text": "flexible"
+  },
+  {
+   "label": "B",
+   "text": "aquatic animals"
+  },
+  {
+   "label": "C",
+   "text": "coelenterates"
+  },
+  {
+   "label": "D",
+   "text": "canis lupus"
+  },
+  {
+   "label": "E",
+   "text": "weater"
+  },
+  {
+   "label": "F",
+   "text": "a producer"
+  },
+  {
+   "label": "G",
+   "text": "angiosperm"
+  },
+  {
+   "label": "H",
+   "text": "Pelycosaur"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Some pelycosaurs gave rise to a group of animals called therapsids.",
+  "Tetraceratops is the oldest known therapsid."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(tetraceratops, oldest_known_therapsid)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Tetraceratops is the oldest known therapsid.",
+   "atoms": [
+    "HasProperty(tetraceratops, oldest_known_therapsid)"
+   ]
+  },
+  {
+   "text": "Tetraceratops is a pelycosaur.",
+   "atoms": [
+    "IsA(tetraceratops, pelycosaur)"
+   ]
+  },
+  {
+   "text": "Therefore tetraceratops is a therapsid.",
+   "atoms": [
+    "IsA(tetraceratops, therapsid)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore tetraceratops is a therapsid.",
+ "answer_atom": "IsA(tetraceratops, therapsid)",
+ "raw_generation": "Tetraceratops is the oldest known therapsid.\nTetraceratops is a pelycosaur.\nTherefore tetraceratops is a therapsid.\n"
+}

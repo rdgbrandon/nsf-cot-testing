@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30LSNF239UUWVFQO3JWFJXV8GIRI2W",
+ "question": "When is butter a solid?",
+ "gold": "around 5 to 27 degrees Celsius",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rapid changes occur"
+  },
+  {
+   "label": "B",
+   "text": "protect eyes in the lab"
+  },
+  {
+   "label": "C",
+   "text": "around 5 to 27 degrees Celsius"
+  },
+  {
+   "label": "D",
+   "text": "one effect of diabetes"
+  },
+  {
+   "label": "E",
+   "text": "protein foreign to the body."
+  },
+  {
+   "label": "F",
+   "text": "natural atmosphere component"
+  },
+  {
+   "label": "G",
+   "text": "reduce acidity of food"
+  },
+  {
+   "label": "H",
+   "text": "speed at which sound moves"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Butter is a fat that is a solid at room temperature.",
+  "Room temperatures between 40 and 80 Fahrenheit, or 5 and 27 Celsius, are best for storage."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(butter, fat_solid_at)"
+  ],
+  [
+   "HasProperty(room_temperatures_between, best_for_storage)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Room temperatures between 40 and 80 Fahrenheit, or 5 and 27 Celsius, are best for storage.",
+   "atoms": [
+    "HasProperty(room_temperatures_between, best_for_storage)"
+   ]
+  },
+  {
+   "text": "Butter is a fat that is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, fat_solid_at)"
+   ]
+  },
+  {
+   "text": "Therefore butter is a solid at room temperature.",
+   "atoms": [
+    "IsA(butter, solid_at_room)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore butter is a solid at room temperature.",
+ "answer_atom": "IsA(butter, solid_at_room)",
+ "raw_generation": "Room temperatures between 40 and 80 Fahrenheit, or 5 and 27 Celsius, are best for storage.\nButter is a fat that is a solid at room temperature.\nTherefore butter is a solid at room temperature.\n"
+}

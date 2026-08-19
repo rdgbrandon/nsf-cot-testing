@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3UXUOQ9OKEWOBY4WX7LXYQOXIOKA7C",
+ "question": "What eats in a similar way to a baleen whale?",
+ "gold": "a sponge",
+ "choices": [
+  {
+   "label": "A",
+   "text": "paramecium"
+  },
+  {
+   "label": "B",
+   "text": "a sponge"
+  },
+  {
+   "label": "C",
+   "text": "prokaryotes"
+  },
+  {
+   "label": "D",
+   "text": "angiosperm"
+  },
+  {
+   "label": "E",
+   "text": "animals"
+  },
+  {
+   "label": "F",
+   "text": "weater"
+  },
+  {
+   "label": "G",
+   "text": "a producer"
+  },
+  {
+   "label": "H",
+   "text": "lynx"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Sponges are filter feeders.",
+  "Baleen whales are filter feeders."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sponges, filter_feeders)"
+  ],
+  [
+   "HasProperty(baleen_whales, filter_feeders)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sponges are filter feeders.",
+   "atoms": [
+    "HasProperty(sponges, filter_feeders)"
+   ]
+  },
+  {
+   "text": "Baleen whales are filter feeders.",
+   "atoms": [
+    "HasProperty(baleen_whales, filter_feeders)"
+   ]
+  }
+ ],
+ "answer_text": "Baleen whales are filter feeders.",
+ "answer_atom": "HasProperty(baleen_whales, filter_feeders)",
+ "raw_generation": "Sponges are filter feeders.\nBaleen whales are filter feeders.\nTherefore sponges and baleen whales eat in a similar way.\n"
+}

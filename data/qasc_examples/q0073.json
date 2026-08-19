@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3KGTPGBS6XK146LOX0LT20JJNLOU2J",
+ "question": "Webs are built to capture food by what legged creatures?",
+ "gold": "eight",
+ "choices": [
+  {
+   "label": "A",
+   "text": "six"
+  },
+  {
+   "label": "B",
+   "text": "nine"
+  },
+  {
+   "label": "C",
+   "text": "animals"
+  },
+  {
+   "label": "D",
+   "text": "Worms"
+  },
+  {
+   "label": "E",
+   "text": "four"
+  },
+  {
+   "label": "F",
+   "text": "adult"
+  },
+  {
+   "label": "G",
+   "text": "eight"
+  },
+  {
+   "label": "H",
+   "text": "lynx"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a spider web is used to capture food by spiders",
+  "Spider Spiders have eight legs."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(spider_web, capture_food_by)"
+  ],
+  [
+   "HasA(spider_spiders, eight_legs)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Spider Spiders have eight legs.",
+   "atoms": [
+    "HasA(spider_spiders, eight_legs)"
+   ]
+  },
+  {
+   "text": "Therefore webs are built to capture food by spiders.",
+   "atoms": [
+    "HasProperty(webs, built_capture_food)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore webs are built to capture food by spiders.",
+ "answer_atom": "HasProperty(webs, built_capture_food)",
+ "raw_generation": "Spider Spiders have eight legs.\nTherefore webs are built to capture food by spiders.\n"
+}

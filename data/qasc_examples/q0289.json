@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3V5Q80FXIXQH5C85IGPSFRTJXGV32E",
+ "question": "what are therapsids?",
+ "gold": "animals",
+ "choices": [
+  {
+   "label": "A",
+   "text": "bacteria"
+  },
+  {
+   "label": "B",
+   "text": "animals"
+  },
+  {
+   "label": "C",
+   "text": "lamphreys"
+  },
+  {
+   "label": "D",
+   "text": "tigers"
+  },
+  {
+   "label": "E",
+   "text": "prokaryote"
+  },
+  {
+   "label": "F",
+   "text": "marine"
+  },
+  {
+   "label": "G",
+   "text": "arachnids"
+  },
+  {
+   "label": "H",
+   "text": "aquatic"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Some pelycosaurs gave rise to a group of animals called therapsids.",
+  "Pelycosaurs and therapsids are theropsids."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(pelycosaurs, theropsids)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Pelycosaurs and therapsids are theropsids.",
+   "atoms": [
+    "HasProperty(pelycosaurs, theropsids)"
+   ]
+  },
+  {
+   "text": "Therefore therapsids are theropsids.",
+   "atoms": [
+    "HasProperty(therapsids, theropsids)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore therapsids are theropsids.",
+ "answer_atom": "HasProperty(therapsids, theropsids)",
+ "raw_generation": "Pelycosaurs and therapsids are theropsids.\nPelycosaurs gave rise to a group of animals called therapsids.\nTherefore therapsids are theropsids.\n"
+}

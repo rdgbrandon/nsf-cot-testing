@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KWTYT08702QKDHH65VQ9KQCKOLL5A",
+ "question": "The period of most rapid growth after birth is when they are what?",
+ "gold": "a baby",
+ "choices": [
+  {
+   "label": "A",
+   "text": "grow"
+  },
+  {
+   "label": "B",
+   "text": "mammals"
+  },
+  {
+   "label": "C",
+   "text": "pregnancy"
+  },
+  {
+   "label": "D",
+   "text": "22 months"
+  },
+  {
+   "label": "E",
+   "text": "animals"
+  },
+  {
+   "label": "F",
+   "text": "eight"
+  },
+  {
+   "label": "G",
+   "text": "a baby"
+  },
+  {
+   "label": "H",
+   "text": "cells"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Infancy is the period of most rapid growth after birth.",
+  "While a baby is very young, during infancy, co-sleeping is very convenient for feeding schedules."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(infancy, period_most_rapid)"
+  ],
+  [
+   "HasProperty(while_baby, very_young_during)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Infancy is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  },
+  {
+   "text": "While a baby is very young, during infancy, co-sleeping is very convenient for feeding schedules.",
+   "atoms": [
+    "HasProperty(while_baby, very_young_during)"
+   ]
+  },
+  {
+   "text": "Therefore the period of most rapid growth after birth is when they are very young.",
+   "atoms": [
+    "HasProperty(period_most_rapid, when_they_very)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the period of most rapid growth after birth is when they are very young.",
+ "answer_atom": "HasProperty(period_most_rapid, when_they_very)",
+ "raw_generation": "Infancy is the period of most rapid growth after birth.\nWhile a baby is very young, during infancy, co-sleeping is very convenient for feeding schedules.\nTherefore the period of most rapid growth after birth is when they are very young.\n"
+}

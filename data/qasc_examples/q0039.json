@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37W3JXSD6674XV30LL7PTS5L9D2YWR",
+ "question": "What is used to measure seconds?",
+ "gold": "stopwatches",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "B",
+   "text": "a metal"
+  },
+  {
+   "label": "C",
+   "text": "meter sticks"
+  },
+  {
+   "label": "D",
+   "text": "graduated cylinders"
+  },
+  {
+   "label": "E",
+   "text": "their speed"
+  },
+  {
+   "label": "F",
+   "text": "a hosta"
+  },
+  {
+   "label": "G",
+   "text": "stopwatches"
+  },
+  {
+   "label": "H",
+   "text": "vibration"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a stopwatch is used to measure time",
+  "Time in seconds is available with times or itimes ."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(stopwatch, measure_time)"
+  ],
+  [
+   "HasProperty(time_in_seconds, available_with_times)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a stopwatch is used to measure time",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  },
+  {
+   "text": "Time in seconds is available with times or itimes .",
+   "atoms": [
+    "HasProperty(time_in_seconds, available_with_times)"
+   ]
+  },
+  {
+   "text": "Therefore a stopwatch is used to measure seconds.",
+   "atoms": [
+    "UsedFor(stopwatch, measure_seconds)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a stopwatch is used to measure seconds.",
+ "answer_atom": "UsedFor(stopwatch, measure_seconds)",
+ "raw_generation": "a stopwatch is used to measure time\nTime in seconds is available with times or itimes .\nTherefore a stopwatch is used to measure seconds.\n"
+}

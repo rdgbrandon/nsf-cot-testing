@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37UQDCYH6XU83M7U82CTUD2A0D17VH",
+ "question": "What is contained in the fluid that leaks out of capillaries into spaces between cells?",
+ "gold": "Lymphocytes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "keratin"
+  },
+  {
+   "label": "B",
+   "text": "Urea"
+  },
+  {
+   "label": "C",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "D",
+   "text": "Lymphocytes"
+  },
+  {
+   "label": "E",
+   "text": "Sulfur"
+  },
+  {
+   "label": "F",
+   "text": "drinking water"
+  },
+  {
+   "label": "G",
+   "text": "Aluminum"
+  },
+  {
+   "label": "H",
+   "text": "water vapor"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+  "Lymph vessels carry lymph, a colorless, watery fluid that contains lymphocytes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(lymph, fluid_leaks_out)"
+  ],
+  [
+   "HasA(lymph_vessels_carry, lymphocytes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph, fluid_leaks_out)"
+   ]
+  },
+  {
+   "text": "Lymph vessels carry lymph, a colorless, watery fluid that contains lymphocytes.",
+   "atoms": [
+    "HasA(lymph_vessels_carry, lymphocytes)"
+   ]
+  },
+  {
+   "text": "Therefore lymph contains lymphocytes.",
+   "atoms": [
+    "HasA(lymph, lymphocytes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lymph contains lymphocytes.",
+ "answer_atom": "HasA(lymph, lymphocytes)",
+ "raw_generation": "Lymph is a fluid that leaks out of capillaries into spaces between cells.\nLymph vessels carry lymph, a colorless, watery fluid that contains lymphocytes.\nTherefore lymph contains lymphocytes.\n"
+}

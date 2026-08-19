@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3UNH76FOCS48SJ9MHJ12KU3UAWTYMA",
+ "question": "Where is nectar changed to honey?",
+ "gold": "in the beehive",
+ "choices": [
+  {
+   "label": "A",
+   "text": "water"
+  },
+  {
+   "label": "B",
+   "text": "male gametes"
+  },
+  {
+   "label": "C",
+   "text": "flowers"
+  },
+  {
+   "label": "D",
+   "text": "in the beehive"
+  },
+  {
+   "label": "E",
+   "text": "tree"
+  },
+  {
+   "label": "F",
+   "text": "nest"
+  },
+  {
+   "label": "G",
+   "text": "blossoms"
+  },
+  {
+   "label": "H",
+   "text": "snow, ice, and rock"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "bees convert nectar into honey",
+  "Bees change nectar in the beehive."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "Causes(bees, nectar_in_beehive)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bees change nectar in the beehive.",
+   "atoms": [
+    "Causes(bees, nectar_in_beehive)"
+   ]
+  },
+  {
+   "text": "Therefore bees change nectar in the beehive.",
+   "atoms": [
+    "Causes(bees, nectar_in_beehive)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bees change nectar in the beehive.",
+ "answer_atom": "Causes(bees, nectar_in_beehive)",
+ "raw_generation": "Bees convert nectar into honey.\nBees change nectar in the beehive.\nTherefore bees change nectar in the beehive.\n"
+}

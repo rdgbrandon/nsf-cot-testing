@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3SUWZRL0MYC8XB73U2IROVES6Q6E6E",
+ "question": "What has a less flexible but stronger skeleton compared to sharks?",
+ "gold": "fish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "fish"
+  },
+  {
+   "label": "B",
+   "text": "Mohs"
+  },
+  {
+   "label": "C",
+   "text": "Type O"
+  },
+  {
+   "label": "D",
+   "text": "bacteria"
+  },
+  {
+   "label": "E",
+   "text": "cartilage"
+  },
+  {
+   "label": "F",
+   "text": "viruses"
+  },
+  {
+   "label": "G",
+   "text": "adult"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Most fish have bony skeletons, but sharks have skeletons made of cartilage ."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "HasA(fish, bony_skeletons_but)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Bone is stronger than cartilage.",
+   "atoms": [
+    "HasProperty(bone, stronger_than_cartilage)"
+   ]
+  },
+  {
+   "text": "Therefore bone is stronger than cartilage.",
+   "atoms": [
+    "HasProperty(bone, stronger_than_cartilage)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bone is stronger than cartilage.",
+ "answer_atom": "HasProperty(bone, stronger_than_cartilage)",
+ "raw_generation": "Bone is less flexible than cartilage.\nBone is stronger than cartilage.\nTherefore bone is stronger than cartilage.\n"
+}

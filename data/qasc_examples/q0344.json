@@ -1,0 +1,74 @@
+{
+ "dataset": "QASC",
+ "qid": "31UV0MXWNQBOUC9BL2YDH4YKD10I5A",
+ "question": "what is tourette syndrome?",
+ "gold": "trait",
+ "choices": [
+  {
+   "label": "A",
+   "text": "malaria"
+  },
+  {
+   "label": "B",
+   "text": "cancer"
+  },
+  {
+   "label": "C",
+   "text": "trait"
+  },
+  {
+   "label": "D",
+   "text": "fever"
+  },
+  {
+   "label": "E",
+   "text": "cell"
+  },
+  {
+   "label": "F",
+   "text": "antigen"
+  },
+  {
+   "label": "G",
+   "text": "virus"
+  },
+  {
+   "label": "H",
+   "text": "Type O"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Skin color is another polygenic trait.",
+  "Tourette syndrome a polygenic disorder ."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(skin_color, another_polygenic_trait)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Tourette syndrome is a polygenic disorder.",
+   "atoms": [
+    "IsA(tourette_syndrome, polygenic_disorder)"
+   ]
+  },
+  {
+   "text": "Skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Therefore tourette syndrome is a polygenic disorder.",
+   "atoms": [
+    "IsA(tourette_syndrome, polygenic_disorder)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore tourette syndrome is a polygenic disorder.",
+ "answer_atom": "IsA(tourette_syndrome, polygenic_disorder)",
+ "raw_generation": "Tourette syndrome is a polygenic disorder.\nSkin color is another polygenic trait.\nTherefore tourette syndrome is a polygenic disorder.\n"
+}

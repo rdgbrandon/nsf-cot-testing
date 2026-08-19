@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3ZV9H2YQQD63HS6CW0EZ3Y98EGDW3B",
+ "question": "Howling is used by members of the species Canis Lupus to warn who?",
+ "gold": "other members",
+ "choices": [
+  {
+   "label": "A",
+   "text": "related organisms"
+  },
+  {
+   "label": "B",
+   "text": "other members"
+  },
+  {
+   "label": "C",
+   "text": "mammals"
+  },
+  {
+   "label": "D",
+   "text": "Crocodilian mothers"
+  },
+  {
+   "label": "E",
+   "text": "other phyla"
+  },
+  {
+   "label": "F",
+   "text": "no one"
+  },
+  {
+   "label": "G",
+   "text": "animals"
+  },
+  {
+   "label": "H",
+   "text": "members of a different species"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "howling is used to warn other wolves by wolves",
+  "Canis lupus is the same species that includes grey wolves."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(howling, warn_other_wolves)"
+  ],
+  [
+   "HasProperty(canis_lupus, same_species_includes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Howling is used by members of the species Canis Lupus to warn other wolves.",
+   "atoms": [
+    "HasProperty(howling, used_by_members)"
+   ]
+  },
+  {
+   "text": "Canis lupus is the same species that includes grey wolves.",
+   "atoms": [
+    "HasProperty(canis_lupus, same_species_includes)"
+   ]
+  },
+  {
+   "text": "Therefore howling is used by members of the species Canis lupus to warn other wolves.",
+   "atoms": [
+    "HasProperty(howling, used_by_members)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore howling is used by members of the species Canis lupus to warn other wolves.",
+ "answer_atom": "HasProperty(howling, used_by_members)",
+ "raw_generation": "Howling is used by members of the species Canis Lupus to warn other wolves.\nCanis lupus is the same species that includes grey wolves.\nTherefore howling is used by members of the species Canis lupus to warn other wolves.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3E7TUJ2EGCLQNOV1WEAJ2NN97E7D9Y",
+ "question": "Ancestors of hagfish are thought to have been the earliest",
+ "gold": "animals with backbone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "filter feeders"
+  },
+  {
+   "label": "B",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "C",
+   "text": "carrying offspring to birth"
+  },
+  {
+   "label": "D",
+   "text": "animals with backbone"
+  },
+  {
+   "label": "E",
+   "text": "last stage before adulthood"
+  },
+  {
+   "label": "F",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "G",
+   "text": "To survive in their environment"
+  },
+  {
+   "label": "H",
+   "text": "inherited antigens + antibody"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Vertebrates are animals with backbones."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "HasProperty(vertebrates, animals_with_backbones)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Vertebrates are animals with backbones.",
+   "atoms": [
+    "HasProperty(vertebrates, animals_with_backbones)"
+   ]
+  },
+  {
+   "text": "Therefore hagfish are animals with backbones.",
+   "atoms": [
+    "HasProperty(hagfish, animals_with_backbones)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hagfish are animals with backbones.",
+ "answer_atom": "HasProperty(hagfish, animals_with_backbones)",
+ "raw_generation": "Ancestors of hagfish are thought to have been the earliest vertebrates.\nVertebrates are animals with backbones.\nTherefore hagfish are animals with backbones.\n"
+}

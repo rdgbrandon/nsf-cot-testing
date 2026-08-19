@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3W92K5RLWUGTGITBK9XWWTOEBMB5V1",
+ "question": "What can seat belts help avoid?",
+ "gold": "whiplash",
+ "choices": [
+  {
+   "label": "A",
+   "text": "clog airways"
+  },
+  {
+   "label": "B",
+   "text": "passengers"
+  },
+  {
+   "label": "C",
+   "text": "damaging"
+  },
+  {
+   "label": "D",
+   "text": "whiplash"
+  },
+  {
+   "label": "E",
+   "text": "dehydration"
+  },
+  {
+   "label": "F",
+   "text": "vibration"
+  },
+  {
+   "label": "G",
+   "text": "driving"
+  },
+  {
+   "label": "H",
+   "text": "allergen"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "seat belts are used for preventing injuries to passengers in cars",
+  "Whiplash injuries are soft tissue injuries."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seat_belts, preventing_injuries_passengers)"
+  ],
+  [
+   "HasProperty(whiplash_injuries, soft_tissue_injuries)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Seat belts are used for preventing injuries to passengers in cars.",
+   "atoms": [
+    "UsedFor(seat_belts, preventing_injuries_passengers)"
+   ]
+  },
+  {
+   "text": "Therefore seat belts can help prevent injuries to passengers in cars.",
+   "atoms": [
+    "not Causes(seat_belts_can, injuries_passengers_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore seat belts can help prevent injuries to passengers in cars.",
+ "answer_atom": "not Causes(seat_belts_can, injuries_passengers_in)",
+ "raw_generation": "Seat belts are used for preventing injuries to passengers in cars.\nSeat belts prevent injuries to passengers in cars.\nTherefore seat belts can help prevent injuries to passengers in cars.\n"
+}

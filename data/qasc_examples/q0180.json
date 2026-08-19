@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NQL1CS15R7RI63VVB2T7QM76ULVYJ",
+ "question": "what are used for curing people when they are sick?",
+ "gold": "herbs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cells"
+  },
+  {
+   "label": "B",
+   "text": "herbs"
+  },
+  {
+   "label": "C",
+   "text": "poison"
+  },
+  {
+   "label": "D",
+   "text": "pushups"
+  },
+  {
+   "label": "E",
+   "text": "sponges"
+  },
+  {
+   "label": "F",
+   "text": "bacteria"
+  },
+  {
+   "label": "G",
+   "text": "calcium"
+  },
+  {
+   "label": "H",
+   "text": "apples"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "medicine is used for curing people when they are sick",
+  "Herbs are medicines and aids."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(medicine, curing_people_when)"
+  ],
+  [
+   "HasProperty(herbs, medicines)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Herbs are medicines and aids.",
+   "atoms": [
+    "HasProperty(herbs, medicines)"
+   ]
+  },
+  {
+   "text": "Herbs are used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(herbs, curing_people_when)"
+   ]
+  },
+  {
+   "text": "Therefore herbs are used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(herbs, curing_people_when)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore herbs are used for curing people when they are sick.",
+ "answer_atom": "UsedFor(herbs, curing_people_when)",
+ "raw_generation": "Herbs are medicines and aids.\nHerbs are used for curing people when they are sick.\nTherefore herbs are used for curing people when they are sick.\n"
+}

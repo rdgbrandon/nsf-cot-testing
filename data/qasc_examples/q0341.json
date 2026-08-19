@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3GNCZX450IMDH48WTTFEYCFIBUNPAC",
+ "question": "What is used to measure minutes?",
+ "gold": "stopwatch",
+ "choices": [
+  {
+   "label": "A",
+   "text": "light"
+  },
+  {
+   "label": "B",
+   "text": "barometer"
+  },
+  {
+   "label": "C",
+   "text": "stopwatch"
+  },
+  {
+   "label": "D",
+   "text": "weater"
+  },
+  {
+   "label": "E",
+   "text": "thermometer"
+  },
+  {
+   "label": "F",
+   "text": "lamphreys"
+  },
+  {
+   "label": "G",
+   "text": "feedback"
+  },
+  {
+   "label": "H",
+   "text": "sound"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a stopwatch is used to measure time",
+  "Reaction time was measured with a stopwatch in minutes and seconds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(stopwatch, measure_time)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a stopwatch is used to measure time",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  },
+  {
+   "text": "Therefore a stopwatch is used to measure time.",
+   "atoms": [
+    "UsedFor(stopwatch, measure_time)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a stopwatch is used to measure time.",
+ "answer_atom": "UsedFor(stopwatch, measure_time)",
+ "raw_generation": "a stopwatch is used to measure time\nTherefore a stopwatch is used to measure time.\n"
+}

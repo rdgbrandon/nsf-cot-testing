@@ -1,0 +1,74 @@
+{
+ "dataset": "QASC",
+ "qid": "3HMIGG0U4L5T7U7INIRJFC2ZW208YK",
+ "question": "What animals are noted for secreting large amounts of thick, slimy mucus?",
+ "gold": "some jawless fish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "close relatives of coral"
+  },
+  {
+   "label": "B",
+   "text": "angiosperm"
+  },
+  {
+   "label": "C",
+   "text": "some prokaryotes"
+  },
+  {
+   "label": "D",
+   "text": "phlegm"
+  },
+  {
+   "label": "E",
+   "text": "some jawless fish"
+  },
+  {
+   "label": "F",
+   "text": "Jabba the Hutt"
+  },
+  {
+   "label": "G",
+   "text": "arachnids"
+  },
+  {
+   "label": "H",
+   "text": "holding nutrients"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Hagfish are noted for secreting large amounts of thick, slimy mucus.",
+  "Today, jawless fish include the lampreys and hagfishes."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(hagfish, noted_for_secreting)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Jawless fish are noted for secreting large amounts of thick, slimy mucus.",
+   "atoms": [
+    "HasProperty(jawless_fish, noted_for_secreting)"
+   ]
+  },
+  {
+   "text": "Hagfish are noted for secreting large amounts of thick, slimy mucus.",
+   "atoms": [
+    "HasProperty(hagfish, noted_for_secreting)"
+   ]
+  },
+  {
+   "text": "Therefore jawless fish are noted for secreting large amounts of thick, slimy mucus.",
+   "atoms": [
+    "HasProperty(jawless_fish, noted_for_secreting)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore jawless fish are noted for secreting large amounts of thick, slimy mucus.",
+ "answer_atom": "HasProperty(jawless_fish, noted_for_secreting)",
+ "raw_generation": "Jawless fish are noted for secreting large amounts of thick, slimy mucus.\nHagfish are noted for secreting large amounts of thick, slimy mucus.\nTherefore jawless fish are noted for secreting large amounts of thick, slimy mucus.\n"
+}

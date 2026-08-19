@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z7ISHFUH0UTCKHNJ4T2TJB1Z8I8ZA",
+ "question": "Where do lancelet larvae live?",
+ "gold": "water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a hosta"
+  },
+  {
+   "label": "B",
+   "text": "water"
+  },
+  {
+   "label": "C",
+   "text": "oaks"
+  },
+  {
+   "label": "D",
+   "text": "weater"
+  },
+  {
+   "label": "E",
+   "text": "Flowers"
+  },
+  {
+   "label": "F",
+   "text": "precipitation"
+  },
+  {
+   "label": "G",
+   "text": "fields"
+  },
+  {
+   "label": "H",
+   "text": "clouds"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Lancelet larvae are free-swimming.",
+  "Once the water flows, dive in and swim through."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(lancelet_larvae, free-swimming)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Lancelet larvae are free-swimming.",
+   "atoms": [
+    "HasProperty(lancelet_larvae, free-swimming)"
+   ]
+  },
+  {
+   "text": "Therefore lancelet larvae live in the water.",
+   "atoms": [
+    "AtLocation(lancelet_larvae, water)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lancelet larvae live in the water.",
+ "answer_atom": "AtLocation(lancelet_larvae, water)",
+ "raw_generation": "Lancelet larvae are free-swimming.\nOnce the water flows, dive in and swim through.\nTherefore lancelet larvae live in the water.\n"
+}

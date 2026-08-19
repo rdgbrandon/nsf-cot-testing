@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3J2UYBXQQLB96LS9MVJC36CONOU06L",
+ "question": "Ancestors of a jawless fish which is parasitic are thought to have been the earliest what",
+ "gold": "vertebrates",
+ "choices": [
+  {
+   "label": "A",
+   "text": "moving over land"
+  },
+  {
+   "label": "B",
+   "text": "changes in size"
+  },
+  {
+   "label": "C",
+   "text": "aquatic"
+  },
+  {
+   "label": "D",
+   "text": "reptile"
+  },
+  {
+   "label": "E",
+   "text": "several"
+  },
+  {
+   "label": "F",
+   "text": "chondrocytes"
+  },
+  {
+   "label": "G",
+   "text": "vertebrates"
+  },
+  {
+   "label": "H",
+   "text": "eukaryotic cells"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "Hagfishes are a type of jawless fish which are the only parasitic vertebrates."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "IsA(hagfishes, jawless_fish_which)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of a jawless fish which is parasitic are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_jawless_fish, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Ancestors of hagfishes are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfishes_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "Therefore ancestors of hagfishes are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfishes_thought, earliest_vertebrates)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore ancestors of hagfishes are thought to have been the earliest vertebrates.",
+ "answer_atom": "HasA(ancestors_hagfishes_thought, earliest_vertebrates)",
+ "raw_generation": "Ancestors of a jawless fish which is parasitic are thought to have been the earliest vertebrates.\nAncestors of hagfishes are thought to have been the earliest vertebrates.\nTherefore ancestors of hagfishes are thought to have been the earliest vertebrates.\n"
+}

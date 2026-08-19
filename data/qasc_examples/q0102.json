@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3KIBXJ1WD5T18H5HQKFO3QDO62DKOZ",
+ "question": "What is used for determining direction?",
+ "gold": "magnetic fields",
+ "choices": [
+  {
+   "label": "A",
+   "text": "chemical messengers"
+  },
+  {
+   "label": "B",
+   "text": "speedometers"
+  },
+  {
+   "label": "C",
+   "text": "thermometers"
+  },
+  {
+   "label": "D",
+   "text": "barometric pressure"
+  },
+  {
+   "label": "E",
+   "text": "trees and flowers"
+  },
+  {
+   "label": "F",
+   "text": "magnetic fields"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "feedback mechanisms"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a compass is used for determining direction",
+  "Compass needles line up with magnetic fields."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, determining_direction)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "a compass is used for determining direction",
+   "atoms": [
+    "UsedFor(compass, determining_direction)"
+   ]
+  },
+  {
+   "text": "Therefore a compass is used for determining direction.",
+   "atoms": [
+    "UsedFor(compass, determining_direction)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a compass is used for determining direction.",
+ "answer_atom": "UsedFor(compass, determining_direction)",
+ "raw_generation": "Compass needles line up with magnetic fields.\na compass is used for determining direction\nTherefore a compass is used for determining direction.\n"
+}

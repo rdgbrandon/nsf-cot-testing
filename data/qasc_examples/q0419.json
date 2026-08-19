@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3LYA37P8IQMHPNG8MFA2X6DPGPBKB1",
+ "question": "What can cause a wildfire?",
+ "gold": "lightning",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rain"
+  },
+  {
+   "label": "B",
+   "text": "snow"
+  },
+  {
+   "label": "C",
+   "text": "destruction"
+  },
+  {
+   "label": "D",
+   "text": "moon"
+  },
+  {
+   "label": "E",
+   "text": "heating"
+  },
+  {
+   "label": "F",
+   "text": "bad weather"
+  },
+  {
+   "label": "G",
+   "text": "road bends"
+  },
+  {
+   "label": "H",
+   "text": "lightning"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Forest fires are examples of wildfires."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "HasProperty(forest_fires, examples_wildfires)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Wildfires are examples of wildfires.",
+   "atoms": [
+    "HasProperty(wildfires, examples_wildfires)"
+   ]
+  },
+  {
+   "text": "Therefore lightning can cause a wildfire.",
+   "atoms": [
+    "Causes(lightning_can, wildfire)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lightning can cause a wildfire.",
+ "answer_atom": "Causes(lightning_can, wildfire)",
+ "raw_generation": "Lightning can cause a forest fire.\nWildfires are examples of wildfires.\nTherefore lightning can cause a wildfire.\n"
+}

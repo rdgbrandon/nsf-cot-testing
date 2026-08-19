@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DI28L7YXADDQP66OW6ATZNBAFRE1T",
+ "question": "What can be used to measure feet?",
+ "gold": "a meter stick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lamphreys"
+  },
+  {
+   "label": "B",
+   "text": "a graduated cylinder"
+  },
+  {
+   "label": "C",
+   "text": "a metal"
+  },
+  {
+   "label": "D",
+   "text": "nutritious fluid"
+  },
+  {
+   "label": "E",
+   "text": "a barometer"
+  },
+  {
+   "label": "F",
+   "text": "a microscope"
+  },
+  {
+   "label": "G",
+   "text": "a meter stick"
+  },
+  {
+   "label": "H",
+   "text": "snow, ice, and rock"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "All distances are in feet."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(distances, in_feet)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a meter stick is used to measure distance",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "All distances are in feet.",
+   "atoms": [
+    "HasProperty(distances, in_feet)"
+   ]
+  },
+  {
+   "text": "Therefore a meter stick can be used to measure distance.",
+   "atoms": [
+    "CapableOf(meter_stick, used_measure_distance)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a meter stick can be used to measure distance.",
+ "answer_atom": "CapableOf(meter_stick, used_measure_distance)",
+ "raw_generation": "a meter stick is used to measure distance\nAll distances are in feet.\nTherefore a meter stick can be used to measure distance.\n"
+}

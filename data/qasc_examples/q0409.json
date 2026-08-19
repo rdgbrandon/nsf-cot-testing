@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34MAJL3QP4MR8QNSMU8G86QHHEF433",
+ "question": "what can classification be based on?",
+ "gold": "evolutionary past of organisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "trees and flowers"
+  },
+  {
+   "label": "B",
+   "text": "revolutions"
+  },
+  {
+   "label": "C",
+   "text": "evolutionary past of organisms"
+  },
+  {
+   "label": "D",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "E",
+   "text": "Amount of melanin"
+  },
+  {
+   "label": "F",
+   "text": "humans"
+  },
+  {
+   "label": "G",
+   "text": "the strength and magnitude of an earthquake"
+  },
+  {
+   "label": "H",
+   "text": "h2o"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Phylogeny is the evolutionary history of a group of related organisms.",
+  "Classification can be based on phylogeny."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(phylogeny, evolutionary_history_group)"
+  ],
+  [
+   "CapableOf(classification, based_on_phylogeny)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Phylogeny is the evolutionary history of a group of related organisms.",
+   "atoms": [
+    "HasProperty(phylogeny, evolutionary_history_group)"
+   ]
+  },
+  {
+   "text": "Classification can be based on phylogeny.",
+   "atoms": [
+    "CapableOf(classification, based_on_phylogeny)"
+   ]
+  },
+  {
+   "text": "Therefore classification can be based on phylogeny.",
+   "atoms": [
+    "CapableOf(classification, based_on_phylogeny)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore classification can be based on phylogeny.",
+ "answer_atom": "CapableOf(classification, based_on_phylogeny)",
+ "raw_generation": "Phylogeny is the evolutionary history of a group of related organisms.\nClassification can be based on phylogeny.\nTherefore classification can be based on phylogeny.\n"
+}

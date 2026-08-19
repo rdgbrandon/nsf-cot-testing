@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3MB8LZR5BFST2W2KDSZWB99USK2KL3",
+ "question": "What are venomous?",
+ "gold": "sea anemones",
+ "choices": [
+  {
+   "label": "A",
+   "text": "alligators"
+  },
+  {
+   "label": "B",
+   "text": "lactobacillus"
+  },
+  {
+   "label": "C",
+   "text": "sea anemones"
+  },
+  {
+   "label": "D",
+   "text": "ducks"
+  },
+  {
+   "label": "E",
+   "text": "dogs"
+  },
+  {
+   "label": "F",
+   "text": "lamphreys"
+  },
+  {
+   "label": "G",
+   "text": "vertebrates"
+  },
+  {
+   "label": "H",
+   "text": "cats"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "poisonous darts are used for defense by sea anemones",
+  "Venomous creatures can often use their poison as a weapon."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(poisonous_darts, defense_by_sea)"
+  ],
+  [
+   "CapableOf(venomous_creatures, use_their_poison)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Venomous creatures can often use their poison as a weapon.",
+   "atoms": [
+    "CapableOf(venomous_creatures, use_their_poison)"
+   ]
+  },
+  {
+   "text": "Poisonous darts are used for defense by sea anemones.",
+   "atoms": [
+    "UsedFor(poisonous_darts, defense_by_sea)"
+   ]
+  },
+  {
+   "text": "Therefore venomous creatures can often use their poison as a weapon.",
+   "atoms": [
+    "CapableOf(venomous_creatures, use_their_poison)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore venomous creatures can often use their poison as a weapon.",
+ "answer_atom": "CapableOf(venomous_creatures, use_their_poison)",
+ "raw_generation": "Venomous creatures can often use their poison as a weapon.\nPoisonous darts are used for defense by sea anemones.\nTherefore venomous creatures can often use their poison as a weapon.\n"
+}

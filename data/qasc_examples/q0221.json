@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JAOYWH7VI39L0JT9V87L0VE3409LM",
+ "question": "Wet dreams are a sign of",
+ "gold": "sexually maturity",
+ "choices": [
+  {
+   "label": "A",
+   "text": "stormy weather"
+  },
+  {
+   "label": "B",
+   "text": "swelling nodes"
+  },
+  {
+   "label": "C",
+   "text": "local weather conditions"
+  },
+  {
+   "label": "D",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "E",
+   "text": "inadequate hydration"
+  },
+  {
+   "label": "F",
+   "text": "uncontrollable burning"
+  },
+  {
+   "label": "G",
+   "text": "sexually maturity"
+  },
+  {
+   "label": "H",
+   "text": "melanin content"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Puberty is the period during which humans become sexually mature.",
+  "Wet dreams are a sign of puberty."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(puberty, period_during_which)"
+  ],
+  [
+   "IsA(wet_dreams, sign_puberty)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Wet dreams are a sign of puberty.",
+   "atoms": [
+    "IsA(wet_dreams, sign_puberty)"
+   ]
+  },
+  {
+   "text": "Puberty is the period during which humans become sexually mature.",
+   "atoms": [
+    "HasProperty(puberty, period_during_which)"
+   ]
+  },
+  {
+   "text": "Therefore wet dreams are a sign of puberty.",
+   "atoms": [
+    "IsA(wet_dreams, sign_puberty)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore wet dreams are a sign of puberty.",
+ "answer_atom": "IsA(wet_dreams, sign_puberty)",
+ "raw_generation": "Wet dreams are a sign of puberty.\nPuberty is the period during which humans become sexually mature.\nTherefore wet dreams are a sign of puberty.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3A4NIXBJ76YOSK2NY4CCQM1Y2X2MLG",
+ "question": "What does Japan have a lot of?",
+ "gold": "Mountains",
+ "choices": [
+  {
+   "label": "A",
+   "text": "music"
+  },
+  {
+   "label": "B",
+   "text": "trees"
+  },
+  {
+   "label": "C",
+   "text": "antibodies"
+  },
+  {
+   "label": "D",
+   "text": "Flowers"
+  },
+  {
+   "label": "E",
+   "text": "backbones"
+  },
+  {
+   "label": "F",
+   "text": "antigens"
+  },
+  {
+   "label": "G",
+   "text": "Mountains"
+  },
+  {
+   "label": "H",
+   "text": "several genes"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "mountains are formed by earthquakes",
+  "Earthquakes Earthquakes Japan is an earthquake-prone country."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(mountains, formed_by_earthquakes)"
+  ],
+  [
+   "IsA(earthquakes_earthquakes_japan, earthquake-prone_country)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Earthquakes Japan is an earthquake-prone country.",
+   "atoms": [
+    "IsA(earthquakes_japan, earthquake-prone_country)"
+   ]
+  },
+  {
+   "text": "Therefore earthquakes Japan has a lot of earthquakes.",
+   "atoms": [
+    "HasA(earthquakes_japan, lot_earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore earthquakes Japan has a lot of earthquakes.",
+ "answer_atom": "HasA(earthquakes_japan, lot_earthquakes)",
+ "raw_generation": "Earthquakes Japan is an earthquake-prone country.\nTherefore earthquakes Japan has a lot of earthquakes.\n"
+}

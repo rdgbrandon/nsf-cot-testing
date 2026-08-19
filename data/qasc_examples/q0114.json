@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34V1S5K3GS0R2FGMMR25WHDHQ7U693",
+ "question": "what is a type of graph?",
+ "gold": "bar",
+ "choices": [
+  {
+   "label": "A",
+   "text": "DNA"
+  },
+  {
+   "label": "B",
+   "text": "bar"
+  },
+  {
+   "label": "C",
+   "text": "square"
+  },
+  {
+   "label": "D",
+   "text": "fake"
+  },
+  {
+   "label": "E",
+   "text": "RNA"
+  },
+  {
+   "label": "F",
+   "text": "uneven"
+  },
+  {
+   "label": "G",
+   "text": "hue"
+  },
+  {
+   "label": "H",
+   "text": "CPU"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Line, Bar, Circle, Pictorial graphs are all good answers."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  [
+   "HasProperty(line_bar_circle, good_answers)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Line, Bar, Circle, Pictorial graphs are all good answers.",
+   "atoms": [
+    "HasProperty(line_bar_circle, good_answers)"
+   ]
+  },
+  {
+   "text": "A circle graph can be used to display percents.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display percents.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display percents.",
+ "answer_atom": "CapableOf(circle_graph, used_display_percents)",
+ "raw_generation": "Line, Bar, Circle, Pictorial graphs are all good answers.\nA circle graph can be used to display percents.\nTherefore a circle graph can be used to display percents.\n"
+}

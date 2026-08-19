@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34S6N1K2ZVI2061C77WZYHT2Q9HLHL",
+ "question": "What is used to remove roughness?",
+ "gold": "sandpaper",
+ "choices": [
+  {
+   "label": "A",
+   "text": "cartilage"
+  },
+  {
+   "label": "B",
+   "text": "keratin"
+  },
+  {
+   "label": "C",
+   "text": "hard tissue"
+  },
+  {
+   "label": "D",
+   "text": "sandpaper"
+  },
+  {
+   "label": "E",
+   "text": "scales"
+  },
+  {
+   "label": "F",
+   "text": "ice"
+  },
+  {
+   "label": "G",
+   "text": "lamphreys"
+  },
+  {
+   "label": "H",
+   "text": "fluid"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "sandpaper is used to smooth wooden objects",
+  "Pavement smoothness is a lack of roughness."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(sandpaper, smooth_wooden_objects)"
+  ],
+  [
+   "IsA(pavement_smoothness, lack_roughness)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sandpaper is used to smooth wooden objects.",
+   "atoms": [
+    "UsedFor(sandpaper, smooth_wooden_objects)"
+   ]
+  },
+  {
+   "text": "Pavement smoothness is a lack of roughness.",
+   "atoms": [
+    "IsA(pavement_smoothness, lack_roughness)"
+   ]
+  },
+  {
+   "text": "Therefore sandpaper is used to remove roughness.",
+   "atoms": [
+    "UsedFor(sandpaper, remove_roughness)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sandpaper is used to remove roughness.",
+ "answer_atom": "UsedFor(sandpaper, remove_roughness)",
+ "raw_generation": "Sandpaper is used to smooth wooden objects.\nPavement smoothness is a lack of roughness.\nTherefore sandpaper is used to remove roughness.\n"
+}

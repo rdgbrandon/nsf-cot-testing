@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "39JEC7537U0EF32QZJK4AZUOYZCCVI",
+ "question": "A watch can be used for measuring",
+ "gold": "speed of movements",
+ "choices": [
+  {
+   "label": "A",
+   "text": "earthquakes"
+  },
+  {
+   "label": "B",
+   "text": "vibration"
+  },
+  {
+   "label": "C",
+   "text": "changes in size"
+  },
+  {
+   "label": "D",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "E",
+   "text": "speed of movements"
+  },
+  {
+   "label": "F",
+   "text": "local weather conditions"
+  },
+  {
+   "label": "G",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "H",
+   "text": "295 degrees Kelvin"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a watch is used for measuring time",
+  "Time refers to the speed of movements."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(watch, measuring_time)"
+  ],
+  [
+   "IsA(time, movements)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A watch is used for measuring time.",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  },
+  {
+   "text": "Therefore a watch can be used for measuring the speed of movements.",
+   "atoms": [
+    "CapableOf(watch, used_for_measuring)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a watch can be used for measuring the speed of movements.",
+ "answer_atom": "CapableOf(watch, used_for_measuring)",
+ "raw_generation": "A watch is used for measuring time.\nTime refers to the speed of movements.\nTherefore a watch can be used for measuring the speed of movements.\n"
+}

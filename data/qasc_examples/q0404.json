@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3VNXK88KKCHCH5VNNZAD89TGTZZ9VV",
+ "question": "What can a watch be used for?",
+ "gold": "Scientific research",
+ "choices": [
+  {
+   "label": "A",
+   "text": "safe operation"
+  },
+  {
+   "label": "B",
+   "text": "an infant's growth"
+  },
+  {
+   "label": "C",
+   "text": "hearing"
+  },
+  {
+   "label": "D",
+   "text": "water"
+  },
+  {
+   "label": "E",
+   "text": "help other species benefit"
+  },
+  {
+   "label": "F",
+   "text": "local weather conditions"
+  },
+  {
+   "label": "G",
+   "text": "studying weather"
+  },
+  {
+   "label": "H",
+   "text": "Scientific research"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a watch is used for measuring time",
+  "Time management is the science of how to use the hours in a day more efficiently."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(watch, measuring_time)"
+  ],
+  [
+   "HasProperty(time_management, science_how_use)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a watch is used for measuring time",
+   "atoms": [
+    "UsedFor(watch, measuring_time)"
+   ]
+  },
+  {
+   "text": "Time management is the science of how to use the hours in a day more efficiently.",
+   "atoms": [
+    "HasProperty(time_management, science_how_use)"
+   ]
+  },
+  {
+   "text": "Therefore a watch can be used for measuring time.",
+   "atoms": [
+    "CapableOf(watch, used_for_measuring)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a watch can be used for measuring time.",
+ "answer_atom": "CapableOf(watch, used_for_measuring)",
+ "raw_generation": "a watch is used for measuring time\nTime management is the science of how to use the hours in a day more efficiently.\nTherefore a watch can be used for measuring time.\n"
+}

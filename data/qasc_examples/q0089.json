@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TE3O8573079OET7T6QOXPWZGPDR2B",
+ "question": "What is the period of most rapidly getting bigger after birth?",
+ "gold": "infancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "86400"
+  },
+  {
+   "label": "B",
+   "text": "infancy"
+  },
+  {
+   "label": "C",
+   "text": "adult"
+  },
+  {
+   "label": "D",
+   "text": "a hosta"
+  },
+  {
+   "label": "E",
+   "text": "pregnancy"
+  },
+  {
+   "label": "F",
+   "text": "adulthood"
+  },
+  {
+   "label": "G",
+   "text": "eight"
+  },
+  {
+   "label": "H",
+   "text": "angiosperm"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Infancy is the period of most rapid growth after birth.",
+  "Development means to get better, growth means to get bigger."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(infancy, period_most_rapid)"
+  ],
+  [
+   "IsA(development, get_better_growth)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Infancy is the period of most rapid growth after birth.",
+   "atoms": [
+    "HasProperty(infancy, period_most_rapid)"
+   ]
+  },
+  {
+   "text": "Development means to get better, growth means to get bigger.",
+   "atoms": [
+    "IsA(development, get_better_growth)"
+   ]
+  },
+  {
+   "text": "Therefore development means to get bigger.",
+   "atoms": [
+    "IsA(development, get_bigger)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore development means to get bigger.",
+ "answer_atom": "IsA(development, get_bigger)",
+ "raw_generation": "Infancy is the period of most rapid growth after birth.\nDevelopment means to get better, growth means to get bigger.\nTherefore development means to get bigger.\n"
+}

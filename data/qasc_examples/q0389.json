@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Y4W8Q93LZJOKV84ZFFFU5C6KU6VDA",
+ "question": "what are used for travel?",
+ "gold": "motorcycles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tourism"
+  },
+  {
+   "label": "B",
+   "text": "lamphreys"
+  },
+  {
+   "label": "C",
+   "text": "kilometers"
+  },
+  {
+   "label": "D",
+   "text": "The Alps"
+  },
+  {
+   "label": "E",
+   "text": "rainbows"
+  },
+  {
+   "label": "F",
+   "text": "motorcycles"
+  },
+  {
+   "label": "G",
+   "text": "permeable walls"
+  },
+  {
+   "label": "H",
+   "text": "Otoacoustic"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a vehicle is used for travel",
+  "Motorcycles are considered additional vehicles."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, travel)"
+  ],
+  [
+   "HasProperty(motorcycles, considered_additional_vehicles)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a vehicle is used for travel",
+   "atoms": [
+    "UsedFor(vehicle, travel)"
+   ]
+  },
+  {
+   "text": "Motorcycles are considered additional vehicles.",
+   "atoms": [
+    "HasProperty(motorcycles, considered_additional_vehicles)"
+   ]
+  },
+  {
+   "text": "Therefore motorcycles are used for travel.",
+   "atoms": [
+    "UsedFor(motorcycles, travel)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore motorcycles are used for travel.",
+ "answer_atom": "UsedFor(motorcycles, travel)",
+ "raw_generation": "a vehicle is used for travel\nMotorcycles are considered additional vehicles.\nTherefore motorcycles are used for travel.\n"
+}

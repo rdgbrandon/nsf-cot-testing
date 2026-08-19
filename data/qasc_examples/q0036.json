@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3ITXP059PWILVPRSFGWLMGNCNSBJS6",
+ "question": "What do seismometers measure?",
+ "gold": "Something caused by fault movement.",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Something caused by fault movement."
+  },
+  {
+   "label": "B",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "C",
+   "text": "How fast a vehicle is going"
+  },
+  {
+   "label": "D",
+   "text": "Something caused by stupidity"
+  },
+  {
+   "label": "E",
+   "text": "antigens that cause allergy"
+  },
+  {
+   "label": "F",
+   "text": "Something caused by wind"
+  },
+  {
+   "label": "G",
+   "text": "Something caused by gravity"
+  },
+  {
+   "label": "H",
+   "text": "speed at which sound moves"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a seismometer is used to measure the strength or magnitude of an earthquake",
+  "Earthquakes are caused by fault movement."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismometer, measure_strength)"
+  ],
+  [
+   "Causes(fault_movement, earthquakes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a seismometer is used to measure the strength or magnitude of an earthquake",
+   "atoms": [
+    "UsedFor(seismometer, measure_strength)"
+   ]
+  },
+  {
+   "text": "Earthquakes are caused by fault movement.",
+   "atoms": [
+    "Causes(fault_movement, earthquakes)"
+   ]
+  }
+ ],
+ "answer_text": "Earthquakes are caused by fault movement.",
+ "answer_atom": "Causes(fault_movement, earthquakes)",
+ "raw_generation": "a seismometer is used to measure the strength or magnitude of an earthquake\nEarthquakes are caused by fault movement.\nTherefore seismometers measure fault movement.\n"
+}

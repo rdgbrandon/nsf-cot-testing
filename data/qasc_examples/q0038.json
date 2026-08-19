@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3YOH7BII096WY1EERW12YI7W620KV9",
+ "question": "RNA is a small molecule that can squeeze through pores of the nucleus that holds what",
+ "gold": "DNA",
+ "choices": [
+  {
+   "label": "A",
+   "text": "gas"
+  },
+  {
+   "label": "B",
+   "text": "food"
+  },
+  {
+   "label": "C",
+   "text": "eyes"
+  },
+  {
+   "label": "D",
+   "text": "CPU"
+  },
+  {
+   "label": "E",
+   "text": "hole"
+  },
+  {
+   "label": "F",
+   "text": "fat"
+  },
+  {
+   "label": "G",
+   "text": "silk"
+  },
+  {
+   "label": "H",
+   "text": "DNA"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "RNA is a small molecule that can squeeze through pores in the nuclear membrane.",
+  "For example, the nuclear membrane keeps the DNA inside of the nucleus."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(rna_small_molecule, squeeze_through_pores)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "RNA is a small molecule that can squeeze through pores of the nuclear membrane.",
+   "atoms": [
+    "CapableOf(rna_small_molecule, squeeze_through_pores)"
+   ]
+  },
+  {
+   "text": "Therefore RNA is a small molecule that can squeeze through pores of the nuclear membrane.",
+   "atoms": [
+    "CapableOf(rna_small_molecule, squeeze_through_pores)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore RNA is a small molecule that can squeeze through pores of the nuclear membrane.",
+ "answer_atom": "CapableOf(rna_small_molecule, squeeze_through_pores)",
+ "raw_generation": "RNA is a small molecule that can squeeze through pores of the nuclear membrane.\nRNA is a small molecule that can squeeze through pores of the nuclear membrane.\nTherefore RNA is a small molecule that can squeeze through pores of the nuclear membrane.\n"
+}

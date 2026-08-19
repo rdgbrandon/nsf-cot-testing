@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JC6VJ2SABI9OUQD9E6006A10SA5A6",
+ "question": "What is a force that changes an ecosystem drastically?",
+ "gold": "weather",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lynx"
+  },
+  {
+   "label": "B",
+   "text": "weather"
+  },
+  {
+   "label": "C",
+   "text": "clay"
+  },
+  {
+   "label": "D",
+   "text": "movement"
+  },
+  {
+   "label": "E",
+   "text": "damaging"
+  },
+  {
+   "label": "F",
+   "text": "puberty"
+  },
+  {
+   "label": "G",
+   "text": "feedback"
+  },
+  {
+   "label": "H",
+   "text": "sound"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a wildfire changes an ecosystem drastically",
+  "Weather and wildfire are two of the forces that act within ecosystems."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(wildfire, ecosystem_drastically)"
+  ],
+  [
+   "HasProperty(weather, two_forces_act)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a wildfire changes an ecosystem drastically",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  },
+  {
+   "text": "Weather and wildfire are two of the forces that act within ecosystems.",
+   "atoms": [
+    "HasProperty(weather, two_forces_act)"
+   ]
+  },
+  {
+   "text": "Therefore a wildfire changes an ecosystem drastically.",
+   "atoms": [
+    "Causes(wildfire, ecosystem_drastically)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a wildfire changes an ecosystem drastically.",
+ "answer_atom": "Causes(wildfire, ecosystem_drastically)",
+ "raw_generation": "a wildfire changes an ecosystem drastically\nWeather and wildfire are two of the forces that act within ecosystems.\nTherefore a wildfire changes an ecosystem drastically.\n"
+}

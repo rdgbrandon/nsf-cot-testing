@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3U088ZLJVKS7007FDDWG10B1V01W00",
+ "question": "What is used to move people and goods?",
+ "gold": "vehicle",
+ "choices": [
+  {
+   "label": "A",
+   "text": "silk"
+  },
+  {
+   "label": "B",
+   "text": "weight"
+  },
+  {
+   "label": "C",
+   "text": "log cabins"
+  },
+  {
+   "label": "D",
+   "text": "trees"
+  },
+  {
+   "label": "E",
+   "text": "satellites"
+  },
+  {
+   "label": "F",
+   "text": "vehicle"
+  },
+  {
+   "label": "G",
+   "text": "pedals"
+  },
+  {
+   "label": "H",
+   "text": "shelves"
+  }
+ ],
+ "answer_key": "F",
+ "facts": [
+  "a vehicle is used for transportation",
+  "Transportation moves people and goods from one place to another."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(vehicle, transportation)"
+  ],
+  [
+   "CapableOf(transportation, people)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a vehicle is used for transportation",
+   "atoms": [
+    "UsedFor(vehicle, transportation)"
+   ]
+  },
+  {
+   "text": "Therefore a vehicle is used for transportation.",
+   "atoms": [
+    "UsedFor(vehicle, transportation)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a vehicle is used for transportation.",
+ "answer_atom": "UsedFor(vehicle, transportation)",
+ "raw_generation": "a vehicle is used for transportation\nTransportation moves people and goods from one place to another.\nTherefore a vehicle is used for transportation.\n"
+}

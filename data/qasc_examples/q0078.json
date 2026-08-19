@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3QBD8R3Z21IGUFGE5SS8W9OSBIH4OT",
+ "question": "What can barometers measure?",
+ "gold": "weight of the air",
+ "choices": [
+  {
+   "label": "A",
+   "text": "precipitation"
+  },
+  {
+   "label": "B",
+   "text": "Warmer temperatures"
+  },
+  {
+   "label": "C",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "D",
+   "text": "horses"
+  },
+  {
+   "label": "E",
+   "text": "compasses"
+  },
+  {
+   "label": "F",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "G",
+   "text": "nutritious fluid"
+  },
+  {
+   "label": "H",
+   "text": "weight of the air"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a barometer is used to measure air pressure",
+  "Air Pressure -A barometer measures the weight of the air."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(barometer, measure_air_pressure)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "A barometer is used to measure air pressure.",
+   "atoms": [
+    "UsedFor(barometer, measure_air_pressure)"
+   ]
+  },
+  {
+   "text": "Therefore barometers can measure air pressure.",
+   "atoms": [
+    "CapableOf(barometers, measure_air_pressure)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore barometers can measure air pressure.",
+ "answer_atom": "CapableOf(barometers, measure_air_pressure)",
+ "raw_generation": "A barometer measures the weight of the air.\nA barometer is used to measure air pressure.\nTherefore barometers can measure air pressure.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KYQYYSHYV6TUBZ7Y3T1ZDIYMRSODY",
+ "question": "How can we find out how much something weighs?",
+ "gold": "Using a scale",
+ "choices": [
+  {
+   "label": "A",
+   "text": "295 degrees Kelvin"
+  },
+  {
+   "label": "B",
+   "text": "Checking the density"
+  },
+  {
+   "label": "C",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "D",
+   "text": "Using a scale"
+  },
+  {
+   "label": "E",
+   "text": "Use a ruler"
+  },
+  {
+   "label": "F",
+   "text": "specialized"
+  },
+  {
+   "label": "G",
+   "text": "With feedback loops"
+  },
+  {
+   "label": "H",
+   "text": "moving over land"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a scale is used for measuring weight",
+  "Results are measured in pounds."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(scale, measuring_weight)"
+  ],
+  [
+   "HasProperty(results, measured_in_pounds)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a scale is used for measuring weight",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  },
+  {
+   "text": "Results are measured in pounds.",
+   "atoms": [
+    "HasProperty(results, measured_in_pounds)"
+   ]
+  },
+  {
+   "text": "Therefore we can find out how much something weighs by using a scale.",
+   "atoms": [
+    "CapableOf(we, find_out_how)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore we can find out how much something weighs by using a scale.",
+ "answer_atom": "CapableOf(we, find_out_how)",
+ "raw_generation": "a scale is used for measuring weight\nResults are measured in pounds.\nTherefore we can find out how much something weighs by using a scale.\n"
+}

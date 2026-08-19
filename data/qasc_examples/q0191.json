@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3XC1O3LBOSLS5FS771DOC0WQZ72LTR",
+ "question": "What generally don't have to deal with extremes of temperature or moisture?",
+ "gold": "fish",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Sponge"
+  },
+  {
+   "label": "B",
+   "text": "ferns"
+  },
+  {
+   "label": "C",
+   "text": "penguins"
+  },
+  {
+   "label": "D",
+   "text": "polar bears"
+  },
+  {
+   "label": "E",
+   "text": "fish"
+  },
+  {
+   "label": "F",
+   "text": "snails"
+  },
+  {
+   "label": "G",
+   "text": "cilia"
+  },
+  {
+   "label": "H",
+   "text": "fat"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+  "Fish Fish are the ultimate aquatic organism."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(aquatic_organisms_do, deal_with_extremes)"
+  ],
+  [
+   "HasProperty(fish_fish, ultimate_aquatic_organism)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.",
+   "atoms": [
+    "HasA(aquatic_organisms_do, deal_with_extremes)"
+   ]
+  },
+  {
+   "text": "Fish Fish are the ultimate aquatic organism.",
+   "atoms": [
+    "HasProperty(fish_fish, ultimate_aquatic_organism)"
+   ]
+  },
+  {
+   "text": "Therefore fish are the ultimate aquatic organism.",
+   "atoms": [
+    "HasProperty(fish, ultimate_aquatic_organism)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fish are the ultimate aquatic organism.",
+ "answer_atom": "HasProperty(fish, ultimate_aquatic_organism)",
+ "raw_generation": "Most aquatic organisms do not have to deal with extremes of temperature or moisture.\nFish Fish are the ultimate aquatic organism.\nTherefore fish are the ultimate aquatic organism.\n"
+}

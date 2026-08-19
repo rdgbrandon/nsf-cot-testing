@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Z2R0DQ0JHDKFAO2706OYIXGMF2E2F",
+ "question": "What are erratics formed from?",
+ "gold": "glaciers",
+ "choices": [
+  {
+   "label": "A",
+   "text": "rain weather"
+  },
+  {
+   "label": "B",
+   "text": "coarse grit"
+  },
+  {
+   "label": "C",
+   "text": "rainfall"
+  },
+  {
+   "label": "D",
+   "text": "fossils"
+  },
+  {
+   "label": "E",
+   "text": "hail"
+  },
+  {
+   "label": "F",
+   "text": "rain"
+  },
+  {
+   "label": "G",
+   "text": "glaciers"
+  },
+  {
+   "label": "H",
+   "text": "Thunderstorm"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "boulders are formed by glaciers melting sometimes",
+  "Erratics are boulders that are deposited by glaciers as part of moraines."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(boulders, formed_by_glaciers)"
+  ],
+  [
+   "HasProperty(erratics, boulders_deposited_by)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Erratics are boulders that are deposited by glaciers as part of moraines.",
+   "atoms": [
+    "HasProperty(erratics, boulders_deposited_by)"
+   ]
+  },
+  {
+   "text": "Erratics are formed from glaciers melting sometimes.",
+   "atoms": [
+    "HasProperty(erratics, formed_from_glaciers)"
+   ]
+  },
+  {
+   "text": "Therefore erratics are formed from glaciers melting sometimes.",
+   "atoms": [
+    "HasProperty(erratics, formed_from_glaciers)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore erratics are formed from glaciers melting sometimes.",
+ "answer_atom": "HasProperty(erratics, formed_from_glaciers)",
+ "raw_generation": "Erratics are boulders that are deposited by glaciers as part of moraines.\nErratics are formed from glaciers melting sometimes.\nTherefore erratics are formed from glaciers melting sometimes.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "337RC3OW0517I7WWCWD3DIKBU4BLVM",
+ "question": "What are some examples of radial, tentacled animals that live mostly in the seas?",
+ "gold": "jellyfish and corals",
+ "choices": [
+  {
+   "label": "A",
+   "text": "jellyfish and corals"
+  },
+  {
+   "label": "B",
+   "text": "sea anemones"
+  },
+  {
+   "label": "C",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "D",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "E",
+   "text": "animal"
+  },
+  {
+   "label": "F",
+   "text": "symmetrical"
+  },
+  {
+   "label": "G",
+   "text": "close relatives of coral"
+  },
+  {
+   "label": "H",
+   "text": "far fewer in number"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Cnidarians are invertebrates such as jellyfish and corals.",
+  "Cnidarians are radial, tentacled animals that live mostly in the seas."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, invertebrates)"
+  ],
+  [
+   "HasProperty(cnidarians, radial_tentacled_animals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Cnidarians are radial, tentacled animals that live mostly in the seas.",
+   "atoms": [
+    "HasProperty(cnidarians, radial_tentacled_animals)"
+   ]
+  },
+  {
+   "text": "Cnidarians are invertebrates such as jellyfish and corals.",
+   "atoms": [
+    "HasProperty(cnidarians, invertebrates)"
+   ]
+  },
+  {
+   "text": "Therefore cnidarians are invertebrates such as jellyfish and corals.",
+   "atoms": [
+    "HasProperty(cnidarians, invertebrates)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cnidarians are invertebrates such as jellyfish and corals.",
+ "answer_atom": "HasProperty(cnidarians, invertebrates)",
+ "raw_generation": "Cnidarians are radial, tentacled animals that live mostly in the seas.\nCnidarians are invertebrates such as jellyfish and corals.\nTherefore cnidarians are invertebrates such as jellyfish and corals.\n"
+}

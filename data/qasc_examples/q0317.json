@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "38F5OAUN5NB3LLCA3DVPFCB1RLDH7X",
+ "question": "Knowing who has compatible blood is important for what?",
+ "gold": "medical reasons",
+ "choices": [
+  {
+   "label": "A",
+   "text": "financial reasons"
+  },
+  {
+   "label": "B",
+   "text": "protection"
+  },
+  {
+   "label": "C",
+   "text": "medical reasons"
+  },
+  {
+   "label": "D",
+   "text": "communication"
+  },
+  {
+   "label": "E",
+   "text": "fetal development"
+  },
+  {
+   "label": "F",
+   "text": "therapy reasons"
+  },
+  {
+   "label": "G",
+   "text": "Prevent injuries"
+  },
+  {
+   "label": "H",
+   "text": "private reasons"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Blood type is important for medical reasons.",
+  "If there was a serious emergency, the team knows who has compatible blood types."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(blood_type, important_for_medical)"
+  ],
+  [
+   "HasA(if_there_serious, compatible_blood_types)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Knowing who has compatible blood is important for medical reasons.",
+   "atoms": [
+    "HasA(knowing_who, compatible_blood_important)"
+   ]
+  },
+  {
+   "text": "If there was a serious emergency, the team knows who has compatible blood types.",
+   "atoms": [
+    "HasA(if_there_serious, compatible_blood_types)"
+   ]
+  },
+  {
+   "text": "Therefore the team knows who has compatible blood types for medical reasons.",
+   "atoms": [
+    "HasA(team_knows_who, compatible_blood_types)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the team knows who has compatible blood types for medical reasons.",
+ "answer_atom": "HasA(team_knows_who, compatible_blood_types)",
+ "raw_generation": "Knowing who has compatible blood is important for medical reasons.\nIf there was a serious emergency, the team knows who has compatible blood types.\nTherefore the team knows who has compatible blood types for medical reasons.\n"
+}

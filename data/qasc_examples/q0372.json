@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "33SA9F9TRXT6RQM9LKVVMPD55P4WE7",
+ "question": "what can a circle graph be used to display?",
+ "gold": "fractions",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Major effects"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "as a base"
+  },
+  {
+   "label": "D",
+   "text": "light"
+  },
+  {
+   "label": "E",
+   "text": "fractions"
+  },
+  {
+   "label": "F",
+   "text": "clouds"
+  },
+  {
+   "label": "G",
+   "text": "h2o"
+  },
+  {
+   "label": "H",
+   "text": "several genes"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "All percents can be written as fractions."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  [
+   "CapableOf(percents, written_as_fractions)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All percents can be written as fractions.",
+   "atoms": [
+    "CapableOf(percents, written_as_fractions)"
+   ]
+  },
+  {
+   "text": "A circle graph can be used to display percents.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display fractions.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_fractions)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display fractions.",
+ "answer_atom": "CapableOf(circle_graph, used_display_fractions)",
+ "raw_generation": "All percents can be written as fractions.\nA circle graph can be used to display percents.\nTherefore a circle graph can be used to display fractions.\n"
+}

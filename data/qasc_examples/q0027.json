@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3RXPCZQMQPABA32XURWYT28NMHD1GB",
+ "question": "A fluid rich in protein leaks out of capillaries into spaces between what?",
+ "gold": "cells",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Testes"
+  },
+  {
+   "label": "B",
+   "text": "several"
+  },
+  {
+   "label": "C",
+   "text": "blood"
+  },
+  {
+   "label": "D",
+   "text": "cells"
+  },
+  {
+   "label": "E",
+   "text": "matter"
+  },
+  {
+   "label": "F",
+   "text": "antigen"
+  },
+  {
+   "label": "G",
+   "text": "people"
+  },
+  {
+   "label": "H",
+   "text": "skin"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+  "Lymph fluid is rich in protein."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(lymph, fluid_leaks_out)"
+  ],
+  [
+   "HasProperty(lymph_fluid, rich_in_protein)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Lymph fluid is rich in protein.",
+   "atoms": [
+    "HasProperty(lymph_fluid, rich_in_protein)"
+   ]
+  },
+  {
+   "text": "Lymph fluid is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph_fluid, fluid_leaks_out)"
+   ]
+  },
+  {
+   "text": "Therefore lymph fluid is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph_fluid, fluid_leaks_out)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lymph fluid is a fluid that leaks out of capillaries into spaces between cells.",
+ "answer_atom": "IsA(lymph_fluid, fluid_leaks_out)",
+ "raw_generation": "Lymph fluid is rich in protein.\nLymph fluid is a fluid that leaks out of capillaries into spaces between cells.\nTherefore lymph fluid is a fluid that leaks out of capillaries into spaces between cells.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KKG4CDWKIXDNSC8339QZJT3LHB49W",
+ "question": "What kind of creature are all coelenterates considered?",
+ "gold": "aquatic",
+ "choices": [
+  {
+   "label": "A",
+   "text": "terrestial"
+  },
+  {
+   "label": "B",
+   "text": "chionophilous"
+  },
+  {
+   "label": "C",
+   "text": "bioluminescent"
+  },
+  {
+   "label": "D",
+   "text": "adult"
+  },
+  {
+   "label": "E",
+   "text": "aquatic"
+  },
+  {
+   "label": "F",
+   "text": "insects"
+  },
+  {
+   "label": "G",
+   "text": "social"
+  },
+  {
+   "label": "H",
+   "text": "angiosperm"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "All cnidarians are aquatic.",
+  "Cnidarians are also called coelenterates."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(cnidarians, aquatic)"
+  ],
+  [
+   "HasProperty(cnidarians, also_called_coelenterates)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All cnidarians are aquatic.",
+   "atoms": [
+    "HasProperty(cnidarians, aquatic)"
+   ]
+  },
+  {
+   "text": "Cnidarians are also called coelenterates.",
+   "atoms": [
+    "HasProperty(cnidarians, also_called_coelenterates)"
+   ]
+  },
+  {
+   "text": "Therefore all coelenterates are aquatic.",
+   "atoms": [
+    "HasProperty(coelenterates, aquatic)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore all coelenterates are aquatic.",
+ "answer_atom": "HasProperty(coelenterates, aquatic)",
+ "raw_generation": "All cnidarians are aquatic.\nCnidarians are also called coelenterates.\nTherefore all coelenterates are aquatic.\n"
+}

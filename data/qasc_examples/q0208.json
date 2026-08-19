@@ -1,0 +1,66 @@
+{
+ "dataset": "QASC",
+ "qid": "3J4Q2Z4UTY2VOTCEUBQVG62JCDIQWX",
+ "question": "What activity would cause more moisture to be in the air around you?",
+ "gold": "rainfall",
+ "choices": [
+  {
+   "label": "A",
+   "text": "animals"
+  },
+  {
+   "label": "B",
+   "text": "wildfire"
+  },
+  {
+   "label": "C",
+   "text": "alligators"
+  },
+  {
+   "label": "D",
+   "text": "Forest fire"
+  },
+  {
+   "label": "E",
+   "text": "rainfall"
+  },
+  {
+   "label": "F",
+   "text": "seasonal"
+  },
+  {
+   "label": "G",
+   "text": "heat"
+  },
+  {
+   "label": "H",
+   "text": "damaging"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Precipitation increases moisture.",
+  "Most precipitation occurs as rainfall."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(precipitation, moisture)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Most precipitation occurs as rainfall.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore precipitation would cause more moisture to be in the air around you.",
+   "atoms": [
+    "Causes(precipitation_would, more_moisture_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore precipitation would cause more moisture to be in the air around you.",
+ "answer_atom": "Causes(precipitation_would, more_moisture_in)",
+ "raw_generation": "Precipitation increases moisture.\nMost precipitation occurs as rainfall.\nTherefore precipitation would cause more moisture to be in the air around you.\n"
+}

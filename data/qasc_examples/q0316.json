@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3XIQGXAUMC707BCP8HDBIYZVFQWX70",
+ "question": "What does fertilization result in?",
+ "gold": "pregnancy",
+ "choices": [
+  {
+   "label": "A",
+   "text": "abortion"
+  },
+  {
+   "label": "B",
+   "text": "plant"
+  },
+  {
+   "label": "C",
+   "text": "Major effects"
+  },
+  {
+   "label": "D",
+   "text": "fallopian tubes"
+  },
+  {
+   "label": "E",
+   "text": "blossoms"
+  },
+  {
+   "label": "F",
+   "text": "puberty"
+  },
+  {
+   "label": "G",
+   "text": "nectar"
+  },
+  {
+   "label": "H",
+   "text": "pregnancy"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+  "An offspring is defined as something, or someone that comes into existence as a result of pregnancy."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(pregnancy, carrying_one)"
+  ],
+  [
+   "HasProperty(offspring, defined_as_something)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Pregnancy is the carrying of one or more offspring from fertilization until birth.",
+   "atoms": [
+    "HasProperty(pregnancy, carrying_one)"
+   ]
+  },
+  {
+   "text": "Therefore an offspring is defined as something, or someone that comes into existence as a result of pregnancy.",
+   "atoms": [
+    "HasProperty(offspring, defined_as_something)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore an offspring is defined as something, or someone that comes into existence as a result of pregnancy.",
+ "answer_atom": "HasProperty(offspring, defined_as_something)",
+ "raw_generation": "Pregnancy is the carrying of one or more offspring from fertilization until birth.\nTherefore an offspring is defined as something, or someone that comes into existence as a result of pregnancy.\n"
+}

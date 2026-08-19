@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3AQF3RZ558H03P7ZPD2X6DZST9WF6J",
+ "question": "Why has the risk of developing skin cancer increased for those living near Antarctica?",
+ "gold": "higher ultraviolet  radiation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "70-75 degrees Fahrenheit"
+  },
+  {
+   "label": "B",
+   "text": "higher ultraviolet  radiation"
+  },
+  {
+   "label": "C",
+   "text": "Exposure to oxygen and water"
+  },
+  {
+   "label": "D",
+   "text": "tanning machines closed"
+  },
+  {
+   "label": "E",
+   "text": "more infectious tourists"
+  },
+  {
+   "label": "F",
+   "text": "Being over land"
+  },
+  {
+   "label": "G",
+   "text": "more shiny polar bears"
+  },
+  {
+   "label": "H",
+   "text": "a surface not sterilized"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Ozone depletion allows more ultraviolet radiation, which causes skin cancer."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "Causes(ozone_depletion, more_ultraviolet_radiation)",
+   "Causes(which, skin_cancer)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ozone depletion allows more ultraviolet radiation, which causes skin cancer.",
+   "atoms": [
+    "Causes(ozone_depletion, more_ultraviolet_radiation)",
+    "Causes(which, skin_cancer)"
+   ]
+  },
+  {
+   "text": "Therefore ozone depletion causes skin cancer.",
+   "atoms": [
+    "Causes(ozone_depletion, skin_cancer)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore ozone depletion causes skin cancer.",
+ "answer_atom": "Causes(ozone_depletion, skin_cancer)",
+ "raw_generation": "Ozone depletion allows more ultraviolet radiation, which causes skin cancer.\nTherefore ozone depletion causes skin cancer.\n"
+}

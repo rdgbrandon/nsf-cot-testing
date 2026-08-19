@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3II4UPYCOJ6WFNCNDGL5OIDY4WPQDY",
+ "question": "what might be followed by a period of parental care of the offspring?",
+ "gold": "child being born",
+ "choices": [
+  {
+   "label": "A",
+   "text": "child being born"
+  },
+  {
+   "label": "B",
+   "text": "tropical cyclone"
+  },
+  {
+   "label": "C",
+   "text": "dermal & vascular tissue"
+  },
+  {
+   "label": "D",
+   "text": "In an apiary"
+  },
+  {
+   "label": "E",
+   "text": "Pasteurization"
+  },
+  {
+   "label": "F",
+   "text": "after the snow melts"
+  },
+  {
+   "label": "G",
+   "text": "changes in size"
+  },
+  {
+   "label": "H",
+   "text": "in the beehive"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Birth may be followed by a period of parental care of the offspring.",
+  "Each birth is as unique as the child that is born."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "HasProperty(each_birth, as_unique_as)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Each birth is as unique as the child that is born.",
+   "atoms": [
+    "HasProperty(each_birth, as_unique_as)"
+   ]
+  },
+  {
+   "text": "Therefore each birth is as unique as the child that is born.",
+   "atoms": [
+    "HasProperty(each_birth, as_unique_as)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore each birth is as unique as the child that is born.",
+ "answer_atom": "HasProperty(each_birth, as_unique_as)",
+ "raw_generation": "Each birth is as unique as the child that is born.\nBirth may be followed by a period of parental care of the offspring.\nTherefore each birth is as unique as the child that is born.\n"
+}

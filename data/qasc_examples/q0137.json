@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3E337GFOL97EOA9MZEUWQ9LQG34GNH",
+ "question": "What is generally described in terms of temperature and moisture?",
+ "gold": "weather",
+ "choices": [
+  {
+   "label": "A",
+   "text": "lamphreys"
+  },
+  {
+   "label": "B",
+   "text": "light"
+  },
+  {
+   "label": "C",
+   "text": "color"
+  },
+  {
+   "label": "D",
+   "text": "weather"
+  },
+  {
+   "label": "E",
+   "text": "Honey"
+  },
+  {
+   "label": "F",
+   "text": "ecosystems"
+  },
+  {
+   "label": "G",
+   "text": "Mohs"
+  },
+  {
+   "label": "H",
+   "text": "flavor"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "Climate is generally described in terms of temperature and moisture.",
+  "Climate refers to weather over a long period of time."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(climate, temperature)"
+  ],
+  [
+   "IsA(climate, weather_over_long)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Climate is generally described in terms of temperature and moisture.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  },
+  {
+   "text": "Therefore climate is generally described in terms of temperature and moisture.",
+   "atoms": [
+    "HasProperty(climate, temperature)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore climate is generally described in terms of temperature and moisture.",
+ "answer_atom": "HasProperty(climate, temperature)",
+ "raw_generation": "Climate refers to weather over a long period of time.\nClimate is generally described in terms of temperature and moisture.\nTherefore climate is generally described in terms of temperature and moisture.\n"
+}

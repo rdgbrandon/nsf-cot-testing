@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "34Q075JO1XCEZZRCGP7V8AL74G901D",
+ "question": "What is a phyla?",
+ "gold": "a group of related organisms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "most diverse organism group"
+  },
+  {
+   "label": "B",
+   "text": "single cell microorganisms"
+  },
+  {
+   "label": "C",
+   "text": "microscopic organisms"
+  },
+  {
+   "label": "D",
+   "text": "some prokaryotes"
+  },
+  {
+   "label": "E",
+   "text": "unicellular organisms"
+  },
+  {
+   "label": "F",
+   "text": "aquatic organisms"
+  },
+  {
+   "label": "G",
+   "text": "single celled organisms"
+  },
+  {
+   "label": "H",
+   "text": "a group of related organisms"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Phylogeny is the evolutionary history of a group of related organisms.",
+  "Metazoan phylogeny Phylogeny of phyla is poorly understood."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(phylogeny, evolutionary_history_group)"
+  ],
+  [
+   "HasProperty(metazoan_phylogeny_phylogeny, poorly_understood)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Phylogeny is the evolutionary history of a group of related organisms.",
+   "atoms": [
+    "HasProperty(phylogeny, evolutionary_history_group)"
+   ]
+  },
+  {
+   "text": "Phylogeny of phyla is poorly understood.",
+   "atoms": [
+    "HasProperty(phylogeny_phyla, poorly_understood)"
+   ]
+  },
+  {
+   "text": "Therefore phyla is a poorly understood group of organisms.",
+   "atoms": [
+    "IsA(phyla, poorly_understood_group)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore phyla is a poorly understood group of organisms.",
+ "answer_atom": "IsA(phyla, poorly_understood_group)",
+ "raw_generation": "Phylogeny is the evolutionary history of a group of related organisms.\nPhylogeny of phyla is poorly understood.\nTherefore phyla is a poorly understood group of organisms.\n"
+}

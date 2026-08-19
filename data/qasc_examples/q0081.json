@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3YDGXNSEOZTD9NTYYB3CZNYSX5F48D",
+ "question": "Bile reduces acidity and helps to absorb what from foods?",
+ "gold": "fat",
+ "choices": [
+  {
+   "label": "A",
+   "text": "heat"
+  },
+  {
+   "label": "B",
+   "text": "skin"
+  },
+  {
+   "label": "C",
+   "text": "fish"
+  },
+  {
+   "label": "D",
+   "text": "corn"
+  },
+  {
+   "label": "E",
+   "text": "fat"
+  },
+  {
+   "label": "F",
+   "text": "DNA"
+  },
+  {
+   "label": "G",
+   "text": "gas"
+  },
+  {
+   "label": "H",
+   "text": "RNA"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Bile reduces the acidity of food entering from the highly acidic stomach.",
+  "Normally, bile acid pours into the stomach to help absorb fats from foods."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(bile, acidity_food_entering)"
+  ],
+  [
+   "Causes(normally_bile_acid, absorb_fats_from)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bile acid pours into the stomach to help absorb fats from foods.",
+   "atoms": [
+    "Causes(bile_acid_pours, absorb_fats_from)"
+   ]
+  },
+  {
+   "text": "Therefore bile reduces acidity and helps to absorb what from foods.",
+   "atoms": [
+    "not Causes(bile, acidity)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore bile reduces acidity and helps to absorb what from foods.",
+ "answer_atom": "not Causes(bile, acidity)",
+ "raw_generation": "Bile reduces the acidity of food entering from the highly acidic stomach.\nBile acid pours into the stomach to help absorb fats from foods.\nTherefore bile reduces acidity and helps to absorb what from foods.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3GFK2QRXX9G6V7TGAJ2SIV7SE735WL",
+ "question": "A seismograph is used to measure the what of damage done by an occurrence?",
+ "gold": "size",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hail"
+  },
+  {
+   "label": "B",
+   "text": "color"
+  },
+  {
+   "label": "C",
+   "text": "shape"
+  },
+  {
+   "label": "D",
+   "text": "stoma"
+  },
+  {
+   "label": "E",
+   "text": "size"
+  },
+  {
+   "label": "F",
+   "text": "death"
+  },
+  {
+   "label": "G",
+   "text": "attraction"
+  },
+  {
+   "label": "H",
+   "text": "homes"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "a seismograph is used for measuring the size of an earthquake",
+  "When earthquakes occur near cities of any size, the potential for damage is great."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismograph, measuring_size_earthquake)"
+  ],
+  [
+   "Causes(when_earthquakes_occur, great)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A seismograph is used to measure the size of an earthquake.",
+   "atoms": [
+    "UsedFor(seismograph, measure_size_earthquake)"
+   ]
+  },
+  {
+   "text": "When earthquakes occur near cities of any size, the potential for damage is great.",
+   "atoms": [
+    "Causes(when_earthquakes_occur, great)"
+   ]
+  },
+  {
+   "text": "Therefore a seismograph is used to measure the size of an earthquake.",
+   "atoms": [
+    "UsedFor(seismograph, measure_size_earthquake)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a seismograph is used to measure the size of an earthquake.",
+ "answer_atom": "UsedFor(seismograph, measure_size_earthquake)",
+ "raw_generation": "A seismograph is used to measure the size of an earthquake.\nWhen earthquakes occur near cities of any size, the potential for damage is great.\nTherefore a seismograph is used to measure the size of an earthquake.\n"
+}

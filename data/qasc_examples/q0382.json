@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "36PW28KO4ZV9KDJ6KFZ340GE0FCAEQ",
+ "question": "what is the result of the interaction of several genes?",
+ "gold": "skin color",
+ "choices": [
+  {
+   "label": "A",
+   "text": "canis lupus"
+  },
+  {
+   "label": "B",
+   "text": "skin color"
+  },
+  {
+   "label": "C",
+   "text": "hunger"
+  },
+  {
+   "label": "D",
+   "text": "weathering"
+  },
+  {
+   "label": "E",
+   "text": "death"
+  },
+  {
+   "label": "F",
+   "text": "Rolex"
+  },
+  {
+   "label": "G",
+   "text": "Major effects"
+  },
+  {
+   "label": "H",
+   "text": "diphtheria"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Polygenic traits are the result of the interaction of several genes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(polygenic_traits, interaction_several_genes)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Polygenic traits are the result of the interaction of several genes.",
+   "atoms": [
+    "HasProperty(polygenic_traits, interaction_several_genes)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is the result of the interaction of several genes.",
+   "atoms": [
+    "HasProperty(skin_color, interaction_several_genes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is the result of the interaction of several genes.",
+ "answer_atom": "HasProperty(skin_color, interaction_several_genes)",
+ "raw_generation": "Skin color is a polygenic trait.\nPolygenic traits are the result of the interaction of several genes.\nTherefore skin color is the result of the interaction of several genes.\n"
+}

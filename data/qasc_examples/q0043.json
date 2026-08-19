@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3OHYZ19UGC4VW4WVET2Z9CAS8E0AOA",
+ "question": "What can cure people when they are sick?",
+ "gold": "drugs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "food"
+  },
+  {
+   "label": "B",
+   "text": "RNA"
+  },
+  {
+   "label": "C",
+   "text": "drugs"
+  },
+  {
+   "label": "D",
+   "text": "DNA"
+  },
+  {
+   "label": "E",
+   "text": "dehydration"
+  },
+  {
+   "label": "F",
+   "text": "poison"
+  },
+  {
+   "label": "G",
+   "text": "insulin"
+  },
+  {
+   "label": "H",
+   "text": "viruses"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "medicine is used for curing people when they are sick",
+  "Drugs are small medicine."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(medicine, curing_people_when)"
+  ],
+  [
+   "HasProperty(drugs, small_medicine)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Drugs are small medicine.",
+   "atoms": [
+    "HasProperty(drugs, small_medicine)"
+   ]
+  },
+  {
+   "text": "Drugs are used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(drugs, curing_people_when)"
+   ]
+  },
+  {
+   "text": "Therefore drugs are used for curing people when they are sick.",
+   "atoms": [
+    "UsedFor(drugs, curing_people_when)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore drugs are used for curing people when they are sick.",
+ "answer_atom": "UsedFor(drugs, curing_people_when)",
+ "raw_generation": "Drugs are small medicine.\nDrugs are used for curing people when they are sick.\nTherefore drugs are used for curing people when they are sick.\n"
+}

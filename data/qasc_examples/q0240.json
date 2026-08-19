@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3MMN5BL1WZ37CGCYSY8CU07H57P3MS",
+ "question": "Elements to the right of the semiconductors are far what in number?",
+ "gold": "fewer",
+ "choices": [
+  {
+   "label": "A",
+   "text": "size"
+  },
+  {
+   "label": "B",
+   "text": "hole"
+  },
+  {
+   "label": "C",
+   "text": "fewer"
+  },
+  {
+   "label": "D",
+   "text": "eight"
+  },
+  {
+   "label": "E",
+   "text": "calcium"
+  },
+  {
+   "label": "F",
+   "text": "several"
+  },
+  {
+   "label": "G",
+   "text": "solid"
+  },
+  {
+   "label": "H",
+   "text": "shells"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Elements to the right of the semiconductors are Nonmetals."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(elements_right_semiconductors, nonmetals)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Therefore the elements to the right of the semiconductors are far fewer in number.",
+   "atoms": [
+    "HasProperty(elements_right_semiconductors, far_fewer_in)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the elements to the right of the semiconductors are far fewer in number.",
+ "answer_atom": "HasProperty(elements_right_semiconductors, far_fewer_in)",
+ "raw_generation": "Nonmetal elements are far fewer in number.\nNonmetal elements are far fewer in number.\nTherefore the elements to the right of the semiconductors are far fewer in number.\n"
+}

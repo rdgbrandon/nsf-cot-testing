@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3DH6GAKTYYO8RQ85W8RWSWZ3QV5ZYD",
+ "question": "Which weather event can cause forest fires?",
+ "gold": "thunder storms",
+ "choices": [
+  {
+   "label": "A",
+   "text": "thunder storms"
+  },
+  {
+   "label": "B",
+   "text": "mud slides"
+  },
+  {
+   "label": "C",
+   "text": "Warmer temperatures"
+  },
+  {
+   "label": "D",
+   "text": "snow, ice, and rock"
+  },
+  {
+   "label": "E",
+   "text": "thermal expansion"
+  },
+  {
+   "label": "F",
+   "text": "very complex"
+  },
+  {
+   "label": "G",
+   "text": "humidity"
+  },
+  {
+   "label": "H",
+   "text": "snow storms"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "lightning can cause a forest fire",
+  "Lightning is very common during storms."
+ ],
+ "fact_atoms": [
+  [
+   "Causes(lightning_can, forest_fire)"
+  ],
+  [
+   "HasProperty(lightning, very_common_during)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Lightning can cause a forest fire.",
+   "atoms": [
+    "Causes(lightning_can, forest_fire)"
+   ]
+  },
+  {
+   "text": "Lightning is very common during storms.",
+   "atoms": [
+    "HasProperty(lightning, very_common_during)"
+   ]
+  },
+  {
+   "text": "Therefore lightning can cause forest fires.",
+   "atoms": [
+    "Causes(lightning_can, forest_fires)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lightning can cause forest fires.",
+ "answer_atom": "Causes(lightning_can, forest_fires)",
+ "raw_generation": "Lightning can cause a forest fire.\nLightning is very common during storms.\nTherefore lightning can cause forest fires.\n"
+}

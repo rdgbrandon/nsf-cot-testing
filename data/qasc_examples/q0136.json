@@ -1,0 +1,78 @@
+{
+ "dataset": "QASC",
+ "qid": "3LKC68YZ3A2S3HZYFYYRR17JAULWOT",
+ "question": "What do hagfish have?",
+ "gold": "A backbone",
+ "choices": [
+  {
+   "label": "A",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "B",
+   "text": "A backbone"
+  },
+  {
+   "label": "C",
+   "text": "hairs"
+  },
+  {
+   "label": "D",
+   "text": "a hosta"
+  },
+  {
+   "label": "E",
+   "text": "angiosperm"
+  },
+  {
+   "label": "F",
+   "text": "tooth enamel"
+  },
+  {
+   "label": "G",
+   "text": "some anthozoans"
+  },
+  {
+   "label": "H",
+   "text": "Vibrissae"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+  "If animals have backbones, they are called a Vertebrate."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+  ],
+  [
+   "HasA(if_animals, backbones)",
+   "HasProperty(they, called_vertebrate)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Ancestors of hagfish are thought to have been the earliest vertebrates.",
+   "atoms": [
+    "HasA(ancestors_hagfish_thought, earliest_vertebrates)"
+   ]
+  },
+  {
+   "text": "If animals have backbones, they are called a Vertebrate.",
+   "atoms": [
+    "HasA(if_animals, backbones)",
+    "HasProperty(they, called_vertebrate)"
+   ]
+  },
+  {
+   "text": "Therefore hagfish have backbones.",
+   "atoms": [
+    "HasA(hagfish, backbones)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore hagfish have backbones.",
+ "answer_atom": "HasA(hagfish, backbones)",
+ "raw_generation": "Ancestors of hagfish are thought to have been the earliest vertebrates.\nIf animals have backbones, they are called a Vertebrate.\nTherefore hagfish have backbones.\n"
+}

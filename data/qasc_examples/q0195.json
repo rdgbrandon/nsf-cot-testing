@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3FPRZHYEPY6Q23676Q93HWQUSNP3V3",
+ "question": "Moisture can turn metal what color",
+ "gold": "orange",
+ "choices": [
+  {
+   "label": "A",
+   "text": "orange"
+  },
+  {
+   "label": "B",
+   "text": "damaging"
+  },
+  {
+   "label": "C",
+   "text": "solid"
+  },
+  {
+   "label": "D",
+   "text": "erosion"
+  },
+  {
+   "label": "E",
+   "text": "smooth"
+  },
+  {
+   "label": "F",
+   "text": "nectarine"
+  },
+  {
+   "label": "G",
+   "text": "mineral"
+  },
+  {
+   "label": "H",
+   "text": "Unsafe"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "when a metal rusts , that metal becomes orange on the surface",
+  "Moisture is the main cause of rust."
+ ],
+ "fact_atoms": [
+  [],
+  [
+   "Causes(moisture_main, rust)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Moisture is the main cause of rust.",
+   "atoms": [
+    "Causes(moisture_main, rust)"
+   ]
+  },
+  {
+   "text": "Therefore moisture can turn metal what color.",
+   "atoms": [
+    "CapableOf(moisture, turn_metal_what)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore moisture can turn metal what color.",
+ "answer_atom": "CapableOf(moisture, turn_metal_what)",
+ "raw_generation": "Moisture is the main cause of rust.\nTherefore moisture can turn metal what color.\n"
+}

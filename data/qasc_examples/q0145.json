@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TPWUS5F890RUS2VPTP0W1D2BV7CW1",
+ "question": "What is used to navigate oceans?",
+ "gold": "direction in degrees",
+ "choices": [
+  {
+   "label": "A",
+   "text": "fish"
+  },
+  {
+   "label": "B",
+   "text": "fluid connective tissue"
+  },
+  {
+   "label": "C",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "D",
+   "text": "vertebrae or backbone"
+  },
+  {
+   "label": "E",
+   "text": "Microscopic vessels."
+  },
+  {
+   "label": "F",
+   "text": "barrels"
+  },
+  {
+   "label": "G",
+   "text": "A backbone"
+  },
+  {
+   "label": "H",
+   "text": "direction in degrees"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a compass is used to navigate oceans",
+  "Direction is in degrees from north as measured by a compass."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, navigate_oceans)"
+  ],
+  [
+   "HasProperty(direction, in_degrees_from)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a compass is used to navigate oceans",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  },
+  {
+   "text": "Direction is in degrees from north as measured by a compass.",
+   "atoms": [
+    "HasProperty(direction, in_degrees_from)"
+   ]
+  },
+  {
+   "text": "Therefore a compass is used to navigate oceans.",
+   "atoms": [
+    "UsedFor(compass, navigate_oceans)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a compass is used to navigate oceans.",
+ "answer_atom": "UsedFor(compass, navigate_oceans)",
+ "raw_generation": "a compass is used to navigate oceans\nDirection is in degrees from north as measured by a compass.\nTherefore a compass is used to navigate oceans.\n"
+}

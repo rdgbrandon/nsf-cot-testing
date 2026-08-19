@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37U1UTWH9VLKATVW9NZP7G92MU18RL",
+ "question": "What can magnets be used to do?",
+ "gold": "Determine direction",
+ "choices": [
+  {
+   "label": "A",
+   "text": "capture prey"
+  },
+  {
+   "label": "B",
+   "text": "moving over land"
+  },
+  {
+   "label": "C",
+   "text": "feedback mechanisms"
+  },
+  {
+   "label": "D",
+   "text": "Destroy magnets"
+  },
+  {
+   "label": "E",
+   "text": "reproduce"
+  },
+  {
+   "label": "F",
+   "text": "help other species benefit"
+  },
+  {
+   "label": "G",
+   "text": "Direct a play"
+  },
+  {
+   "label": "H",
+   "text": "Determine direction"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "a compass is used for determining direction",
+  "Magnets are used in compasses."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(compass, determining_direction)"
+  ],
+  [
+   "HasProperty(magnets, used_in_compasses)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Magnets are used in compasses.",
+   "atoms": [
+    "HasProperty(magnets, used_in_compasses)"
+   ]
+  },
+  {
+   "text": "Magnets can be used to determine direction.",
+   "atoms": [
+    "CapableOf(magnets, used_determine_direction)"
+   ]
+  },
+  {
+   "text": "Therefore magnets can be used to determine direction.",
+   "atoms": [
+    "CapableOf(magnets, used_determine_direction)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore magnets can be used to determine direction.",
+ "answer_atom": "CapableOf(magnets, used_determine_direction)",
+ "raw_generation": "Magnets are used in compasses.\nMagnets can be used to determine direction.\nTherefore magnets can be used to determine direction.\n"
+}

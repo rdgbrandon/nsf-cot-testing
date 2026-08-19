@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "37KGEN7NJ3PK48EYICXBO74DQX8PPR",
+ "question": "What is another example of a polygenic trait?",
+ "gold": "pigment",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Type O"
+  },
+  {
+   "label": "B",
+   "text": "Cladistics"
+  },
+  {
+   "label": "C",
+   "text": "Rolex"
+  },
+  {
+   "label": "D",
+   "text": "Therapsids"
+  },
+  {
+   "label": "E",
+   "text": "pigment"
+  },
+  {
+   "label": "F",
+   "text": "amebiasis"
+  },
+  {
+   "label": "G",
+   "text": "Pelycosaur"
+  },
+  {
+   "label": "H",
+   "text": "orange"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Skin color is another polygenic trait.",
+  "Pigment cells are what give color or tint to the skin."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(skin_color, another_polygenic_trait)"
+  ],
+  [
+   "HasA(pigment_cells_what, color)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Pigment cells are what give color or tint to the skin.",
+   "atoms": [
+    "HasA(pigment_cells_what, color)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is another polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, another_polygenic_trait)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is another polygenic trait.",
+ "answer_atom": "HasProperty(skin_color, another_polygenic_trait)",
+ "raw_generation": "Skin color is another polygenic trait.\nPigment cells are what give color or tint to the skin.\nTherefore skin color is another polygenic trait.\n"
+}

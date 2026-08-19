@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "33JKGHPFYCTEGK58AHSR3E5N5VENMZ",
+ "question": "Propulsion is used for what?",
+ "gold": "flying satellites",
+ "choices": [
+  {
+   "label": "A",
+   "text": "flying satellites"
+  },
+  {
+   "label": "B",
+   "text": "fertilization"
+  },
+  {
+   "label": "C",
+   "text": "safe driving"
+  },
+  {
+   "label": "D",
+   "text": "heated by the sun"
+  },
+  {
+   "label": "E",
+   "text": "stargazing"
+  },
+  {
+   "label": "F",
+   "text": "making bread"
+  },
+  {
+   "label": "G",
+   "text": "Communication"
+  },
+  {
+   "label": "H",
+   "text": "taking a nap"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "propulsion is used for flying by a spacecraft",
+  "Earth-orbiting spacecraft are called satellites."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(propulsion, flying_by_spacecraft)"
+  ],
+  [
+   "HasProperty(earth-orbiting_spacecraft, called_satellites)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Propulsion is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(propulsion, flying_by_spacecraft)"
+   ]
+  },
+  {
+   "text": "Earth-orbiting spacecraft are called satellites.",
+   "atoms": [
+    "HasProperty(earth-orbiting_spacecraft, called_satellites)"
+   ]
+  },
+  {
+   "text": "Therefore propulsion is used for flying by a spacecraft.",
+   "atoms": [
+    "UsedFor(propulsion, flying_by_spacecraft)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore propulsion is used for flying by a spacecraft.",
+ "answer_atom": "UsedFor(propulsion, flying_by_spacecraft)",
+ "raw_generation": "Propulsion is used for flying by a spacecraft.\nEarth-orbiting spacecraft are called satellites.\nTherefore propulsion is used for flying by a spacecraft.\n"
+}

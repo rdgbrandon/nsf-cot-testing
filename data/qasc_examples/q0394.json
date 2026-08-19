@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3AMYWKA6YBLU92KSOGLNT78651TO6M",
+ "question": "A barometer is used to measure what aspect of the air?",
+ "gold": "weight",
+ "choices": [
+  {
+   "label": "A",
+   "text": "stoma"
+  },
+  {
+   "label": "B",
+   "text": "weight"
+  },
+  {
+   "label": "C",
+   "text": "friction"
+  },
+  {
+   "label": "D",
+   "text": "magnitude"
+  },
+  {
+   "label": "E",
+   "text": "pitches"
+  },
+  {
+   "label": "F",
+   "text": "fluid"
+  },
+  {
+   "label": "G",
+   "text": "Humidity"
+  },
+  {
+   "label": "H",
+   "text": "distance"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a barometer is used to measure air pressure",
+  "Air pressure is a measure of the weight of the air."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(barometer, measure_air_pressure)"
+  ],
+  [
+   "IsA(air_pressure, measure_weight_air)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A barometer is used to measure air pressure.",
+   "atoms": [
+    "UsedFor(barometer, measure_air_pressure)"
+   ]
+  },
+  {
+   "text": "Air pressure is a measure of the weight of the air.",
+   "atoms": [
+    "IsA(air_pressure, measure_weight_air)"
+   ]
+  },
+  {
+   "text": "Therefore air pressure is a measure of the weight of the air.",
+   "atoms": [
+    "IsA(air_pressure, measure_weight_air)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore air pressure is a measure of the weight of the air.",
+ "answer_atom": "IsA(air_pressure, measure_weight_air)",
+ "raw_generation": "A barometer is used to measure air pressure.\nAir pressure is a measure of the weight of the air.\nTherefore air pressure is a measure of the weight of the air.\n"
+}

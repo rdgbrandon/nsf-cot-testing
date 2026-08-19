@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3FE7TXL1LIM9CDE7GR1OSZMUB4X2Q0",
+ "question": "cucumbers and what possess a mutualism in which both species benefit?",
+ "gold": "corn",
+ "choices": [
+  {
+   "label": "A",
+   "text": "marine"
+  },
+  {
+   "label": "B",
+   "text": "trees"
+  },
+  {
+   "label": "C",
+   "text": "food"
+  },
+  {
+   "label": "D",
+   "text": "ferns"
+  },
+  {
+   "label": "E",
+   "text": "corn"
+  },
+  {
+   "label": "F",
+   "text": "lynx"
+  },
+  {
+   "label": "G",
+   "text": "plant"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Another symbiotic relationship is found with cucumbers and corn."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "HasProperty(another_symbiotic_relationship, found_with_cucumbers)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Mutualism is found with cucumbers and corn.",
+   "atoms": [
+    "HasProperty(mutualism, found_with_cucumbers)"
+   ]
+  },
+  {
+   "text": "Therefore cucumbers and corn have a mutualism in which both species benefit.",
+   "atoms": [
+    "HasA(cucumbers, mutualism_in_which)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cucumbers and corn have a mutualism in which both species benefit.",
+ "answer_atom": "HasA(cucumbers, mutualism_in_which)",
+ "raw_generation": "Mutualism is a symbiotic relationship in which both species benefit.\nMutualism is found with cucumbers and corn.\nTherefore cucumbers and corn have a mutualism in which both species benefit.\n"
+}

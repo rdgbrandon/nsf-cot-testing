@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "35K3O9HUABC4G40EVVLVI1R5W1GFEA",
+ "question": "What can you scratch to measure?",
+ "gold": "diamonds",
+ "choices": [
+  {
+   "label": "A",
+   "text": "stoma"
+  },
+  {
+   "label": "B",
+   "text": "bone"
+  },
+  {
+   "label": "C",
+   "text": "yardsticks"
+  },
+  {
+   "label": "D",
+   "text": "diamonds"
+  },
+  {
+   "label": "E",
+   "text": "rulers"
+  },
+  {
+   "label": "F",
+   "text": "distance"
+  },
+  {
+   "label": "G",
+   "text": "hairs"
+  },
+  {
+   "label": "H",
+   "text": "measuring tape"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "measuring the hardness of minerals requires scratching those materials",
+  "Diamonds are so hard because of the shape of a diamond's structure."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+  ],
+  [
+   "Causes(shape_diamond_s, diamonds_so_hard)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Diamonds are so hard because of the shape of a diamond's structure.",
+   "atoms": [
+    "Causes(shape_diamond_s, diamonds_so_hard)"
+   ]
+  },
+  {
+   "text": "Measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  },
+  {
+   "text": "Therefore measuring the hardness of minerals requires scratching those materials.",
+   "atoms": [
+    "HasPrerequisite(measuring_hardness_minerals, scratching_materials)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore measuring the hardness of minerals requires scratching those materials.",
+ "answer_atom": "HasPrerequisite(measuring_hardness_minerals, scratching_materials)",
+ "raw_generation": "Diamonds are so hard because of the shape of a diamond's structure.\nMeasuring the hardness of minerals requires scratching those materials.\nTherefore measuring the hardness of minerals requires scratching those materials.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QL2OFSM96H17YTHXSYD0I0BC0ENCO",
+ "question": "The path between the boat brokerages and dealership locations is measured by a what",
+ "gold": "meter stick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "backbones"
+  },
+  {
+   "label": "B",
+   "text": "vibration"
+  },
+  {
+   "label": "C",
+   "text": "level"
+  },
+  {
+   "label": "D",
+   "text": "meter stick"
+  },
+  {
+   "label": "E",
+   "text": "eyesight"
+  },
+  {
+   "label": "F",
+   "text": "telescope"
+  },
+  {
+   "label": "G",
+   "text": "Being over land"
+  },
+  {
+   "label": "H",
+   "text": "inches"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "a meter stick is used to measure distance",
+  "Boat brokerages and dealerships are located within walking distance."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(meter_stick, measure_distance)"
+  ],
+  [
+   "HasProperty(boat_brokerages, located_within_walking)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a meter stick is used to measure distance",
+   "atoms": [
+    "UsedFor(meter_stick, measure_distance)"
+   ]
+  },
+  {
+   "text": "Boat brokerages and dealerships are located within walking distance.",
+   "atoms": [
+    "HasProperty(boat_brokerages, located_within_walking)"
+   ]
+  },
+  {
+   "text": "Therefore the path between the boat brokerages and dealership locations is measured by a meter stick.",
+   "atoms": [
+    "HasProperty(path_between_boat, measured_by_meter)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the path between the boat brokerages and dealership locations is measured by a meter stick.",
+ "answer_atom": "HasProperty(path_between_boat, measured_by_meter)",
+ "raw_generation": "a meter stick is used to measure distance\nBoat brokerages and dealerships are located within walking distance.\nTherefore the path between the boat brokerages and dealership locations is measured by a meter stick.\n"
+}

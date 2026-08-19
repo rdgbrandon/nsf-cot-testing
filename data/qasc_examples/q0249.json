@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3HHRAGRYX84HRLMQMNOZDHZ8BSF9OS",
+ "question": "What can be used to display parts per hundred?",
+ "gold": "a circle graph",
+ "choices": [
+  {
+   "label": "A",
+   "text": "changes in size"
+  },
+  {
+   "label": "B",
+   "text": "antigens"
+  },
+  {
+   "label": "C",
+   "text": "a circle graph"
+  },
+  {
+   "label": "D",
+   "text": "an invisible graph"
+  },
+  {
+   "label": "E",
+   "text": "nothing"
+  },
+  {
+   "label": "F",
+   "text": "Surfaces and counters"
+  },
+  {
+   "label": "G",
+   "text": "melanin amount"
+  },
+  {
+   "label": "H",
+   "text": "an audio recording"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "a circle graph can be used to display percents",
+  "Percent is parts per hundred."
+ ],
+ "fact_atoms": [
+  [
+   "CapableOf(circle_graph, used_display_percents)"
+  ],
+  [
+   "HasProperty(percent, parts_per_hundred)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Percent is parts per hundred.",
+   "atoms": [
+    "HasProperty(percent, parts_per_hundred)"
+   ]
+  },
+  {
+   "text": "a circle graph can be used to display percents",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  },
+  {
+   "text": "Therefore a circle graph can be used to display percents.",
+   "atoms": [
+    "CapableOf(circle_graph, used_display_percents)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a circle graph can be used to display percents.",
+ "answer_atom": "CapableOf(circle_graph, used_display_percents)",
+ "raw_generation": "Percent is parts per hundred.\na circle graph can be used to display percents\nTherefore a circle graph can be used to display percents.\n"
+}

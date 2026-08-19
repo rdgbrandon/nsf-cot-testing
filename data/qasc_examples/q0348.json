@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "35H6S234SAZ81SEAJ1POK18FSIC65F",
+ "question": "Where, on the periodic table, is the element type that is less common?",
+ "gold": "right corner",
+ "choices": [
+  {
+   "label": "A",
+   "text": "third page"
+  },
+  {
+   "label": "B",
+   "text": "hydrogen"
+  },
+  {
+   "label": "C",
+   "text": "weater"
+  },
+  {
+   "label": "D",
+   "text": "Elemental"
+  },
+  {
+   "label": "E",
+   "text": "top level of pyramid"
+  },
+  {
+   "label": "F",
+   "text": "not included"
+  },
+  {
+   "label": "G",
+   "text": "right corner"
+  },
+  {
+   "label": "H",
+   "text": "mineral"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Nonmetal elements are far fewer in number.",
+  "Nonmetals are the 17 elements in the upper right hand corner of the periodic table."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(nonmetal_elements, far_fewer_in)"
+  ],
+  [
+   "HasProperty(nonmetals, 17_elements_in)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Nonmetals are the 17 elements in the upper right hand corner of the periodic table.",
+   "atoms": [
+    "HasProperty(nonmetals, 17_elements_in)"
+   ]
+  },
+  {
+   "text": "Nonmetal elements are far fewer in number.",
+   "atoms": [
+    "HasProperty(nonmetal_elements, far_fewer_in)"
+   ]
+  },
+  {
+   "text": "Therefore the element type that is less common is nonmetal.",
+   "atoms": [
+    "HasProperty(element_type, less_common_nonmetal)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the element type that is less common is nonmetal.",
+ "answer_atom": "HasProperty(element_type, less_common_nonmetal)",
+ "raw_generation": "Nonmetals are the 17 elements in the upper right hand corner of the periodic table.\nNonmetal elements are far fewer in number.\nTherefore the element type that is less common is nonmetal.\n"
+}

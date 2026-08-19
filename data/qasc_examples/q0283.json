@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3Q5C1WP23M0DU6DDDVD7P5HYN1515C",
+ "question": "What can measure kilograms?",
+ "gold": "a scale",
+ "choices": [
+  {
+   "label": "A",
+   "text": "a scale"
+  },
+  {
+   "label": "B",
+   "text": "a ruler"
+  },
+  {
+   "label": "C",
+   "text": "Fractions"
+  },
+  {
+   "label": "D",
+   "text": "lamphreys"
+  },
+  {
+   "label": "E",
+   "text": "a-a gradients"
+  },
+  {
+   "label": "F",
+   "text": "animals"
+  },
+  {
+   "label": "G",
+   "text": "humans"
+  },
+  {
+   "label": "H",
+   "text": "telescopes"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a scale is used for measuring weight",
+  "All weights are in kilograms."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(scale, measuring_weight)"
+  ],
+  [
+   "HasProperty(weights, in_kilograms)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "All weights are in kilograms.",
+   "atoms": [
+    "HasProperty(weights, in_kilograms)"
+   ]
+  },
+  {
+   "text": "A scale is used for measuring weight.",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  },
+  {
+   "text": "Therefore a scale is used for measuring weight.",
+   "atoms": [
+    "UsedFor(scale, measuring_weight)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore a scale is used for measuring weight.",
+ "answer_atom": "UsedFor(scale, measuring_weight)",
+ "raw_generation": "All weights are in kilograms.\nA scale is used for measuring weight.\nTherefore a scale is used for measuring weight.\n"
+}

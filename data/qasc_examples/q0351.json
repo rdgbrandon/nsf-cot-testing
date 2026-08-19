@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "3BWI6RSP7G8R1BL8DCNJU9EOD46E7B",
+ "question": "What are used for protecting the pupils during experiments?",
+ "gold": "safety goggles",
+ "choices": [
+  {
+   "label": "A",
+   "text": "specialized"
+  },
+  {
+   "label": "B",
+   "text": "safety gloves"
+  },
+  {
+   "label": "C",
+   "text": "safety goggles"
+  },
+  {
+   "label": "D",
+   "text": "safe operation"
+  },
+  {
+   "label": "E",
+   "text": "lamphreys"
+  },
+  {
+   "label": "F",
+   "text": "Chemicals"
+  },
+  {
+   "label": "G",
+   "text": "chemical messengers"
+  },
+  {
+   "label": "H",
+   "text": "safety suit"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "safety goggles are used for protecting the eyes during experiments",
+  "Larger pupil and larger corneas permit more light to enter the eye."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(safety_goggles, protecting_eyes_during)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  },
+  {
+   "text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protecting_eyes_during)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore safety goggles are used for protecting the eyes during experiments.",
+ "answer_atom": "UsedFor(safety_goggles, protecting_eyes_during)",
+ "raw_generation": "Safety goggles are used for protecting the eyes during experiments.\nLarger pupil and larger corneas permit more light to enter the eye.\nTherefore safety goggles are used for protecting the eyes during experiments.\n"
+}

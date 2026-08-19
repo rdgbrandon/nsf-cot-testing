@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3BV8HQ2ZZW057YQREXG5SCO1JVO6AT",
+ "question": "What can surfaces that haven't been sterilized do to people?",
+ "gold": "Make them sick",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Prevent injuries"
+  },
+  {
+   "label": "B",
+   "text": "Help people learn"
+  },
+  {
+   "label": "C",
+   "text": "Make them sick"
+  },
+  {
+   "label": "D",
+   "text": "Make people money"
+  },
+  {
+   "label": "E",
+   "text": "Make them strong"
+  },
+  {
+   "label": "F",
+   "text": "damaging"
+  },
+  {
+   "label": "G",
+   "text": "destruction"
+  },
+  {
+   "label": "H",
+   "text": "Injure them"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "Any surface that has not been sterilized is likely to be covered with bacteria.",
+  "Bacteria and viruses that make people sick can be passed on our hands."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(surface, not_sterilized_likely)"
+  ],
+  [
+   "CapableOf(bacteria, passed_on_our)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bacteria and viruses that make people sick can be passed on our hands.",
+   "atoms": [
+    "CapableOf(bacteria, passed_on_our)"
+   ]
+  },
+  {
+   "text": "Therefore surfaces that haven't been sterilized can make people sick.",
+   "atoms": [
+    "CapableOf(surfaces_haven_t, make_people_sick)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore surfaces that haven't been sterilized can make people sick.",
+ "answer_atom": "CapableOf(surfaces_haven_t, make_people_sick)",
+ "raw_generation": "Bacteria and viruses that make people sick can be passed on our hands.\nTherefore surfaces that haven't been sterilized can make people sick.\n"
+}

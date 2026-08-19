@@ -1,0 +1,68 @@
+{
+ "dataset": "QASC",
+ "qid": "34S9DKFK73OEA1UMTKG2X9SUHE4NYM",
+ "question": "what eats krill and plankton",
+ "gold": "sponges",
+ "choices": [
+  {
+   "label": "A",
+   "text": "sponges"
+  },
+  {
+   "label": "B",
+   "text": "Therapsids"
+  },
+  {
+   "label": "C",
+   "text": "aquatic"
+  },
+  {
+   "label": "D",
+   "text": "humans"
+  },
+  {
+   "label": "E",
+   "text": "h2o"
+  },
+  {
+   "label": "F",
+   "text": "protozoa"
+  },
+  {
+   "label": "G",
+   "text": "plants"
+  },
+  {
+   "label": "H",
+   "text": "food"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Sponges are filter feeders.",
+  "Diet Filter feeders, they eat krill and plankton."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sponges, filter_feeders)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Sponges are filter feeders.",
+   "atoms": [
+    "HasProperty(sponges, filter_feeders)"
+   ]
+  },
+  {
+   "text": "Therefore sponges are filter feeders.",
+   "atoms": [
+    "HasProperty(sponges, filter_feeders)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sponges are filter feeders.",
+ "answer_atom": "HasProperty(sponges, filter_feeders)",
+ "raw_generation": "Sponges are filter feeders.\nDiet Filter feeders, they eat krill and plankton.\nTherefore sponges are filter feeders.\n"
+}

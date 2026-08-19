@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3TVRFO09GKEZMW1RCBEL13HWN86XLN",
+ "question": "where do some sea creatures live?",
+ "gold": "reefs",
+ "choices": [
+  {
+   "label": "A",
+   "text": "hagfish"
+  },
+  {
+   "label": "B",
+   "text": "magma"
+  },
+  {
+   "label": "C",
+   "text": "reefs"
+  },
+  {
+   "label": "D",
+   "text": "fish"
+  },
+  {
+   "label": "E",
+   "text": "creek"
+  },
+  {
+   "label": "F",
+   "text": "snails"
+  },
+  {
+   "label": "G",
+   "text": "shells"
+  },
+  {
+   "label": "H",
+   "text": "sponges"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "poisonous darts are used for defense by sea anemones",
+  "Another reef inhabitant is the anemone."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(poisonous_darts, defense_by_sea)"
+  ],
+  [
+   "HasProperty(another_reef_inhabitant, anemone)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Poisonous darts are used for defense by sea anemones.",
+   "atoms": [
+    "UsedFor(poisonous_darts, defense_by_sea)"
+   ]
+  },
+  {
+   "text": "Another reef inhabitant is the anemone.",
+   "atoms": [
+    "HasProperty(another_reef_inhabitant, anemone)"
+   ]
+  },
+  {
+   "text": "Therefore sea anemones live in the ocean.",
+   "atoms": [
+    "AtLocation(sea_anemones, ocean)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sea anemones live in the ocean.",
+ "answer_atom": "AtLocation(sea_anemones, ocean)",
+ "raw_generation": "Poisonous darts are used for defense by sea anemones.\nAnother reef inhabitant is the anemone.\nTherefore sea anemones live in the ocean.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3NC5L260MOLQSVD3P9ORNDLJ2KUFOM",
+ "question": "What is based on a polygenic trait?",
+ "gold": "melanin content",
+ "choices": [
+  {
+   "label": "A",
+   "text": "coliform"
+  },
+  {
+   "label": "B",
+   "text": "Scientific research"
+  },
+  {
+   "label": "C",
+   "text": "name"
+  },
+  {
+   "label": "D",
+   "text": "weight"
+  },
+  {
+   "label": "E",
+   "text": "melanin content"
+  },
+  {
+   "label": "F",
+   "text": "angiosperm"
+  },
+  {
+   "label": "G",
+   "text": "changes in size"
+  },
+  {
+   "label": "H",
+   "text": "gas"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "Skin color is a polygenic trait.",
+  "Melanin is responsible for skin color."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(skin_color, polygenic_trait)"
+  ],
+  [
+   "HasProperty(melanin, responsible_for_skin)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Skin color is a polygenic trait.",
+   "atoms": [
+    "IsA(skin_color, polygenic_trait)"
+   ]
+  },
+  {
+   "text": "Melanin is responsible for skin color.",
+   "atoms": [
+    "HasProperty(melanin, responsible_for_skin)"
+   ]
+  },
+  {
+   "text": "Therefore skin color is based on a polygenic trait.",
+   "atoms": [
+    "HasProperty(skin_color, based_on_polygenic)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore skin color is based on a polygenic trait.",
+ "answer_atom": "HasProperty(skin_color, based_on_polygenic)",
+ "raw_generation": "Skin color is a polygenic trait.\nMelanin is responsible for skin color.\nTherefore skin color is based on a polygenic trait.\n"
+}

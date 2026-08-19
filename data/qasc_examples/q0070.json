@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3OCHAWUVGOJO2QJ9RB2KM34HOLUKXG",
+ "question": "What is more pliable than bone?",
+ "gold": "Cartilage",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Cartilage"
+  },
+  {
+   "label": "B",
+   "text": "tiny hairs"
+  },
+  {
+   "label": "C",
+   "text": "tetraceratops"
+  },
+  {
+   "label": "D",
+   "text": "teeth"
+  },
+  {
+   "label": "E",
+   "text": "femur"
+  },
+  {
+   "label": "F",
+   "text": "mineral"
+  },
+  {
+   "label": "G",
+   "text": "Therapsids"
+  },
+  {
+   "label": "H",
+   "text": "keratin"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "Bone is less flexible than cartilage but stronger.",
+  "Cartilage is more flexible and lighter in weight than bone."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(bone, less_flexible_than)"
+  ],
+  [
+   "HasProperty(cartilage, more_flexible)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Bone is less flexible than cartilage.",
+   "atoms": [
+    "HasProperty(bone, less_flexible_than)"
+   ]
+  },
+  {
+   "text": "Cartilage is more flexible and lighter in weight than bone.",
+   "atoms": [
+    "HasProperty(cartilage, more_flexible)"
+   ]
+  },
+  {
+   "text": "Therefore cartilage is more pliable than bone.",
+   "atoms": [
+    "HasProperty(cartilage, more_pliable_than)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore cartilage is more pliable than bone.",
+ "answer_atom": "HasProperty(cartilage, more_pliable_than)",
+ "raw_generation": "Bone is less flexible than cartilage.\nCartilage is more flexible and lighter in weight than bone.\nTherefore cartilage is more pliable than bone.\n"
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3X65QVEQI0MBJYQWLFIYNQWMC42CL2",
+ "question": "what are safety goggles used to protect during experiments?",
+ "gold": "retina",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "B",
+   "text": "eight"
+  },
+  {
+   "label": "C",
+   "text": "weater"
+  },
+  {
+   "label": "D",
+   "text": "lamphreys"
+  },
+  {
+   "label": "E",
+   "text": "retina"
+  },
+  {
+   "label": "F",
+   "text": "h2o"
+  },
+  {
+   "label": "G",
+   "text": "hands"
+  },
+  {
+   "label": "H",
+   "text": "beakers"
+  }
+ ],
+ "answer_key": "E",
+ "facts": [
+  "safety goggles are used for protecting the eyes during experiments",
+  "Inside the eye, at the back, is the retina."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(safety_goggles, protecting_eyes_during)"
+  ],
+  [
+   "HasProperty(inside_eye_at, retina)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Inside the eye, at the back, is the retina.",
+   "atoms": [
+    "HasProperty(inside_eye_at, retina)"
+   ]
+  },
+  {
+   "text": "Safety goggles are used to protect the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protect_eyes_during)"
+   ]
+  },
+  {
+   "text": "Therefore safety goggles are used to protect the eyes during experiments.",
+   "atoms": [
+    "UsedFor(safety_goggles, protect_eyes_during)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore safety goggles are used to protect the eyes during experiments.",
+ "answer_atom": "UsedFor(safety_goggles, protect_eyes_during)",
+ "raw_generation": "Inside the eye, at the back, is the retina.\nSafety goggles are used to protect the eyes during experiments.\nTherefore safety goggles are used to protect the eyes during experiments.\n"
+}

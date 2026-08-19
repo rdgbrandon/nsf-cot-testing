@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "36PW28KO4ZV9KDJ6KFZ340GE16UAER",
+ "question": "what are deposited in the vagina during sexual intercourse?",
+ "gold": "male gametes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "offspring"
+  },
+  {
+   "label": "B",
+   "text": "irritants"
+  },
+  {
+   "label": "C",
+   "text": "poisonus darts"
+  },
+  {
+   "label": "D",
+   "text": "prokaryotic cells"
+  },
+  {
+   "label": "E",
+   "text": "Vibrissae"
+  },
+  {
+   "label": "F",
+   "text": "procreation"
+  },
+  {
+   "label": "G",
+   "text": "male gametes"
+  },
+  {
+   "label": "H",
+   "text": "ova"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Sperm are deposited in the vagina during sexual intercourse.",
+  "Male gametes are called sperm."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(sperm, deposited_in_vagina)"
+  ],
+  [
+   "HasProperty(male_gametes, called_sperm)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  },
+  {
+   "text": "Male gametes are called sperm.",
+   "atoms": [
+    "HasProperty(male_gametes, called_sperm)"
+   ]
+  },
+  {
+   "text": "Therefore sperm are deposited in the vagina during sexual intercourse.",
+   "atoms": [
+    "HasProperty(sperm, deposited_in_vagina)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore sperm are deposited in the vagina during sexual intercourse.",
+ "answer_atom": "HasProperty(sperm, deposited_in_vagina)",
+ "raw_generation": "Sperm are deposited in the vagina during sexual intercourse.\nMale gametes are called sperm.\nTherefore sperm are deposited in the vagina during sexual intercourse.\n"
+}

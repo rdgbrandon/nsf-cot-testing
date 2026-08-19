@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3QECW5O0KH0E3QPMFEXHVB0T8LU5TI",
+ "question": "What decreases tooth decay?",
+ "gold": "water",
+ "choices": [
+  {
+   "label": "A",
+   "text": "skin"
+  },
+  {
+   "label": "B",
+   "text": "antigen"
+  },
+  {
+   "label": "C",
+   "text": "water"
+  },
+  {
+   "label": "D",
+   "text": "heat"
+  },
+  {
+   "label": "E",
+   "text": "orange"
+  },
+  {
+   "label": "F",
+   "text": "insulin"
+  },
+  {
+   "label": "G",
+   "text": "osculum"
+  },
+  {
+   "label": "H",
+   "text": "weater"
+  }
+ ],
+ "answer_key": "C",
+ "facts": [
+  "fluoride decreases tooth decay",
+  "Virtually all water contains fluoride."
+ ],
+ "fact_atoms": [
+  [
+   "not Causes(fluoride, tooth_decay)"
+  ],
+  [
+   "HasA(virtually_all_water, fluoride)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  },
+  {
+   "text": "Virtually all water contains fluoride.",
+   "atoms": [
+    "HasA(virtually_all_water, fluoride)"
+   ]
+  },
+  {
+   "text": "Therefore fluoride decreases tooth decay.",
+   "atoms": [
+    "not Causes(fluoride, tooth_decay)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore fluoride decreases tooth decay.",
+ "answer_atom": "not Causes(fluoride, tooth_decay)",
+ "raw_generation": "Fluoride decreases tooth decay.\nVirtually all water contains fluoride.\nTherefore fluoride decreases tooth decay.\n"
+}

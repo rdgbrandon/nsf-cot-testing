@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3JMSRU9HQITTC1M4VAQZ0NURZK2EVO",
+ "question": "What is essential for development of nerve cells?",
+ "gold": "differentiation",
+ "choices": [
+  {
+   "label": "A",
+   "text": "vibration"
+  },
+  {
+   "label": "B",
+   "text": "steel"
+  },
+  {
+   "label": "C",
+   "text": "Extensive bone growth"
+  },
+  {
+   "label": "D",
+   "text": "One can hear"
+  },
+  {
+   "label": "E",
+   "text": "stress"
+  },
+  {
+   "label": "F",
+   "text": "melanin content"
+  },
+  {
+   "label": "G",
+   "text": "sound vibrations"
+  },
+  {
+   "label": "H",
+   "text": "differentiation"
+  }
+ ],
+ "answer_key": "H",
+ "facts": [
+  "Differentiation is the process by which unspecialized cells become specialized.",
+  "Nerve cells are large, complicated, highly specialized cells."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(differentiation, unspecialized_cells_become)"
+  ],
+  [
+   "HasProperty(nerve_cells, large_complicated_highly)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Differentiation is the process by which unspecialized cells become specialized.",
+   "atoms": [
+    "HasProperty(differentiation, unspecialized_cells_become)"
+   ]
+  },
+  {
+   "text": "Nerve cells are large, complicated, highly specialized cells.",
+   "atoms": [
+    "HasProperty(nerve_cells, large_complicated_highly)"
+   ]
+  },
+  {
+   "text": "Therefore differentiation is essential for development of nerve cells.",
+   "atoms": [
+    "HasProperty(differentiation, essential_for_development)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore differentiation is essential for development of nerve cells.",
+ "answer_atom": "HasProperty(differentiation, essential_for_development)",
+ "raw_generation": "Differentiation is the process by which unspecialized cells become specialized.\nNerve cells are large, complicated, highly specialized cells.\nTherefore differentiation is essential for development of nerve cells.\n"
+}

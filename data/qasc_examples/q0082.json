@@ -1,0 +1,80 @@
+{
+ "dataset": "QASC",
+ "qid": "3TUI152ZZBM2NSWBXN1ANGCPSZEQ1D",
+ "question": "where is lymph located?",
+ "gold": "nodes",
+ "choices": [
+  {
+   "label": "A",
+   "text": "surface"
+  },
+  {
+   "label": "B",
+   "text": "osculum"
+  },
+  {
+   "label": "C",
+   "text": "skin"
+  },
+  {
+   "label": "D",
+   "text": "veins"
+  },
+  {
+   "label": "E",
+   "text": "bones"
+  },
+  {
+   "label": "F",
+   "text": "Testes"
+  },
+  {
+   "label": "G",
+   "text": "nodes"
+  },
+  {
+   "label": "H",
+   "text": "brain"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+  "System consists of lymph capillaries, lymph veins and lymph nodes."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(lymph, fluid_leaks_out)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Lymph is a fluid that leaks out of capillaries into spaces between cells.",
+   "atoms": [
+    "IsA(lymph, fluid_leaks_out)"
+   ]
+  },
+  {
+   "text": "Lymph capillaries are located in the lymph nodes.",
+   "atoms": [
+    "AtLocation(lymph_capillaries, lymph_nodes)"
+   ]
+  },
+  {
+   "text": "Lymph veins are located in the lymph nodes.",
+   "atoms": [
+    "AtLocation(lymph_veins, lymph_nodes)"
+   ]
+  },
+  {
+   "text": "Therefore lymph is located in the lymph nodes.",
+   "atoms": [
+    "AtLocation(lymph, lymph_nodes)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore lymph is located in the lymph nodes.",
+ "answer_atom": "AtLocation(lymph, lymph_nodes)",
+ "raw_generation": "Lymph is a fluid that leaks out of capillaries into spaces between cells.\nLymph capillaries are located in the lymph nodes.\nLymph veins are located in the lymph nodes.\nTherefore lymph is located in the lymph nodes.\n"
+}

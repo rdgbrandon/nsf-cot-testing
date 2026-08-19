@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3VAR3R6G1P0HDG3GHVILDL4XATRO89",
+ "question": "A seismometer measures what aspect of an earthquake?",
+ "gold": "shaking",
+ "choices": [
+  {
+   "label": "A",
+   "text": "friction"
+  },
+  {
+   "label": "B",
+   "text": "shaking"
+  },
+  {
+   "label": "C",
+   "text": "pitches"
+  },
+  {
+   "label": "D",
+   "text": "waves"
+  },
+  {
+   "label": "E",
+   "text": "Fractions"
+  },
+  {
+   "label": "F",
+   "text": "visibility"
+  },
+  {
+   "label": "G",
+   "text": "heating"
+  },
+  {
+   "label": "H",
+   "text": "velocity"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "a seismometer is used to measure the strength or magnitude of an earthquake",
+  "The magnitude of an earthquake is its strength, or the amount of shaking."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(seismometer, measure_strength)"
+  ],
+  [
+   "HasProperty(magnitude_earthquake, its_strength)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "A seismometer is used to measure the strength or magnitude of an earthquake.",
+   "atoms": [
+    "UsedFor(seismometer, measure_strength)"
+   ]
+  },
+  {
+   "text": "The magnitude of an earthquake is its strength, or the amount of shaking.",
+   "atoms": [
+    "HasProperty(magnitude_earthquake, its_strength)"
+   ]
+  }
+ ],
+ "answer_text": "The magnitude of an earthquake is its strength, or the amount of shaking.",
+ "answer_atom": "HasProperty(magnitude_earthquake, its_strength)",
+ "raw_generation": "A seismometer is used to measure the strength or magnitude of an earthquake.\nThe magnitude of an earthquake is its strength, or the amount of shaking.\nTherefore the seismometer measures the strength or magnitude of an earthquake.\n"
+}

@@ -1,0 +1,72 @@
+{
+ "dataset": "QASC",
+ "qid": "3MTMREQS4VH31D5X5FT9Q6NE7Y9WAE",
+ "question": "How do geciko parents care for their young?",
+ "gold": "little if any care",
+ "choices": [
+  {
+   "label": "A",
+   "text": "It's inherited from genes"
+  },
+  {
+   "label": "B",
+   "text": "Extensive bone growth"
+  },
+  {
+   "label": "C",
+   "text": "Ages 0 to 3"
+  },
+  {
+   "label": "D",
+   "text": "Two or more sets of alleles"
+  },
+  {
+   "label": "E",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "F",
+   "text": "protection"
+  },
+  {
+   "label": "G",
+   "text": "little if any care"
+  },
+  {
+   "label": "H",
+   "text": "avoiding injuries"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Reptile parents provide little if any care to their young.",
+  "Geckos are, in fact, reptiles."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(reptile_parents, little_if_care)"
+  ],
+  []
+ ],
+ "steps": [
+  {
+   "text": "Reptile parents provide little if any care to their young.",
+   "atoms": [
+    "HasA(reptile_parents, little_if_care)"
+   ]
+  },
+  {
+   "text": "Geciko are, in fact, reptiles.",
+   "atoms": []
+  },
+  {
+   "text": "Therefore reptile parents provide little if any care to their young.",
+   "atoms": [
+    "HasA(reptile_parents, little_if_care)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore reptile parents provide little if any care to their young.",
+ "answer_atom": "HasA(reptile_parents, little_if_care)",
+ "raw_generation": "Reptile parents provide little if any care to their young.\nGeciko are, in fact, reptiles.\nTherefore reptile parents provide little if any care to their young.\n"
+}

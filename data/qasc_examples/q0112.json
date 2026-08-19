@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3U0SRXB7CD45D0I0FPO8PDZXEORNRG",
+ "question": "Global warming has created an ozone what?",
+ "gold": "hole",
+ "choices": [
+  {
+   "label": "A",
+   "text": "layer"
+  },
+  {
+   "label": "B",
+   "text": "hole"
+  },
+  {
+   "label": "C",
+   "text": "heat"
+  },
+  {
+   "label": "D",
+   "text": "film"
+  },
+  {
+   "label": "E",
+   "text": "death"
+  },
+  {
+   "label": "F",
+   "text": "gas"
+  },
+  {
+   "label": "G",
+   "text": "documentary"
+  },
+  {
+   "label": "H",
+   "text": "stormy"
+  }
+ ],
+ "answer_key": "B",
+ "facts": [
+  "Loss of ozone has created an ozone hole over Antarctica.",
+  "Another sign of global warming is a hole in the ozone layer over Antarctica."
+ ],
+ "fact_atoms": [
+  [
+   "HasA(loss_ozone, created_ozone_hole)"
+  ],
+  [
+   "IsA(another_sign_global, hole_in_ozone)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Global warming has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(global_warming, created_ozone_hole)"
+   ]
+  },
+  {
+   "text": "Another sign of global warming is a hole in the ozone layer over Antarctica.",
+   "atoms": [
+    "IsA(another_sign_global, hole_in_ozone)"
+   ]
+  },
+  {
+   "text": "Therefore global warming has created an ozone hole over Antarctica.",
+   "atoms": [
+    "HasA(global_warming, created_ozone_hole)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore global warming has created an ozone hole over Antarctica.",
+ "answer_atom": "HasA(global_warming, created_ozone_hole)",
+ "raw_generation": "Global warming has created an ozone hole over Antarctica.\nAnother sign of global warming is a hole in the ozone layer over Antarctica.\nTherefore global warming has created an ozone hole over Antarctica.\n"
+}

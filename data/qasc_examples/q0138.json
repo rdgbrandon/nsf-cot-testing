@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3EFVCAY5L383C5CJ1IQG5PNBF7KJ88",
+ "question": "An example of mutualism is",
+ "gold": "domestication of animals",
+ "choices": [
+  {
+   "label": "A",
+   "text": "mold growth"
+  },
+  {
+   "label": "B",
+   "text": "nucleotides composing polymers"
+  },
+  {
+   "label": "C",
+   "text": "occurs over a wide range"
+  },
+  {
+   "label": "D",
+   "text": "viruses"
+  },
+  {
+   "label": "E",
+   "text": "inherited antigens + antibody"
+  },
+  {
+   "label": "F",
+   "text": "parasites"
+  },
+  {
+   "label": "G",
+   "text": "domestication of animals"
+  },
+  {
+   "label": "H",
+   "text": "communication"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Mutualism is a symbiotic relationship in which both species benefit.",
+  "Domestication of animals is an example of a symbiotic relationship."
+ ],
+ "fact_atoms": [
+  [
+   "IsA(mutualism, symbiotic_relationship_in)"
+  ],
+  [
+   "IsA(domestication_animals, example_symbiotic_relationship)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Mutualism is a symbiotic relationship in which both species benefit.",
+   "atoms": [
+    "IsA(mutualism, symbiotic_relationship_in)"
+   ]
+  },
+  {
+   "text": "Domestication of animals is an example of a symbiotic relationship.",
+   "atoms": [
+    "IsA(domestication_animals, example_symbiotic_relationship)"
+   ]
+  }
+ ],
+ "answer_text": "Domestication of animals is an example of a symbiotic relationship.",
+ "answer_atom": "IsA(domestication_animals, example_symbiotic_relationship)",
+ "raw_generation": "Mutualism is a symbiotic relationship in which both species benefit.\nDomestication of animals is an example of a symbiotic relationship.\n"
+}

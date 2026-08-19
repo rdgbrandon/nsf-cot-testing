@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "30IQTZXKAK5MP0C5NIS23JP88BW0X8",
+ "question": "Blood type is necessary for some:",
+ "gold": "treatment",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Charlie Chaplin"
+  },
+  {
+   "label": "B",
+   "text": "humans"
+  },
+  {
+   "label": "C",
+   "text": "saves lives"
+  },
+  {
+   "label": "D",
+   "text": "vampires"
+  },
+  {
+   "label": "E",
+   "text": "animals"
+  },
+  {
+   "label": "F",
+   "text": "tissue"
+  },
+  {
+   "label": "G",
+   "text": "treatment"
+  },
+  {
+   "label": "H",
+   "text": "Ages 0 to 3"
+  }
+ ],
+ "answer_key": "G",
+ "facts": [
+  "Blood type is important for medical reasons.",
+  "Treatment Treatment of cirrhosis is medical."
+ ],
+ "fact_atoms": [
+  [
+   "HasProperty(blood_type, important_for_medical)"
+  ],
+  [
+   "HasProperty(treatment_treatment_cirrhosis, medical)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "Blood type is important for medical reasons.",
+   "atoms": [
+    "HasProperty(blood_type, important_for_medical)"
+   ]
+  },
+  {
+   "text": "Treatment of cirrhosis is medical.",
+   "atoms": [
+    "HasProperty(treatment_cirrhosis, medical)"
+   ]
+  },
+  {
+   "text": "Therefore blood type is necessary for some medical reasons.",
+   "atoms": [
+    "HasProperty(blood_type, necessary_for_medical)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore blood type is necessary for some medical reasons.",
+ "answer_atom": "HasProperty(blood_type, necessary_for_medical)",
+ "raw_generation": "Blood type is important for medical reasons.\nTreatment of cirrhosis is medical.\nTherefore blood type is necessary for some medical reasons.\n"
+}

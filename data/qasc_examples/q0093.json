@@ -1,0 +1,76 @@
+{
+ "dataset": "QASC",
+ "qid": "3KWTYT08702QKDHH65VQ9KQCFLAL5O",
+ "question": "An anemometer is used to estimate damage caused by what?",
+ "gold": "wind",
+ "choices": [
+  {
+   "label": "A",
+   "text": "fires"
+  },
+  {
+   "label": "B",
+   "text": "hail"
+  },
+  {
+   "label": "C",
+   "text": "planes"
+  },
+  {
+   "label": "D",
+   "text": "wind"
+  },
+  {
+   "label": "E",
+   "text": "winter"
+  },
+  {
+   "label": "F",
+   "text": "car"
+  },
+  {
+   "label": "G",
+   "text": "snow"
+  },
+  {
+   "label": "H",
+   "text": "rain"
+  }
+ ],
+ "answer_key": "D",
+ "facts": [
+  "an anemometer is used to measure wind speed",
+  "Wind speed and severity of tornadoes is estimated by the damage caused."
+ ],
+ "fact_atoms": [
+  [
+   "UsedFor(anemometer, measure_wind_speed)"
+  ],
+  [
+   "Causes(wind_speed, caused)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "An anemometer is used to measure wind speed.",
+   "atoms": [
+    "UsedFor(anemometer, measure_wind_speed)"
+   ]
+  },
+  {
+   "text": "Wind speed and severity of tornadoes is estimated by the damage caused.",
+   "atoms": [
+    "Causes(wind_speed, caused)"
+   ]
+  },
+  {
+   "text": "Therefore wind speed and severity of tornadoes is estimated by the damage caused.",
+   "atoms": [
+    "Causes(wind_speed, caused)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore wind speed and severity of tornadoes is estimated by the damage caused.",
+ "answer_atom": "Causes(wind_speed, caused)",
+ "raw_generation": "An anemometer is used to measure wind speed.\nWind speed and severity of tornadoes is estimated by the damage caused.\nTherefore wind speed and severity of tornadoes is estimated by the damage caused.\n"
+}

@@ -1,0 +1,70 @@
+{
+ "dataset": "QASC",
+ "qid": "3RANCT1ZVFGVSJLKGTE43TMN3S0BUP",
+ "question": "What is the temperature like in the Arctic?",
+ "gold": "Cold",
+ "choices": [
+  {
+   "label": "A",
+   "text": "Cold"
+  },
+  {
+   "label": "B",
+   "text": "Warm"
+  },
+  {
+   "label": "C",
+   "text": "heat"
+  },
+  {
+   "label": "D",
+   "text": "Rainy"
+  },
+  {
+   "label": "E",
+   "text": "Humid"
+  },
+  {
+   "label": "F",
+   "text": "86400"
+  },
+  {
+   "label": "G",
+   "text": "Unsafe"
+  },
+  {
+   "label": "H",
+   "text": "distal"
+  }
+ ],
+ "answer_key": "A",
+ "facts": [
+  "a polar bear requires a cold environment",
+  "Polar bears live in the Arctic."
+ ],
+ "fact_atoms": [
+  [
+   "HasPrerequisite(polar_bear, cold_environment)"
+  ],
+  [
+   "AtLocation(polar_bears, arctic)"
+  ]
+ ],
+ "steps": [
+  {
+   "text": "a polar bear requires a cold environment",
+   "atoms": [
+    "HasPrerequisite(polar_bear, cold_environment)"
+   ]
+  },
+  {
+   "text": "Therefore the temperature in the Arctic is cold.",
+   "atoms": [
+    "HasProperty(temperature_in_arctic, cold)"
+   ]
+  }
+ ],
+ "answer_text": "Therefore the temperature in the Arctic is cold.",
+ "answer_atom": "HasProperty(temperature_in_arctic, cold)",
+ "raw_generation": "a polar bear requires a cold environment\nTherefore the temperature in the Arctic is cold.\n"
+}
